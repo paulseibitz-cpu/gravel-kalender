@@ -1241,7 +1241,7 @@
      "url": "https://www.woerthersee-gravel.com/"
     }
    ],
-   "stand": "2026-12-27T18:07",
+   "stand": "2026-12-27T18:34",
    "fehler": null
   },
   "ringring": {
@@ -1285,7 +1285,7 @@
      "url": "https://www.ringringsemmering.com/"
     }
    ],
-   "stand": "2026-12-27T18:07",
+   "stand": "2026-12-27T18:34",
    "fehler": null
   },
   "groestl": {
@@ -1316,7 +1316,7 @@
      "url": "https://gravelngroestl.com/en/home/"
     }
    ],
-   "stand": "2026-12-27T18:07",
+   "stand": "2026-12-27T18:34",
    "fehler": null
   },
   "gravelei": {
@@ -1361,7 +1361,7 @@
     }
    ],
    "stand": "2026-12-27T18:07",
-   "fehler": null
+   "fehler": "URLError: <urlopen error timed out>"
   },
   "pama": {
    "name": "Pama Energie Gravel",
@@ -1398,7 +1398,7 @@
      "url": "https://www.pama-gravel.at/"
     }
    ],
-   "stand": "2026-12-27T18:07",
+   "stand": "2026-12-27T18:34",
    "fehler": null
   },
   "gradys": {
@@ -1430,7 +1430,7 @@
     }
    ],
    "stand": "2026-12-27T18:02",
-   "fehler": "URLError: <urlopen error timed out>"
+   "fehler": "ValueError: Statt der Seite kam nur eine kurze Antwort, vermutlich ein Schutz oder eine Wartung"
   },
   "intothewold": {
    "name": "into the wold",
@@ -1472,7 +1472,7 @@
     }
    ],
    "stand": "2026-12-27T18:07",
-   "fehler": null
+   "fehler": "URLError: <urlopen error [Errno 101] Network is unreachable>"
   },
   "threepeaks": {
    "name": "Three Peaks Bike Race",
@@ -1503,7 +1503,7 @@
     }
    ],
    "stand": "2026-12-27T18:02",
-   "fehler": "URLError: <urlopen error timed out>"
+   "fehler": "ValueError: Statt der Seite kam nur eine kurze Antwort, vermutlich ein Schutz oder eine Wartung"
   },
   "salzkammergut": {
    "name": "Salzkammergut Trophy, Gravel-Marathon",
@@ -1544,7 +1544,7 @@
      "url": "https://www.salzkammergut-trophy.at/gravel-marathon-pid2133"
     }
    ],
-   "stand": "2026-12-27T18:07",
+   "stand": "2026-12-27T18:34",
    "fehler": null
   },
   "alps2x": {
@@ -1586,7 +1586,7 @@
      "url": "https://alps2x.cc/"
     }
    ],
-   "stand": "2026-12-27T18:07",
+   "stand": "2026-12-27T18:34",
    "fehler": null
   },
   "gas": {
@@ -1626,7 +1626,7 @@
      "url": "https://www.gravelaroundsalzkammergut.at/"
     }
    ],
-   "stand": "2026-12-27T18:07",
+   "stand": "2026-12-27T18:34",
    "fehler": null
   },
   "aebr": {
@@ -1662,7 +1662,7 @@
      "url": "https://www.austrianextremebikerace.at/"
     }
    ],
-   "stand": "2026-12-27T18:07",
+   "stand": "2026-12-27T18:34",
    "fehler": null
   },
   "rosa200": {
@@ -1706,7 +1706,7 @@
      "url": "https://www.rosa200.at/gravel"
     }
    ],
-   "stand": "2026-12-27T18:07",
+   "stand": "2026-12-27T18:34",
    "fehler": null
   },
   "lakesnknoedel": {
@@ -1737,7 +1737,7 @@
      "url": "https://lakesnknoedel.com/"
     }
    ],
-   "stand": "2026-12-27T18:07",
+   "stand": "2026-12-27T18:34",
    "fehler": null
   },
   "backyardkaernten": {
@@ -1780,7 +1780,7 @@
      "url": "https://kaernten.backyardgravel.com/"
     }
    ],
-   "stand": "2026-12-27T18:07",
+   "stand": "2026-12-27T18:34",
    "fehler": null
   },
   "dropthealps": {
@@ -1822,7 +1822,7 @@
      "url": "https://dropthealps.com/"
     }
    ],
-   "stand": "2026-12-27T18:07",
+   "stand": "2026-12-27T18:34",
    "fehler": null
   },
   "saltandlake": {
@@ -1862,7 +1862,7 @@
      "url": "https://www.saltandlaketrail.at/"
     }
    ],
-   "stand": "2026-12-27T18:07",
+   "stand": "2026-12-27T18:34",
    "fehler": null
   },
   "grandescape-udine": {
@@ -1900,7 +1900,7 @@
      "url": "https://www.thegrandescape.cc/"
     }
    ],
-   "stand": "2026-12-27T18:07",
+   "stand": "2026-12-27T18:34",
    "fehler": null
   },
   "grandescape-innsbruck": {
@@ -1936,7 +1936,7 @@
      "url": "https://www.thegrandescape.cc/"
     }
    ],
-   "stand": "2026-12-27T18:07",
+   "stand": "2026-12-27T18:34",
    "fehler": null
   },
   "grandescape-toskana": {
@@ -1972,7 +1972,7 @@
      "url": "https://www.thegrandescape.cc/"
     }
    ],
-   "stand": "2026-12-27T18:07",
+   "stand": "2026-12-27T18:34",
    "fehler": null
   },
   "stradebianche": {
@@ -2012,7 +2012,7 @@
      "url": "https://gfstradebianche.it/"
     }
    ],
-   "stand": "2026-12-27T18:07",
+   "stand": "2026-12-27T18:34",
    "fehler": null
   },
   "aquila": {
@@ -2041,7 +2041,7 @@
      "url": "https://www.aquilagravel.com/"
     }
    ],
-   "stand": "2026-12-27T18:07",
+   "stand": "2026-12-27T18:34",
    "fehler": null
   },
   "turinhills": {
@@ -2079,7 +2079,7 @@
      "url": "https://www.bbpgravelfirenze.it/turin-hills/"
     }
    ],
-   "stand": "2026-12-27T18:07",
+   "stand": "2026-12-27T18:34",
    "fehler": null
   },
   "colnago": {
@@ -2119,7 +2119,7 @@
      "url": "https://www.lakegardacyclingfestival.com/en/colnago-gravel-2/"
     }
    ],
-   "stand": "2026-12-27T18:07",
+   "stand": "2026-12-27T18:34",
    "fehler": null
   },
   "eroica-buonconvento": {
@@ -2171,7 +2171,7 @@
      "url": "https://www.eroica.cc/en/events/nova-eroica-buonconvento/"
     }
    ],
-   "stand": "2026-12-27T18:07",
+   "stand": "2026-12-27T18:34",
    "fehler": null
   },
   "piemontgravel": {
@@ -2218,7 +2218,7 @@
     }
    ],
    "stand": "2026-12-27T18:07",
-   "fehler": null
+   "fehler": "RemoteDisconnected: Remote end closed connection without response"
   },
   "gonzaga": {
    "name": "Gonzaga Gravel",
@@ -2248,7 +2248,7 @@
      "url": "https://www.gonzagagravel.it/"
     }
    ],
-   "stand": "2026-12-27T18:07",
+   "stand": "2026-12-27T18:34",
    "fehler": null
   },
   "terredipisa": {
@@ -2280,7 +2280,7 @@
     }
    ],
    "stand": "2026-12-27T18:07",
-   "fehler": null
+   "fehler": "ValueError: Statt der Seite kam nur eine kurze Antwort, vermutlich ein Schutz oder eine Wartung"
   },
   "arezzo": {
    "name": "Arezzo Gravel",
@@ -2325,7 +2325,7 @@
      "url": "https://www.arezzogravel.com/"
     }
    ],
-   "stand": "2026-12-27T18:07",
+   "stand": "2026-12-27T18:34",
    "fehler": null
   },
   "salento": {
@@ -2379,7 +2379,7 @@
      "url": "https://www.salentotrail.it/"
     }
    ],
-   "stand": "2026-12-27T18:07",
+   "stand": "2026-12-27T18:34",
    "fehler": null
   },
   "shardana": {
@@ -2410,7 +2410,7 @@
      "url": "https://www.shardanabikeventure.com/"
     }
    ],
-   "stand": "2026-12-27T18:07",
+   "stand": "2026-12-27T18:34",
    "fehler": null
   },
   "novefossi": {
@@ -2436,7 +2436,7 @@
      "url": "https://bike-advisor.it/pages/gravel-mtb-tour"
     }
    ],
-   "stand": "2026-12-27T18:07",
+   "stand": "2026-12-27T18:34",
    "fehler": null
   },
   "erbt": {
@@ -2478,7 +2478,7 @@
      "url": "https://www.emiliaromagnabiketrail.com/"
     }
    ],
-   "stand": "2026-12-27T18:07",
+   "stand": "2026-12-27T18:34",
    "fehler": null
   },
   "eroica-prosecco": {
@@ -2520,7 +2520,7 @@
      "url": "https://www.eroica.cc/en/events/nova-eroica-prosecco-hills/"
     }
    ],
-   "stand": "2026-12-27T18:07",
+   "stand": "2026-12-27T18:34",
    "fehler": null
   },
   "gardatrentino": {
@@ -2558,7 +2558,7 @@
      "url": "https://www.gardatrentinogravel.com/it"
     }
    ],
-   "stand": "2026-12-27T18:07",
+   "stand": "2026-12-27T18:34",
    "fehler": null
   },
   "venetogravel": {
@@ -2606,7 +2606,7 @@
      "url": "https://venetogravel.it/edizione-2027/"
     }
    ],
-   "stand": "2026-12-27T18:07",
+   "stand": "2026-12-27T18:34",
    "fehler": null
   },
   "todi": {
@@ -2648,7 +2648,7 @@
      "url": "https://www.todibaileygravel.it/"
     }
    ],
-   "stand": "2026-12-27T18:07",
+   "stand": "2026-12-27T18:34",
    "fehler": null
   },
   "squali": {
@@ -2683,7 +2683,7 @@
      "url": "https://bike-advisor.it/pages/squali-gravel"
     }
    ],
-   "stand": "2026-12-27T18:07",
+   "stand": "2026-12-27T18:34",
    "fehler": null
   },
   "tuscanytrail": {
@@ -2721,7 +2721,7 @@
      "url": "https://tuscanytrail.it/"
     }
    ],
-   "stand": "2026-12-27T18:07",
+   "stand": "2026-12-27T18:34",
    "fehler": null
   },
   "vesuvio": {
@@ -2755,7 +2755,7 @@
      "url": "https://www.vesuviogravel.it/"
     }
    ],
-   "stand": "2026-12-27T18:07",
+   "stand": "2026-12-27T18:34",
    "fehler": null
   },
   "chianti": {
@@ -2799,7 +2799,7 @@
      "url": "https://chiantidowncountry.com/"
     }
    ],
-   "stand": "2026-12-27T18:07",
+   "stand": "2026-12-27T18:34",
    "fehler": null
   },
   "novecolli": {
@@ -2835,7 +2835,7 @@
      "url": "https://www.novecolli.it/index.php?lang=en"
     }
    ],
-   "stand": "2026-12-27T18:07",
+   "stand": "2026-12-27T18:34",
    "fehler": null
   },
   "italydivide": {
@@ -2887,7 +2887,7 @@
      "url": "https://www.italydivide.it/"
     }
    ],
-   "stand": "2026-12-27T18:07",
+   "stand": "2026-12-27T18:34",
    "fehler": null
   },
   "gigantebianco": {
@@ -2918,7 +2918,7 @@
      "url": "https://bike-advisor.it/pages/gravel-mtb-tour"
     }
    ],
-   "stand": "2026-12-27T18:07",
+   "stand": "2026-12-27T18:34",
    "fehler": null
   },
   "basilicata": {
@@ -2958,7 +2958,7 @@
     }
    ],
    "stand": "2026-12-27T18:07",
-   "fehler": null
+   "fehler": "ValueError: Statt der Seite kam nur eine kurze Antwort, vermutlich ein Schutz oder eine Wartung"
   },
   "latium": {
    "name": "Latium Ultra Gravel",
@@ -3009,7 +3009,7 @@
      "url": "https://www.latiumultragravel.it/"
     }
    ],
-   "stand": "2026-12-27T18:07",
+   "stand": "2026-12-27T18:34",
    "fehler": null
   },
   "stelvio": {
@@ -3047,7 +3047,7 @@
      "url": "https://www.bormio.eu/en/eventi/experience/the-stelvio-santini-gravel"
     }
    ],
-   "stand": "2026-12-27T18:07",
+   "stand": "2026-12-27T18:34",
    "fehler": null
   },
   "eroica-gransasso": {
@@ -3093,7 +3093,7 @@
      "url": "https://www.eroica.cc/en/events/nova-eroica-gran-sasso/"
     }
    ],
-   "stand": "2026-12-27T18:07",
+   "stand": "2026-12-27T18:34",
    "fehler": null
   },
   "abruzzotrail": {
@@ -3138,7 +3138,7 @@
     }
    ],
    "stand": "2026-12-27T18:07",
-   "fehler": null
+   "fehler": "URLError: <urlopen error [Errno 101] Network is unreachable>"
   },
   "assietta": {
    "name": "Assietta Legend, Gravel Race",
@@ -3166,7 +3166,7 @@
      "url": "https://www.assiettalegend.it/index.php/it/"
     }
    ],
-   "stand": "2026-12-27T18:07",
+   "stand": "2026-12-27T18:34",
    "fehler": null
   },
   "sneak-extended": {
@@ -3202,7 +3202,7 @@
      "url": "https://www.orbit360.cc/sneak-peaks"
     }
    ],
-   "stand": "2026-12-27T18:07",
+   "stand": "2026-12-27T18:34",
    "fehler": null
   },
   "sneak-directors": {
@@ -3238,7 +3238,7 @@
      "url": "https://www.orbit360.cc/sneak-peaks"
     }
    ],
-   "stand": "2026-12-27T18:07",
+   "stand": "2026-12-27T18:34",
    "fehler": null
   },
   "spoletonorcia": {
@@ -3269,7 +3269,7 @@
      "url": "https://bike-advisor.it/pages/gravel-mtb-tour"
     }
    ],
-   "stand": "2026-12-27T18:07",
+   "stand": "2026-12-27T18:34",
    "fehler": null
   },
   "eroica-ivrea": {
@@ -3311,7 +3311,7 @@
      "url": "https://www.eroica.cc/en/events/nova-eroica-ivrea/"
     }
    ],
-   "stand": "2026-12-27T18:07",
+   "stand": "2026-12-27T18:34",
    "fehler": null
   },
   "istraland": {
@@ -3349,7 +3349,7 @@
      "url": "https://www.istraland.cc/"
     }
    ],
-   "stand": "2026-12-27T18:07",
+   "stand": "2026-12-27T18:34",
    "fehler": null
   },
   "trentinogravel": {
@@ -3391,7 +3391,7 @@
      "url": "https://trentinogravel.com/"
     }
    ],
-   "stand": "2026-12-27T18:07",
+   "stand": "2026-12-27T18:34",
    "fehler": null
   },
   "whygravel": {
@@ -3422,7 +3422,7 @@
      "url": "https://bike-advisor.it/pages/gravel-mtb-tour"
     }
    ],
-   "stand": "2026-12-27T18:07",
+   "stand": "2026-12-27T18:34",
    "fehler": null
   },
   "abruzzogravel": {
@@ -3464,7 +3464,7 @@
      "url": "https://www.abruzzogravel.com/"
     }
    ],
-   "stand": "2026-12-27T18:07",
+   "stand": "2026-12-27T18:34",
    "fehler": null
   },
   "parenzana": {
@@ -3509,7 +3509,7 @@
     }
    ],
    "stand": "2026-12-27T18:07",
-   "fehler": null
+   "fehler": "ValueError: Statt der Seite kam nur eine kurze Antwort, vermutlich ein Schutz oder eine Wartung"
   },
   "greenborder": {
    "name": "Green Border Gravel",
@@ -3542,7 +3542,7 @@
      "url": "https://www.greenbordergravel.cc/"
     }
    ],
-   "stand": "2026-12-27T18:07",
+   "stand": "2026-12-27T18:34",
    "fehler": null
   },
   "transbalkan": {
@@ -3573,7 +3573,7 @@
      "url": "https://www.transbalkanrace.com/"
     }
    ],
-   "stand": "2026-12-27T18:07",
+   "stand": "2026-12-27T18:34",
    "fehler": null
   },
   "barjanka": {
@@ -3610,7 +3610,7 @@
     }
    ],
    "stand": "2026-12-27T18:07",
-   "fehler": null
+   "fehler": "ValueError: Statt der Seite kam nur eine kurze Antwort, vermutlich ein Schutz oder eine Wartung"
   },
   "uci": {
    "name": "UCI Gravel World Series",
@@ -3654,20 +3654,20 @@
      "url": "https://ucigravelworldseries.com/en/arco/"
     }
    ],
-   "stand": "2026-12-27T18:07",
+   "stand": "2026-12-27T18:34",
    "fehler": null
   },
   "cyclingaustria": {
    "name": "Cycling Austria, Rennkalender",
    "termine": [],
-   "stand": "2026-12-27T18:07",
+   "stand": "2026-12-27T18:34",
    "fehler": null
   },
   "prijavim": {
    "name": "prijavim.se, Anmeldeplattform Slowenien (iCal)",
    "termine": [],
    "stand": "2026-12-27T18:07",
-   "fehler": null
+   "fehler": "ValueError: Statt der Seite kam nur eine kurze Antwort, vermutlich ein Schutz oder eine Wartung"
   },
   "ari": {
    "name": "Audax Randonneur Italia, Gravel-Randonnées",
@@ -4861,7 +4861,7 @@
      "url": "https://www.audaxitalia.it/index.php?pg=calendario_bor_ari&org=349&obid=4365"
     }
    ],
-   "stand": "2026-12-27T18:07",
+   "stand": "2026-12-27T18:34",
    "fehler": null
   }
  },
@@ -4870,13 +4870,13 @@
    "name": "Good Times Gravel Derby (Österreich)",
    "url": "https://www.goodtimesgravel.at/",
    "summe": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
-   "fehler": null
+   "fehler": "URLError: <urlopen error timed out>"
   },
   "https://www.humanfishgravel.com/": {
    "name": "Human Fish Gravel (Slowenien)",
    "url": "https://www.humanfishgravel.com/",
    "summe": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
-   "fehler": null
+   "fehler": "ValueError: Statt der Seite kam nur eine kurze Antwort, vermutlich ein Schutz oder eine Wartung"
   },
   "https://www.traildeipapi.it/": {
    "name": "Trail dei Papi (Latium)",
