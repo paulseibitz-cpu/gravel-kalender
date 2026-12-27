@@ -1,0 +1,5224 @@
+{
+ "gesehen": [
+  {
+   "start": "2027-01-17",
+   "ende": null,
+   "titel": "La Rivoluzionaria di Palermo",
+   "land": "IT",
+   "region": "Sizilien",
+   "ort": "Palermo",
+   "kennung": "2027-01-17|La Rivoluzionaria di Palermo|Palermo",
+   "neu": null,
+   "bisher": null
+  },
+  {
+   "start": "2027-02-07",
+   "ende": null,
+   "titel": "Gravel dei Saraceni",
+   "land": "IT",
+   "region": "Ligurien",
+   "ort": "Finale Ligure",
+   "kennung": "2027-02-07|Gravel dei Saraceni|Finale Ligure",
+   "neu": null,
+   "bisher": null
+  },
+  {
+   "start": "2027-02-07",
+   "ende": null,
+   "titel": "Rando D'Inverno - Gravel",
+   "land": "IT",
+   "region": "Lombardei",
+   "ort": "Nerviano",
+   "kennung": "2027-02-07|Rando D'Inverno - Gravel|Nerviano",
+   "neu": null,
+   "bisher": null
+  },
+  {
+   "start": "2027-02-14",
+   "ende": null,
+   "titel": "Parenzana Gravel Race",
+   "land": "SI",
+   "region": "Primorska",
+   "ort": "Portorož",
+   "kennung": "parenzana|2027",
+   "neu": null,
+   "bisher": null
+  },
+  {
+   "start": "2027-02-21",
+   "ende": null,
+   "titel": "RandoDerghen Offroad",
+   "land": "IT",
+   "region": "Lombardei",
+   "ort": "Milano",
+   "kennung": "2027-02-21|RandoDerghen Offroad|Milano",
+   "neu": null,
+   "bisher": null
+  },
+  {
+   "start": "2027-03-07",
+   "ende": null,
+   "titel": "Gran Fondo Strade Bianche",
+   "land": "IT",
+   "region": "Toskana",
+   "ort": "Siena",
+   "kennung": "stradebianche|2027",
+   "neu": null,
+   "bisher": null
+  },
+  {
+   "start": "2027-03-07",
+   "ende": null,
+   "titel": "Gravel Nel Parco del Ticino",
+   "land": "IT",
+   "region": "Lombardei",
+   "ort": "Nerviano",
+   "kennung": "2027-03-07|Gravel Nel Parco del Ticino|Nerviano",
+   "neu": null,
+   "bisher": null
+  },
+  {
+   "start": "2027-03-07",
+   "ende": null,
+   "titel": "RandoGravel Federiciana",
+   "land": "IT",
+   "region": "Apulien",
+   "ort": "Foggia",
+   "kennung": "2027-03-07|RandoGravel Federiciana|Foggia",
+   "neu": null,
+   "bisher": null
+  },
+  {
+   "start": "2027-03-14",
+   "ende": null,
+   "titel": "Rando Napoli Gravel",
+   "land": "IT",
+   "region": "Kampanien",
+   "ort": "Torre del Greco",
+   "kennung": "2027-03-14|Rando Napoli Gravel|Torre del Greco",
+   "neu": null,
+   "bisher": null
+  },
+  {
+   "start": "2027-03-21",
+   "ende": null,
+   "titel": "GranMilan Oltrepò Gravel",
+   "land": "IT",
+   "region": "Lombardei",
+   "ort": "Lacchiarella",
+   "kennung": "2027-03-21|GranMilan Oltrepò Gravel|Lacchiarella",
+   "neu": null,
+   "bisher": null
+  },
+  {
+   "start": "2027-03-27",
+   "ende": null,
+   "titel": "Bufalus Ora Gravel...Lona",
+   "land": "IT",
+   "region": "Lombardei",
+   "ort": "Boffalora sopra Ticino",
+   "kennung": "2027-03-27|Bufalus Ora Gravel...Lona|Boffalora sopra Ticino",
+   "neu": null,
+   "bisher": null
+  },
+  {
+   "start": "2027-04-03",
+   "ende": "2027-04-04",
+   "titel": "Aquila Gravel",
+   "land": "IT",
+   "region": "Venetien",
+   "ort": "Lago di Fimon, Arcugnano",
+   "kennung": "aquila|2027",
+   "neu": null,
+   "bisher": null
+  },
+  {
+   "start": "2027-04-03",
+   "ende": "2027-04-04",
+   "titel": "Turin Hills",
+   "land": "IT",
+   "region": "Piemont",
+   "ort": "Turin",
+   "kennung": "turinhills|2027",
+   "neu": null,
+   "bisher": null
+  },
+  {
+   "start": "2027-04-09",
+   "ende": "2027-04-11",
+   "titel": "Colnago Gravel, Lake Garda Cycling Festival",
+   "land": "IT",
+   "region": "Lombardei",
+   "ort": "Desenzano del Garda",
+   "kennung": "colnago|2027",
+   "neu": null,
+   "bisher": null
+  },
+  {
+   "start": "2027-04-10",
+   "ende": null,
+   "titel": "Passolentour Gravel",
+   "land": "IT",
+   "region": "Lombardei",
+   "ort": "Rovellasca",
+   "kennung": "2027-04-10|Passolentour Gravel|Rovellasca",
+   "neu": null,
+   "bisher": null
+  },
+  {
+   "start": "2027-04-11",
+   "ende": null,
+   "titel": "Nova Eroica Buonconvento",
+   "land": "IT",
+   "region": "Toskana",
+   "ort": "Buonconvento",
+   "kennung": "eroica-buonconvento|2027",
+   "neu": null,
+   "bisher": null
+  },
+  {
+   "start": "2027-04-15",
+   "ende": "2027-04-18",
+   "titel": "Piemontgravel",
+   "land": "IT",
+   "region": "Piemont",
+   "ort": "Bra",
+   "kennung": "piemontgravel|2027",
+   "neu": null,
+   "bisher": null
+  },
+  {
+   "start": "2027-04-16",
+   "ende": "2027-04-18",
+   "titel": "Green Border Gravel",
+   "land": "SI",
+   "region": "Dolenjska",
+   "ort": "Novo mesto",
+   "kennung": "greenborder|2027",
+   "neu": null,
+   "bisher": null
+  },
+  {
+   "start": "2027-04-17",
+   "ende": null,
+   "titel": "Florence Gravel Due Paludi",
+   "land": "IT",
+   "region": "Toskana",
+   "ort": "Fucecchio",
+   "kennung": "2027-04-17|Florence Gravel Due Paludi|Fucecchio",
+   "neu": null,
+   "bisher": null
+  },
+  {
+   "start": "2027-04-18",
+   "ende": null,
+   "titel": "Gonzaga Gravel",
+   "land": "IT",
+   "region": "Lombardei",
+   "ort": "Alto Mantovano",
+   "kennung": "gonzaga|2027",
+   "neu": null,
+   "bisher": null
+  },
+  {
+   "start": "2027-04-18",
+   "ende": null,
+   "titel": "RandoGravel Gargano",
+   "land": "IT",
+   "region": "Apulien",
+   "ort": "Lesina",
+   "kennung": "2027-04-18|RandoGravel Gargano|Lesina",
+   "neu": null,
+   "bisher": null
+  },
+  {
+   "start": "2027-04-18",
+   "ende": null,
+   "titel": "Terre di Pisa Bike Trail",
+   "land": "IT",
+   "region": "Toskana",
+   "ort": "Pisa",
+   "kennung": "terredipisa|2027",
+   "neu": null,
+   "bisher": null
+  },
+  {
+   "start": "2027-04-18",
+   "ende": null,
+   "titel": "Wörthersee Gravel Race",
+   "land": "AT",
+   "region": "Kärnten",
+   "ort": "Velden am Wörther See",
+   "kennung": "woerthersee|2027",
+   "neu": null,
+   "bisher": null
+  },
+  {
+   "start": "2027-04-24",
+   "ende": null,
+   "titel": "Arezzo Gravel",
+   "land": "IT",
+   "region": "Toskana",
+   "ort": "Arezzo",
+   "kennung": "arezzo|2027",
+   "neu": null,
+   "bisher": null
+  },
+  {
+   "start": "2027-04-24",
+   "ende": null,
+   "titel": "Brigante Trail Experience",
+   "land": "IT",
+   "region": "Basilikata",
+   "ort": "Melfi",
+   "kennung": "2027-04-24|Brigante Trail Experience|Melfi",
+   "neu": null,
+   "bisher": null
+  },
+  {
+   "start": "2027-04-24",
+   "ende": null,
+   "titel": "RingRingSemmering (Road & Gravel)",
+   "land": "AT",
+   "region": "Niederösterreich",
+   "ort": "Semmering",
+   "kennung": "ringring|2027",
+   "neu": null,
+   "bisher": null
+  },
+  {
+   "start": "2027-04-24",
+   "ende": null,
+   "titel": "Salento Trail",
+   "land": "IT",
+   "region": "Apulien",
+   "ort": "Salento",
+   "kennung": "salento|2027",
+   "neu": null,
+   "bisher": null
+  },
+  {
+   "start": "2027-04-25",
+   "ende": null,
+   "titel": "9 Fossi Gravel",
+   "land": "IT",
+   "region": "Marken",
+   "ort": "Cingoli",
+   "kennung": "novefossi|2027",
+   "neu": null,
+   "bisher": null
+  },
+  {
+   "start": "2027-04-25",
+   "ende": null,
+   "titel": "SHARDANA Bikeventure",
+   "land": "IT",
+   "region": "Sardinien",
+   "ort": "Olbia",
+   "kennung": "shardana|2027",
+   "neu": null,
+   "bisher": null
+  },
+  {
+   "start": "2027-04-25",
+   "ende": null,
+   "titel": "Un Giorno da Brigante",
+   "land": "IT",
+   "region": "Basilikata",
+   "ort": "Melfi",
+   "kennung": "2027-04-25|Un Giorno da Brigante|Melfi",
+   "neu": null,
+   "bisher": null
+  },
+  {
+   "start": "2027-04-30",
+   "ende": "2027-05-03",
+   "titel": "Emilia Romagna Bike Trail (ERBT)",
+   "land": "IT",
+   "region": "Emilia-Romagna",
+   "ort": "Bologna",
+   "kennung": "erbt|2027",
+   "neu": null,
+   "bisher": null
+  },
+  {
+   "start": "2027-05-01",
+   "ende": null,
+   "titel": "Dairando Gravel",
+   "land": "IT",
+   "region": "Lombardei",
+   "ort": "Dairago",
+   "kennung": "2027-05-01|Dairando Gravel|Dairago",
+   "neu": null,
+   "bisher": null
+  },
+  {
+   "start": "2027-05-01",
+   "ende": null,
+   "titel": "Florence Elba Gravel",
+   "land": "IT",
+   "region": "Toskana",
+   "ort": "Capoliveri",
+   "kennung": "2027-05-01|Florence Elba Gravel|Capoliveri",
+   "neu": null,
+   "bisher": null
+  },
+  {
+   "start": "2027-05-02",
+   "ende": null,
+   "titel": "Garda Trentino Gravel",
+   "land": "IT",
+   "region": "Trentino-Südtirol",
+   "ort": "Arco",
+   "kennung": "gardatrentino|2027",
+   "neu": null,
+   "bisher": null
+  },
+  {
+   "start": "2027-05-02",
+   "ende": null,
+   "titel": "Nova Eroica Prosecco Hills",
+   "land": "IT",
+   "region": "Venetien",
+   "ort": "Conegliano",
+   "kennung": "eroica-prosecco|2027",
+   "neu": null,
+   "bisher": null
+  },
+  {
+   "start": "2027-05-02",
+   "ende": null,
+   "titel": "Randogravel dei Calanki II Edizione",
+   "land": "IT",
+   "region": "Basilikata",
+   "ort": "Montalbano Jonico",
+   "kennung": "2027-05-02|Randogravel dei Calanki II Edizione|Montalbano Jonico",
+   "neu": null,
+   "bisher": null
+  },
+  {
+   "start": "2027-05-05",
+   "ende": "2027-05-09",
+   "titel": "Gravel ’n’ Gröstl",
+   "land": "AT",
+   "region": "Tirol",
+   "ort": "Kaiserwinkl",
+   "kennung": "groestl|2027",
+   "neu": null,
+   "bisher": null
+  },
+  {
+   "start": "2027-05-07",
+   "ende": "2027-05-12",
+   "titel": "Veneto Gravel",
+   "land": "IT",
+   "region": "Venetien",
+   "ort": "Bassano del Grappa",
+   "kennung": "venetogravel|2027",
+   "neu": null,
+   "bisher": null
+  },
+  {
+   "start": "2027-05-09",
+   "ende": null,
+   "titel": "Parasio Social Bike",
+   "land": "IT",
+   "region": "Ligurien",
+   "ort": "San Lorenzo al Mare",
+   "kennung": "2027-05-09|Parasio Social Bike|San Lorenzo al Mare",
+   "neu": null,
+   "bisher": null
+  },
+  {
+   "start": "2027-05-09",
+   "ende": null,
+   "titel": "Todi Bailey Gravel",
+   "land": "IT",
+   "region": "Umbrien",
+   "ort": "Todi",
+   "kennung": "todi|2027",
+   "neu": null,
+   "bisher": null
+  },
+  {
+   "start": "2027-05-15",
+   "ende": null,
+   "titel": "Squali Gravel",
+   "land": "IT",
+   "region": "Emilia-Romagna",
+   "ort": "Cattolica",
+   "kennung": "squali|2027",
+   "neu": null,
+   "bisher": null
+  },
+  {
+   "start": "2027-05-16",
+   "ende": null,
+   "titel": "Giropizza in Gravel",
+   "land": "IT",
+   "region": "Lombardei",
+   "ort": "Albuzzano",
+   "kennung": "2027-05-16|Giropizza in Gravel|Albuzzano",
+   "neu": null,
+   "bisher": null
+  },
+  {
+   "start": "2027-05-16",
+   "ende": null,
+   "titel": "Seven Serpents: Quick Bite!",
+   "land": "SI",
+   "region": "Osrednja Slovenija",
+   "ort": "Ljubljana",
+   "kennung": "2027-05-16|Seven Serpents: Quick Bite!|Ljubljana",
+   "neu": null,
+   "bisher": null
+  },
+  {
+   "start": "2027-05-19",
+   "ende": "2027-05-25",
+   "titel": "Tuscany Trail",
+   "land": "IT",
+   "region": "Toskana",
+   "ort": "Campiglia Marittima",
+   "kennung": "tuscanytrail|2027",
+   "neu": null,
+   "bisher": null
+  },
+  {
+   "start": "2027-05-21",
+   "ende": "2027-05-23",
+   "titel": "Gravelei Südsteiermark",
+   "land": "AT",
+   "region": "Steiermark",
+   "ort": "Gamlitz",
+   "kennung": "gravelei|2027",
+   "neu": null,
+   "bisher": null
+  },
+  {
+   "start": "2027-05-21",
+   "ende": "2027-05-23",
+   "titel": "Vesuvio Gravel",
+   "land": "IT",
+   "region": "Kampanien",
+   "ort": "Pozzuoli",
+   "kennung": "vesuvio|2027",
+   "neu": null,
+   "bisher": null
+  },
+  {
+   "start": "2027-05-22",
+   "ende": "2027-05-23",
+   "titel": "Chianti Down Country Gravel",
+   "land": "IT",
+   "region": "Toskana",
+   "ort": "Greve in Chianti",
+   "kennung": "chianti|2027",
+   "neu": null,
+   "bisher": null
+  },
+  {
+   "start": "2027-05-22",
+   "ende": null,
+   "titel": "Pama Energie Gravel",
+   "land": "AT",
+   "region": "Burgenland",
+   "ort": "Pama",
+   "kennung": "pama|2027",
+   "neu": null,
+   "bisher": null
+  },
+  {
+   "start": "2027-05-23",
+   "ende": null,
+   "titel": "Nove Colli Gravel",
+   "land": "IT",
+   "region": "Emilia-Romagna",
+   "ort": "Cesenatico",
+   "kennung": "novecolli|2027",
+   "neu": null,
+   "bisher": null
+  },
+  {
+   "start": "2027-05-25",
+   "ende": "2027-05-27",
+   "titel": "Italy Divide",
+   "land": "IT",
+   "region": "Apulien",
+   "ort": "Bari, Pompei oder Rom",
+   "kennung": "italydivide|2027",
+   "neu": null,
+   "bisher": null
+  },
+  {
+   "start": "2027-05-27",
+   "ende": "2027-05-30",
+   "titel": "Grady’s Gravel Queens",
+   "land": "AT",
+   "region": "Kärnten",
+   "ort": "Weißensee",
+   "kennung": "gradys|2027",
+   "neu": null,
+   "bisher": null
+  },
+  {
+   "start": "2027-05-28",
+   "ende": "2027-06-06",
+   "titel": "Trans Balkan Race",
+   "land": "SI",
+   "region": "",
+   "ort": "",
+   "kennung": "transbalkan|2027",
+   "neu": null,
+   "bisher": null
+  },
+  {
+   "start": "2027-05-29",
+   "ende": "2027-06-02",
+   "titel": "Basilicata Bike Trail",
+   "land": "IT",
+   "region": "Basilikata",
+   "ort": "Potenza",
+   "kennung": "basilicata|2027",
+   "neu": null,
+   "bisher": null
+  },
+  {
+   "start": "2027-05-29",
+   "ende": null,
+   "titel": "Gravel del Gigante Bianco",
+   "land": "IT",
+   "region": "Toskana",
+   "ort": "Bettolle",
+   "kennung": "gigantebianco|2027",
+   "neu": null,
+   "bisher": null
+  },
+  {
+   "start": "2027-05-29",
+   "ende": "2027-06-02",
+   "titel": "INFINITOO Marche Bikepacking",
+   "land": "IT",
+   "region": "Marken",
+   "ort": "Montefano",
+   "kennung": "2027-05-29|INFINITOO Marche Bikepacking|Montefano",
+   "neu": null,
+   "bisher": null
+  },
+  {
+   "start": "2027-05-30",
+   "ende": null,
+   "titel": "Gravel Reale Borbonica",
+   "land": "IT",
+   "region": "Kampanien",
+   "ort": "Piana di Monte Verna",
+   "kennung": "2027-05-30|Gravel Reale Borbonica|Piana di Monte Verna",
+   "neu": null,
+   "bisher": null
+  },
+  {
+   "start": "2027-05-30",
+   "ende": "2027-06-06",
+   "titel": "Latium Ultra Gravel",
+   "land": "IT",
+   "region": "Latium",
+   "ort": "Rom",
+   "kennung": "latium|2027",
+   "neu": null,
+   "bisher": null
+  },
+  {
+   "start": "2027-06-05",
+   "ende": null,
+   "titel": "La Stelvio Santini Gravel",
+   "land": "IT",
+   "region": "Lombardei",
+   "ort": "Bormio",
+   "kennung": "stelvio|2027",
+   "neu": null,
+   "bisher": null
+  },
+  {
+   "start": "2027-06-05",
+   "ende": null,
+   "titel": "Nova Eroica Gran Sasso",
+   "land": "IT",
+   "region": "Abruzzen",
+   "ort": "Castel del Monte",
+   "kennung": "eroica-gransasso|2027",
+   "neu": null,
+   "bisher": null
+  },
+  {
+   "start": "2027-06-06",
+   "ende": null,
+   "titel": "Cicloponente",
+   "land": "IT",
+   "region": "Ligurien",
+   "ort": "Orco Feglino",
+   "kennung": "2027-06-06|Cicloponente|Orco Feglino",
+   "neu": null,
+   "bisher": null
+  },
+  {
+   "start": "2027-06-06",
+   "ende": null,
+   "titel": "Seven Serpents",
+   "land": "SI",
+   "region": "Osrednja Slovenija",
+   "ort": "Ljubljana",
+   "kennung": "2027-06-06|Seven Serpents|Ljubljana",
+   "neu": null,
+   "bisher": null
+  },
+  {
+   "start": "2027-06-12",
+   "ende": null,
+   "titel": "Barjanka",
+   "land": "SI",
+   "region": "Osrednja Slovenija",
+   "ort": "Ljubljana",
+   "kennung": "barjanka|2027",
+   "neu": null,
+   "bisher": null
+  },
+  {
+   "start": "2027-06-12",
+   "ende": null,
+   "titel": "The Grand Escape, Udine",
+   "land": "IT",
+   "region": "Friaul-Julisch Venetien",
+   "ort": "Udine",
+   "kennung": "grandescape-udine|2027",
+   "neu": null,
+   "bisher": null
+  },
+  {
+   "start": "2027-06-18",
+   "ende": null,
+   "titel": "Abruzzo Trail",
+   "land": "IT",
+   "region": "Abruzzen",
+   "ort": "Roseto degli Abruzzi",
+   "kennung": "abruzzotrail|2027",
+   "neu": null,
+   "bisher": null
+  },
+  {
+   "start": "2027-06-19",
+   "ende": null,
+   "titel": "GravelHombre",
+   "land": "IT",
+   "region": "Venetien",
+   "ort": "Ponte di Piave",
+   "kennung": "2027-06-19|GravelHombre|Ponte di Piave",
+   "neu": null,
+   "bisher": null
+  },
+  {
+   "start": "2027-06-20",
+   "ende": null,
+   "titel": "2^ Dorsale dei Nebrodi randonnèe",
+   "land": "IT",
+   "region": "Sizilien",
+   "ort": "Santo Stefano di Camastra",
+   "kennung": "2027-06-20|2^ Dorsale dei Nebrodi randonnèe|Santo Stefano di Camastra",
+   "neu": null,
+   "bisher": null
+  },
+  {
+   "start": "2027-06-20",
+   "ende": null,
+   "titel": "Plodio in Gravel",
+   "land": "IT",
+   "region": "Ligurien",
+   "ort": "Plodio",
+   "kennung": "2027-06-20|Plodio in Gravel|Plodio",
+   "neu": null,
+   "bisher": null
+  },
+  {
+   "start": "2027-07-01",
+   "ende": "2027-07-04",
+   "titel": "into the wold",
+   "land": "AT",
+   "region": "Vorarlberg",
+   "ort": "Mellau",
+   "kennung": "intothewold|2027",
+   "neu": null,
+   "bisher": null
+  },
+  {
+   "start": "2027-07-03",
+   "ende": "2027-07-13",
+   "titel": "Three Peaks Bike Race",
+   "land": "AT",
+   "region": "Wien",
+   "ort": "Wien",
+   "kennung": "threepeaks|2027",
+   "neu": null,
+   "bisher": null
+  },
+  {
+   "start": "2027-07-10",
+   "ende": null,
+   "titel": "Giro delle Terre Brigasche",
+   "land": "IT",
+   "region": "Ligurien",
+   "ort": "Pigna",
+   "kennung": "2027-07-10|Giro delle Terre Brigasche|Pigna",
+   "neu": null,
+   "bisher": null
+  },
+  {
+   "start": "2027-07-17",
+   "ende": "2027-07-23",
+   "titel": "Alps2X",
+   "land": "AT",
+   "region": "Vorarlberg",
+   "ort": "Bodensee",
+   "kennung": "alps2x|2027",
+   "neu": null,
+   "bisher": null
+  },
+  {
+   "start": "2027-07-17",
+   "ende": null,
+   "titel": "Assietta Legend, Gravel Race",
+   "land": "IT",
+   "region": "Piemont",
+   "ort": "Sestriere",
+   "kennung": "assietta|2027",
+   "neu": null,
+   "bisher": null
+  },
+  {
+   "start": "2027-07-17",
+   "ende": null,
+   "titel": "Salzkammergut Trophy, Gravel-Marathon",
+   "land": "AT",
+   "region": "Oberösterreich",
+   "ort": "Bad Goisern",
+   "kennung": "salzkammergut|2027",
+   "neu": null,
+   "bisher": null
+  },
+  {
+   "start": "2027-08-14",
+   "ende": null,
+   "titel": "Gravel Around Salzkammergut",
+   "land": "AT",
+   "region": "Oberösterreich",
+   "ort": "St. Georgen im Attergau",
+   "kennung": "gas|2027",
+   "neu": null,
+   "bisher": null
+  },
+  {
+   "start": "2027-08-15",
+   "ende": null,
+   "titel": "Austrian Extreme Bike Race",
+   "land": "AT",
+   "region": "Steiermark",
+   "ort": "Graz",
+   "kennung": "aebr|2027",
+   "neu": null,
+   "bisher": null
+  },
+  {
+   "start": "2027-08-25",
+   "ende": null,
+   "titel": "Sneak Peaks, Extended Cut",
+   "land": "IT",
+   "region": "Trentino-Südtirol",
+   "ort": "Bozen",
+   "kennung": "sneak-extended|2027",
+   "neu": null,
+   "bisher": null
+  },
+  {
+   "start": "2027-08-29",
+   "ende": null,
+   "titel": "Sneak Peaks, Director’s Cut",
+   "land": "IT",
+   "region": "Trentino-Südtirol",
+   "ort": "Bozen",
+   "kennung": "sneak-directors|2027",
+   "neu": null,
+   "bisher": null
+  },
+  {
+   "start": "2027-09-03",
+   "ende": "2027-09-04",
+   "titel": "ROSA200 Gravel",
+   "land": "AT",
+   "region": "Kärnten",
+   "ort": "Burg Taggenbrunn",
+   "kennung": "rosa200|2027",
+   "neu": null,
+   "bisher": null
+  },
+  {
+   "start": "2027-09-04",
+   "ende": null,
+   "titel": "Randomario Gravel",
+   "land": "IT",
+   "region": "Piemont",
+   "ort": "Arquata Scrivia",
+   "kennung": "2027-09-04|Randomario Gravel|Arquata Scrivia",
+   "neu": null,
+   "bisher": null
+  },
+  {
+   "start": "2027-09-04",
+   "ende": null,
+   "titel": "The Grand Escape, Innsbruck",
+   "land": "AT",
+   "region": "Tirol",
+   "ort": "Innsbruck",
+   "kennung": "grandescape-innsbruck|2027",
+   "neu": null,
+   "bisher": null
+  },
+  {
+   "start": "2027-09-05",
+   "ende": null,
+   "titel": "Brevetto dei Messapi",
+   "land": "IT",
+   "region": "Apulien",
+   "ort": "Oria",
+   "kennung": "2027-09-05|Brevetto dei Messapi|Oria",
+   "neu": null,
+   "bisher": null
+  },
+  {
+   "start": "2027-09-05",
+   "ende": null,
+   "titel": "Graveldonnèe",
+   "land": "IT",
+   "region": "Sardinien",
+   "ort": "Villacidro",
+   "kennung": "2027-09-05|Graveldonnèe|Villacidro",
+   "neu": null,
+   "bisher": null
+  },
+  {
+   "start": "2027-09-05",
+   "ende": null,
+   "titel": "La Spoletonorcia Gravel",
+   "land": "IT",
+   "region": "Umbrien",
+   "ort": "Scheggino",
+   "kennung": "spoletonorcia|2027",
+   "neu": null,
+   "bisher": null
+  },
+  {
+   "start": "2027-09-06",
+   "ende": "2027-09-12",
+   "titel": "Lakes ’n’ Knödel",
+   "land": "AT",
+   "region": "Salzburg",
+   "ort": "Fuschl am See",
+   "kennung": "lakesnknoedel|2027",
+   "neu": null,
+   "bisher": null
+  },
+  {
+   "start": "2027-09-11",
+   "ende": null,
+   "titel": "2°Rando Jato Gravel/MTB Sicily",
+   "land": "IT",
+   "region": "Sizilien",
+   "ort": "San Cipirello",
+   "kennung": "2027-09-11|2°Rando Jato Gravel/MTB Sicily|San Cipirello",
+   "neu": null,
+   "bisher": null
+  },
+  {
+   "start": "2027-09-12",
+   "ende": null,
+   "titel": "Gravel del Castello",
+   "land": "IT",
+   "region": "Lombardei",
+   "ort": "Somma Lombardo",
+   "kennung": "2027-09-12|Gravel del Castello|Somma Lombardo",
+   "neu": null,
+   "bisher": null
+  },
+  {
+   "start": "2027-09-12",
+   "ende": null,
+   "titel": "Nova Eroica Ivrea",
+   "land": "IT",
+   "region": "Piemont",
+   "ort": "Ivrea",
+   "kennung": "eroica-ivrea|2027",
+   "neu": null,
+   "bisher": null
+  },
+  {
+   "start": "2027-09-12",
+   "ende": null,
+   "titel": "Rando Gravel della Zampina",
+   "land": "IT",
+   "region": "Apulien",
+   "ort": "Sammichele di Bari",
+   "kennung": "2027-09-12|Rando Gravel della Zampina|Sammichele di Bari",
+   "neu": null,
+   "bisher": null
+  },
+  {
+   "start": "2027-09-17",
+   "ende": "2027-09-19",
+   "titel": "Backyard Gravel Kärnten",
+   "land": "AT",
+   "region": "Kärnten",
+   "ort": "Zwischen Velden und Villach",
+   "kennung": "backyardkaernten|2027",
+   "neu": null,
+   "bisher": null
+  },
+  {
+   "start": "2027-09-17",
+   "ende": "2027-09-20",
+   "titel": "Istra Land",
+   "land": "IT",
+   "region": "Friaul-Julisch Venetien",
+   "ort": "Triest",
+   "kennung": "istraland|2027",
+   "neu": null,
+   "bisher": null
+  },
+  {
+   "start": "2027-09-18",
+   "ende": null,
+   "titel": "Far Gravel",
+   "land": "IT",
+   "region": "Emilia-Romagna",
+   "ort": "Argenta",
+   "kennung": "2027-09-18|Far Gravel|Argenta",
+   "neu": null,
+   "bisher": null
+  },
+  {
+   "start": "2027-09-18",
+   "ende": null,
+   "titel": "Orba Wild Trail - Owt",
+   "land": "IT",
+   "region": "Piemont",
+   "ort": "Rocca Grimalda",
+   "kennung": "2027-09-18|Orba Wild Trail - Owt|Rocca Grimalda",
+   "neu": null,
+   "bisher": null
+  },
+  {
+   "start": "2027-09-19",
+   "ende": null,
+   "titel": "II Rando Gravel della valle d'Itria",
+   "land": "IT",
+   "region": "Apulien",
+   "ort": "Ostuni",
+   "kennung": "2027-09-19|II Rando Gravel della valle d'Itria|Ostuni",
+   "neu": null,
+   "bisher": null
+  },
+  {
+   "start": "2027-09-23",
+   "ende": "2027-09-26",
+   "titel": "Drop the Alps Gravel",
+   "land": "AT",
+   "region": "Tirol",
+   "ort": "Innsbruck",
+   "kennung": "dropthealps|2027",
+   "neu": null,
+   "bisher": null
+  },
+  {
+   "start": "2027-09-23",
+   "ende": "2027-09-29",
+   "titel": "Trentino Gravel",
+   "land": "IT",
+   "region": "Trentino-Südtirol",
+   "ort": "Rovereto",
+   "kennung": "trentinogravel|2027",
+   "neu": null,
+   "bisher": null
+  },
+  {
+   "start": "2027-09-24",
+   "ende": "2027-09-29",
+   "titel": "SALT & LAKE Trail",
+   "land": "AT",
+   "region": "Oberösterreich",
+   "ort": "Mondsee",
+   "kennung": "saltandlake|2027",
+   "neu": null,
+   "bisher": null
+  },
+  {
+   "start": "2027-09-25",
+   "ende": null,
+   "titel": "La Florence Gravel",
+   "land": "IT",
+   "region": "Toskana",
+   "ort": "Scandicci",
+   "kennung": "2027-09-25|La Florence Gravel|Scandicci",
+   "neu": null,
+   "bisher": null
+  },
+  {
+   "start": "2027-09-26",
+   "ende": null,
+   "titel": "Why Gravel Alto Vicentino",
+   "land": "IT",
+   "region": "Venetien",
+   "ort": "Alto Vicentino",
+   "kennung": "whygravel|2027",
+   "neu": null,
+   "bisher": null
+  },
+  {
+   "start": "2027-10-02",
+   "ende": null,
+   "titel": "Granurra",
+   "land": "IT",
+   "region": "Sardinien",
+   "ort": "Sassari",
+   "kennung": "2027-10-02|Granurra|Sassari",
+   "neu": null,
+   "bisher": null
+  },
+  {
+   "start": "2027-10-03",
+   "ende": null,
+   "titel": "A spasso per i borghi",
+   "land": "IT",
+   "region": "Venetien",
+   "ort": "Portogruaro",
+   "kennung": "2027-10-03|A spasso per i borghi|Portogruaro",
+   "neu": null,
+   "bisher": null
+  },
+  {
+   "start": "2027-10-03",
+   "ende": null,
+   "titel": "La ducale Gravel",
+   "land": "IT",
+   "region": "Apulien",
+   "ort": "Martina Franca",
+   "kennung": "2027-10-03|La ducale Gravel|Martina Franca",
+   "neu": null,
+   "bisher": null
+  },
+  {
+   "start": "2027-10-07",
+   "ende": "2027-10-10",
+   "titel": "Abruzzo Gravel",
+   "land": "IT",
+   "region": "Abruzzen",
+   "ort": "Popoli Terme",
+   "kennung": "abruzzogravel|2027",
+   "neu": null,
+   "bisher": null
+  },
+  {
+   "start": "2027-10-09",
+   "ende": null,
+   "titel": "The Grand Escape, Toskana",
+   "land": "IT",
+   "region": "Toskana",
+   "ort": "Campiglia Marittima",
+   "kennung": "grandescape-toskana|2027",
+   "neu": null,
+   "bisher": null
+  },
+  {
+   "start": "2027-10-10",
+   "ende": null,
+   "titel": "Gravel Casellese",
+   "land": "IT",
+   "region": "Lombardei",
+   "ort": "Cornale e Bastida",
+   "kennung": "2027-10-10|Gravel Casellese|Cornale e Bastida",
+   "neu": null,
+   "bisher": null
+  },
+  {
+   "start": "2027-10-10",
+   "ende": null,
+   "titel": "Rando Costanza Gravel",
+   "land": "IT",
+   "region": "Sizilien",
+   "ort": "Palermo",
+   "kennung": "2027-10-10|Rando Costanza Gravel|Palermo",
+   "neu": null,
+   "bisher": null
+  },
+  {
+   "start": "2027-10-17",
+   "ende": null,
+   "titel": "Appia Bike Tour",
+   "land": "IT",
+   "region": "Apulien",
+   "ort": "Laterza",
+   "kennung": "2027-10-17|Appia Bike Tour|Laterza",
+   "neu": null,
+   "bisher": null
+  },
+  {
+   "start": "2027-10-23",
+   "ende": null,
+   "titel": "Into The Gravel",
+   "land": "IT",
+   "region": "Emilia-Romagna",
+   "ort": "Parma",
+   "kennung": "2027-10-23|Into The Gravel|Parma",
+   "neu": null,
+   "bisher": null
+  },
+  {
+   "start": "2027-10-24",
+   "ende": null,
+   "titel": "Rando dei Sikani",
+   "land": "IT",
+   "region": "Sizilien",
+   "ort": "Sambuca di Sicilia",
+   "kennung": "2027-10-24|Rando dei Sikani|Sambuca di Sicilia",
+   "neu": null,
+   "bisher": null
+  },
+  {
+   "start": "2027-10-31",
+   "ende": null,
+   "titel": "Graves, Ghosts & Gravel",
+   "land": "IT",
+   "region": "Lombardei",
+   "ort": "Castano Primo",
+   "kennung": "2027-10-31|Graves, Ghosts & Gravel|Castano Primo",
+   "neu": null,
+   "bisher": null
+  }
+ ],
+ "gesehen_bis": "2028-05-10",
+ "quellen": {
+  "woerthersee": {
+   "name": "Wörthersee Gravel Race",
+   "termine": [
+    {
+     "titel": "Wörthersee Gravel Race",
+     "art": "Rennen",
+     "start": "2027-04-18",
+     "ende": null,
+     "land": "AT",
+     "auch": [],
+     "region": "Kärnten",
+     "ort": "Velden am Wörther See",
+     "strecken": [
+      {
+       "km": 150,
+       "hm": 1713
+      },
+      {
+       "km": 94,
+       "hm": 1140
+      },
+      {
+       "km": 78,
+       "hm": 936
+      }
+     ],
+     "asphalt": false,
+     "lage": [
+      [
+       46.6125,
+       14.0419
+      ]
+     ],
+     "ungefaehr": false,
+     "status": "laut_quelle",
+     "hinweise": [],
+     "url": "https://www.woerthersee-gravel.com/"
+    }
+   ],
+   "stand": "2026-12-27T18:02",
+   "fehler": null
+  },
+  "ringring": {
+   "name": "RingRingSemmering (Road & Gravel)",
+   "termine": [
+    {
+     "titel": "RingRingSemmering (Road & Gravel)",
+     "art": "Ausfahrt",
+     "start": "2027-04-24",
+     "ende": null,
+     "land": "AT",
+     "auch": [],
+     "region": "Niederösterreich",
+     "ort": "Semmering",
+     "strecken": [
+      {
+       "km": 25,
+       "hm": null
+      },
+      {
+       "km": 50,
+       "hm": null
+      },
+      {
+       "km": 75,
+       "hm": null
+      }
+     ],
+     "asphalt": false,
+     "lage": [
+      [
+       47.6469,
+       15.83
+      ]
+     ],
+     "ungefaehr": false,
+     "status": "laut_quelle",
+     "hinweise": [
+      "Kein Rennen. Runden zum Kombinieren, eigene Runden für Gravelbikes. Alle Runden zusammen: 150 km und mehr als 3.000 Höhenmeter."
+     ],
+     "url": "https://www.ringringsemmering.com/"
+    }
+   ],
+   "stand": "2026-12-27T18:02",
+   "fehler": null
+  },
+  "groestl": {
+   "name": "Gravel ’n’ Gröstl",
+   "termine": [
+    {
+     "titel": "Gravel ’n’ Gröstl",
+     "art": "Festival",
+     "start": "2027-05-05",
+     "ende": "2027-05-09",
+     "land": "AT",
+     "auch": [],
+     "region": "Tirol",
+     "ort": "Kaiserwinkl",
+     "strecken": [],
+     "asphalt": false,
+     "lage": [
+      [
+       47.6686,
+       12.4044
+      ]
+     ],
+     "ungefaehr": true,
+     "status": "laut_quelle",
+     "hinweise": [
+      "Kein Rennen, mehrere Runden ab dem Basecamp."
+     ],
+     "url": "https://gravelngroestl.com/en/home/"
+    }
+   ],
+   "stand": "2026-12-27T18:02",
+   "fehler": null
+  },
+  "gravelei": {
+   "name": "Gravelei Südsteiermark",
+   "termine": [
+    {
+     "titel": "Gravelei Südsteiermark",
+     "art": "Ausfahrt",
+     "start": "2027-05-21",
+     "ende": "2027-05-23",
+     "land": "AT",
+     "auch": [],
+     "region": "Steiermark",
+     "ort": "Gamlitz",
+     "strecken": [
+      {
+       "km": 201,
+       "hm": 3600
+      },
+      {
+       "km": 105,
+       "hm": 2380
+      },
+      {
+       "km": 65,
+       "hm": 490
+      }
+     ],
+     "asphalt": false,
+     "lage": [
+      [
+       46.7203,
+       15.5533
+      ]
+     ],
+     "ungefaehr": false,
+     "status": "laut_quelle",
+     "hinweise": [
+      "Kein Rennen. Hauptausfahrt am mittleren Tag."
+     ],
+     "url": "https://www.gravelei.com/event/"
+    }
+   ],
+   "stand": "2026-12-27T18:02",
+   "fehler": null
+  },
+  "pama": {
+   "name": "Pama Energie Gravel",
+   "termine": [
+    {
+     "titel": "Pama Energie Gravel",
+     "art": "Rennen",
+     "start": "2027-05-22",
+     "ende": null,
+     "land": "AT",
+     "auch": [],
+     "region": "Burgenland",
+     "ort": "Pama",
+     "strecken": [
+      {
+       "km": 86.8,
+       "hm": 898
+      },
+      {
+       "km": 43.4,
+       "hm": 449
+      }
+     ],
+     "asphalt": false,
+     "lage": [
+      [
+       48.045,
+       17.0369
+      ]
+     ],
+     "ungefaehr": false,
+     "status": "laut_quelle",
+     "hinweise": [],
+     "url": "https://www.pama-gravel.at/"
+    }
+   ],
+   "stand": "2026-12-27T18:02",
+   "fehler": null
+  },
+  "gradys": {
+   "name": "Grady’s Gravel Queens",
+   "termine": [
+    {
+     "titel": "Grady’s Gravel Queens",
+     "art": "Festival",
+     "start": "2027-05-27",
+     "ende": "2027-05-30",
+     "land": "AT",
+     "auch": [],
+     "region": "Kärnten",
+     "ort": "Weißensee",
+     "strecken": [],
+     "asphalt": false,
+     "lage": [
+      [
+       46.7167,
+       13.3
+      ]
+     ],
+     "ungefaehr": false,
+     "status": "laut_quelle",
+     "hinweise": [
+      "Gravel-Wochenende für Frauen."
+     ],
+     "url": "https://gradysgravelqueens.com/"
+    }
+   ],
+   "stand": "2026-12-27T18:02",
+   "fehler": null
+  },
+  "intothewold": {
+   "name": "into the wold",
+   "termine": [
+    {
+     "titel": "into the wold",
+     "art": "Festival",
+     "start": "2027-07-01",
+     "ende": "2027-07-04",
+     "land": "AT",
+     "auch": [],
+     "region": "Vorarlberg",
+     "ort": "Mellau",
+     "strecken": [
+      {
+       "km": 100,
+       "hm": 2800
+      },
+      {
+       "km": 70,
+       "hm": 1800
+      },
+      {
+       "km": 55,
+       "hm": 1000
+      }
+     ],
+     "asphalt": false,
+     "lage": [
+      [
+       47.3511,
+       9.8819
+      ]
+     ],
+     "ungefaehr": false,
+     "status": "laut_quelle",
+     "hinweise": [],
+     "url": "https://www.intothewold.at/"
+    }
+   ],
+   "stand": "2026-12-27T18:02",
+   "fehler": null
+  },
+  "threepeaks": {
+   "name": "Three Peaks Bike Race",
+   "termine": [
+    {
+     "titel": "Three Peaks Bike Race",
+     "art": "Bikepacking",
+     "start": "2027-07-03",
+     "ende": "2027-07-13",
+     "land": "AT",
+     "auch": [],
+     "region": "Wien",
+     "ort": "Wien",
+     "strecken": [],
+     "asphalt": true,
+     "lage": [
+      [
+       48.2083,
+       16.3731
+      ]
+     ],
+     "ungefaehr": false,
+     "status": "laut_quelle",
+     "hinweise": [
+      "Unsupported-Rennen von Wien nach Nizza. Der Veranstalter nennt keine Gravel-Strecke."
+     ],
+     "url": "https://www.adventurebikeracing.com/threepeaksbikerace/"
+    }
+   ],
+   "stand": "2026-12-27T18:02",
+   "fehler": null
+  },
+  "salzkammergut": {
+   "name": "Salzkammergut Trophy, Gravel-Marathon",
+   "termine": [
+    {
+     "titel": "Salzkammergut Trophy, Gravel-Marathon",
+     "art": "Marathon",
+     "start": "2027-07-17",
+     "ende": null,
+     "land": "AT",
+     "auch": [],
+     "region": "Oberösterreich",
+     "ort": "Bad Goisern",
+     "strecken": [
+      {
+       "km": 93.3,
+       "hm": 2141
+      },
+      {
+       "km": 54,
+       "hm": 1236
+      },
+      {
+       "km": 22,
+       "hm": 567
+      }
+     ],
+     "asphalt": false,
+     "lage": [
+      [
+       47.6417,
+       13.6167
+      ]
+     ],
+     "ungefaehr": false,
+     "status": "laut_quelle",
+     "hinweise": [],
+     "url": "https://www.salzkammergut-trophy.at/gravel-marathon-pid2133"
+    }
+   ],
+   "stand": "2026-12-27T18:02",
+   "fehler": null
+  },
+  "alps2x": {
+   "name": "Alps2X",
+   "termine": [
+    {
+     "titel": "Alps2X",
+     "art": "Bikepacking",
+     "start": "2027-07-17",
+     "ende": "2027-07-23",
+     "land": "AT",
+     "auch": [
+      "IT"
+     ],
+     "region": "Vorarlberg",
+     "ort": "Bodensee",
+     "strecken": [
+      {
+       "km": 800,
+       "hm": 18000
+      },
+      {
+       "km": 450,
+       "hm": 10000
+      }
+     ],
+     "asphalt": false,
+     "lage": [
+      [
+       47.505,
+       9.7492
+      ]
+     ],
+     "ungefaehr": true,
+     "status": "laut_quelle",
+     "hinweise": [
+      "Vom Bodensee an den Comer See, wahlweise auch zurück. Den genauen Startort nennt die Seite nicht."
+     ],
+     "url": "https://alps2x.cc/"
+    }
+   ],
+   "stand": "2026-12-27T18:02",
+   "fehler": null
+  },
+  "gas": {
+   "name": "Gravel Around Salzkammergut",
+   "termine": [
+    {
+     "titel": "Gravel Around Salzkammergut",
+     "art": "Bikepacking",
+     "start": "2027-08-14",
+     "ende": null,
+     "land": "AT",
+     "auch": [],
+     "region": "Oberösterreich",
+     "ort": "St. Georgen im Attergau",
+     "strecken": [
+      {
+       "km": 217,
+       "hm": 3800
+      },
+      {
+       "km": 163,
+       "hm": 3000
+      }
+     ],
+     "asphalt": false,
+     "lage": [
+      [
+       47.9333,
+       13.4922
+      ]
+     ],
+     "ungefaehr": false,
+     "status": "laut_quelle",
+     "hinweise": [
+      "Laut Veranstalter kein Rennen."
+     ],
+     "url": "https://www.gravelaroundsalzkammergut.at/"
+    }
+   ],
+   "stand": "2026-12-27T18:02",
+   "fehler": null
+  },
+  "aebr": {
+   "name": "Austrian Extreme Bike Race",
+   "termine": [
+    {
+     "titel": "Austrian Extreme Bike Race",
+     "art": "Bikepacking",
+     "start": "2027-08-15",
+     "ende": null,
+     "land": "AT",
+     "auch": [],
+     "region": "Steiermark",
+     "ort": "Graz",
+     "strecken": [
+      {
+       "km": 880,
+       "hm": 16000
+      }
+     ],
+     "asphalt": true,
+     "lage": [
+      [
+       47.071,
+       15.4381
+      ]
+     ],
+     "ungefaehr": false,
+     "status": "laut_quelle",
+     "hinweise": [
+      "Unsupported-Rennen mit einzelnen Gravel-Abschnitten."
+     ],
+     "url": "https://www.austrianextremebikerace.at/"
+    }
+   ],
+   "stand": "2026-12-27T18:02",
+   "fehler": null
+  },
+  "rosa200": {
+   "name": "ROSA200 Gravel",
+   "termine": [
+    {
+     "titel": "ROSA200 Gravel",
+     "art": "Ausfahrt",
+     "start": "2027-09-03",
+     "ende": "2027-09-04",
+     "land": "AT",
+     "auch": [],
+     "region": "Kärnten",
+     "ort": "Burg Taggenbrunn",
+     "strecken": [
+      {
+       "km": 150,
+       "hm": 2200
+      },
+      {
+       "km": 90,
+       "hm": 1400
+      },
+      {
+       "km": 63,
+       "hm": 500
+      }
+     ],
+     "asphalt": false,
+     "lage": [
+      [
+       46.7715,
+       14.3902
+      ]
+     ],
+     "ungefaehr": false,
+     "status": "laut_quelle",
+     "hinweise": [
+      "Ohne Zeitnehmung."
+     ],
+     "url": "https://www.rosa200.at/gravel"
+    }
+   ],
+   "stand": "2026-12-27T18:02",
+   "fehler": null
+  },
+  "lakesnknoedel": {
+   "name": "Lakes ’n’ Knödel",
+   "termine": [
+    {
+     "titel": "Lakes ’n’ Knödel",
+     "art": "Bikepacking",
+     "start": "2027-09-06",
+     "ende": "2027-09-12",
+     "land": "AT",
+     "auch": [],
+     "region": "Salzburg",
+     "ort": "Fuschl am See",
+     "strecken": [],
+     "asphalt": false,
+     "lage": [
+      [
+       47.7961,
+       13.3028
+      ]
+     ],
+     "ungefaehr": false,
+     "status": "laut_quelle",
+     "hinweise": [
+      "Die Strecke wird erst vor dem Start veröffentlicht."
+     ],
+     "url": "https://lakesnknoedel.com/"
+    }
+   ],
+   "stand": "2026-12-27T18:02",
+   "fehler": null
+  },
+  "backyardkaernten": {
+   "name": "Backyard Gravel Kärnten",
+   "termine": [
+    {
+     "titel": "Backyard Gravel Kärnten",
+     "art": "Bikepacking",
+     "start": "2027-09-17",
+     "ende": "2027-09-19",
+     "land": "AT",
+     "auch": [
+      "SI",
+      "IT"
+     ],
+     "region": "Kärnten",
+     "ort": "Zwischen Velden und Villach",
+     "strecken": [
+      {
+       "km": 325,
+       "hm": 7500
+      },
+      {
+       "km": 200,
+       "hm": 3500
+      }
+     ],
+     "asphalt": false,
+     "lage": [
+      [
+       46.6,
+       13.95
+      ]
+     ],
+     "ungefaehr": true,
+     "status": "laut_quelle",
+     "hinweise": [
+      "Laut Veranstalter kein Rennen. Die Strecken führen auch nach Slowenien und Italien."
+     ],
+     "url": "https://kaernten.backyardgravel.com/"
+    }
+   ],
+   "stand": "2026-12-27T18:02",
+   "fehler": null
+  },
+  "dropthealps": {
+   "name": "Drop the Alps Gravel",
+   "termine": [
+    {
+     "titel": "Drop the Alps Gravel",
+     "art": "Bikepacking",
+     "start": "2027-09-23",
+     "ende": "2027-09-26",
+     "land": "AT",
+     "auch": [
+      "IT"
+     ],
+     "region": "Tirol",
+     "ort": "Innsbruck",
+     "strecken": [
+      {
+       "km": 600,
+       "hm": 13000
+      },
+      {
+       "km": 300,
+       "hm": 6770
+      }
+     ],
+     "asphalt": false,
+     "lage": [
+      [
+       47.2672,
+       11.3928
+      ]
+     ],
+     "ungefaehr": false,
+     "status": "laut_quelle",
+     "hinweise": [
+      "Distanzen sind Zirka-Angaben."
+     ],
+     "url": "https://dropthealps.com/"
+    }
+   ],
+   "stand": "2026-12-27T18:02",
+   "fehler": null
+  },
+  "saltandlake": {
+   "name": "SALT & LAKE Trail",
+   "termine": [
+    {
+     "titel": "SALT & LAKE Trail",
+     "art": "Bikepacking",
+     "start": "2027-09-24",
+     "ende": "2027-09-29",
+     "land": "AT",
+     "auch": [],
+     "region": "Oberösterreich",
+     "ort": "Mondsee",
+     "strecken": [
+      {
+       "km": 490,
+       "hm": 8500
+      },
+      {
+       "km": 280,
+       "hm": 5000
+      }
+     ],
+     "asphalt": false,
+     "lage": [
+      [
+       47.8567,
+       13.3517
+      ]
+     ],
+     "ungefaehr": false,
+     "status": "laut_quelle",
+     "hinweise": [
+      "Bis zu sechs Tage Zeit."
+     ],
+     "url": "https://www.saltandlaketrail.at/"
+    }
+   ],
+   "stand": "2026-12-27T18:02",
+   "fehler": null
+  },
+  "grandescape-udine": {
+   "name": "The Grand Escape, Udine",
+   "termine": [
+    {
+     "titel": "The Grand Escape, Udine",
+     "art": "Bikepacking",
+     "start": "2027-06-12",
+     "ende": null,
+     "land": "IT",
+     "auch": [
+      "SI"
+     ],
+     "region": "Friaul-Julisch Venetien",
+     "ort": "Udine",
+     "strecken": [
+      {
+       "km": 550,
+       "hm": 7000
+      }
+     ],
+     "asphalt": true,
+     "lage": [
+      [
+       46.0667,
+       13.2333
+      ]
+     ],
+     "ungefaehr": false,
+     "status": "laut_quelle",
+     "hinweise": [
+      "Straßen-Bikepacking ohne Rennen."
+     ],
+     "url": "https://www.thegrandescape.cc/"
+    }
+   ],
+   "stand": "2026-12-27T18:02",
+   "fehler": null
+  },
+  "grandescape-innsbruck": {
+   "name": "The Grand Escape, Innsbruck",
+   "termine": [
+    {
+     "titel": "The Grand Escape, Innsbruck",
+     "art": "Bikepacking",
+     "start": "2027-09-04",
+     "ende": null,
+     "land": "AT",
+     "auch": [],
+     "region": "Tirol",
+     "ort": "Innsbruck",
+     "strecken": [
+      {
+       "km": 500,
+       "hm": 4900
+      }
+     ],
+     "asphalt": true,
+     "lage": [
+      [
+       47.2672,
+       11.3928
+      ]
+     ],
+     "ungefaehr": false,
+     "status": "laut_quelle",
+     "hinweise": [
+      "Straßen-Bikepacking ohne Rennen."
+     ],
+     "url": "https://www.thegrandescape.cc/"
+    }
+   ],
+   "stand": "2026-12-27T18:02",
+   "fehler": null
+  },
+  "grandescape-toskana": {
+   "name": "The Grand Escape, Toskana",
+   "termine": [
+    {
+     "titel": "The Grand Escape, Toskana",
+     "art": "Bikepacking",
+     "start": "2027-10-09",
+     "ende": null,
+     "land": "IT",
+     "auch": [],
+     "region": "Toskana",
+     "ort": "Campiglia Marittima",
+     "strecken": [
+      {
+       "km": 600,
+       "hm": 7500
+      }
+     ],
+     "asphalt": true,
+     "lage": [
+      [
+       43.0667,
+       10.6167
+      ]
+     ],
+     "ungefaehr": false,
+     "status": "laut_quelle",
+     "hinweise": [
+      "Straßen-Bikepacking ohne Rennen."
+     ],
+     "url": "https://www.thegrandescape.cc/"
+    }
+   ],
+   "stand": "2026-12-27T18:02",
+   "fehler": null
+  },
+  "stradebianche": {
+   "name": "Gran Fondo Strade Bianche",
+   "termine": [
+    {
+     "titel": "Gran Fondo Strade Bianche",
+     "art": "Marathon",
+     "start": "2027-03-07",
+     "ende": null,
+     "land": "IT",
+     "auch": [],
+     "region": "Toskana",
+     "ort": "Siena",
+     "strecken": [
+      {
+       "km": 137.7,
+       "hm": 2000
+      },
+      {
+       "km": 87,
+       "hm": 1350
+      }
+     ],
+     "asphalt": true,
+     "lage": [
+      [
+       43.3183,
+       11.3314
+      ]
+     ],
+     "ungefaehr": false,
+     "status": "laut_quelle",
+     "hinweise": [
+      "Granfondo mit mehreren Schotterabschnitten."
+     ],
+     "url": "https://gfstradebianche.it/"
+    }
+   ],
+   "stand": "2026-12-27T18:02",
+   "fehler": null
+  },
+  "aquila": {
+   "name": "Aquila Gravel",
+   "termine": [
+    {
+     "titel": "Aquila Gravel",
+     "art": "Ausfahrt",
+     "start": "2027-04-03",
+     "ende": "2027-04-04",
+     "land": "IT",
+     "auch": [],
+     "region": "Venetien",
+     "ort": "Lago di Fimon, Arcugnano",
+     "strecken": [],
+     "asphalt": false,
+     "lage": [
+      [
+       45.4694,
+       11.5428
+      ]
+     ],
+     "ungefaehr": false,
+     "status": "laut_quelle",
+     "hinweise": [],
+     "url": "https://www.aquilagravel.com/"
+    }
+   ],
+   "stand": "2026-12-27T18:02",
+   "fehler": null
+  },
+  "turinhills": {
+   "name": "Turin Hills",
+   "termine": [
+    {
+     "titel": "Turin Hills",
+     "art": "Bikepacking",
+     "start": "2027-04-03",
+     "ende": "2027-04-04",
+     "land": "IT",
+     "auch": [],
+     "region": "Piemont",
+     "ort": "Turin",
+     "strecken": [
+      {
+       "km": 200,
+       "hm": 4500
+      },
+      {
+       "km": 140,
+       "hm": 2700
+      }
+     ],
+     "asphalt": false,
+     "lage": [
+      [
+       45.0792,
+       7.6761
+      ]
+     ],
+     "ungefaehr": false,
+     "status": "laut_quelle",
+     "hinweise": [],
+     "url": "https://www.bbpgravelfirenze.it/turin-hills/"
+    }
+   ],
+   "stand": "2026-12-27T18:02",
+   "fehler": null
+  },
+  "colnago": {
+   "name": "Colnago Gravel, Lake Garda Cycling Festival",
+   "termine": [
+    {
+     "titel": "Colnago Gravel, Lake Garda Cycling Festival",
+     "art": "Ausfahrt",
+     "start": "2027-04-09",
+     "ende": "2027-04-11",
+     "land": "IT",
+     "auch": [],
+     "region": "Lombardei",
+     "ort": "Desenzano del Garda",
+     "strecken": [
+      {
+       "km": 80,
+       "hm": 950
+      },
+      {
+       "km": 63,
+       "hm": 1100
+      }
+     ],
+     "asphalt": false,
+     "lage": [
+      [
+       45.4689,
+       10.535
+      ]
+     ],
+     "ungefaehr": false,
+     "status": "laut_quelle",
+     "hinweise": [
+      "Gravel-Ausfahrten am ersten und zweiten Tag des Festivals."
+     ],
+     "url": "https://www.lakegardacyclingfestival.com/en/colnago-gravel-2/"
+    }
+   ],
+   "stand": "2026-12-27T18:02",
+   "fehler": null
+  },
+  "eroica-buonconvento": {
+   "name": "Nova Eroica Buonconvento",
+   "termine": [
+    {
+     "titel": "Nova Eroica Buonconvento",
+     "art": "Marathon",
+     "start": "2027-04-11",
+     "ende": null,
+     "land": "IT",
+     "auch": [],
+     "region": "Toskana",
+     "ort": "Buonconvento",
+     "strecken": [
+      {
+       "km": 290,
+       "hm": 5500
+      },
+      {
+       "km": 131.1,
+       "hm": 1990
+      },
+      {
+       "km": 95.7,
+       "hm": 1410
+      },
+      {
+       "km": 67,
+       "hm": 970
+      },
+      {
+       "km": 42.9,
+       "hm": 500
+      }
+     ],
+     "asphalt": false,
+     "lage": [
+      [
+       43.1333,
+       11.4833
+      ]
+     ],
+     "ungefaehr": false,
+     "status": "laut_quelle",
+     "hinweise": [
+      "Die Ultra-Strecke (290 km) startet bereits am Vortag."
+     ],
+     "url": "https://www.eroica.cc/en/events/nova-eroica-buonconvento/"
+    }
+   ],
+   "stand": "2026-12-27T18:02",
+   "fehler": null
+  },
+  "piemontgravel": {
+   "name": "Piemontgravel",
+   "termine": [
+    {
+     "titel": "Piemontgravel",
+     "art": "Bikepacking",
+     "start": "2027-04-15",
+     "ende": "2027-04-18",
+     "land": "IT",
+     "auch": [],
+     "region": "Piemont",
+     "ort": "Bra",
+     "strecken": [
+      {
+       "km": 444,
+       "hm": null
+      },
+      {
+       "km": 333,
+       "hm": null
+      },
+      {
+       "km": 222,
+       "hm": null
+      },
+      {
+       "km": 111,
+       "hm": null
+      }
+     ],
+     "asphalt": false,
+     "lage": [
+      [
+       44.7,
+       7.85
+      ]
+     ],
+     "ungefaehr": false,
+     "status": "laut_quelle",
+     "hinweise": [],
+     "url": "https://piemontgravel.it/"
+    }
+   ],
+   "stand": "2026-12-27T18:02",
+   "fehler": null
+  },
+  "gonzaga": {
+   "name": "Gonzaga Gravel",
+   "termine": [
+    {
+     "titel": "Gonzaga Gravel",
+     "art": "Ausfahrt",
+     "start": "2027-04-18",
+     "ende": null,
+     "land": "IT",
+     "auch": [],
+     "region": "Lombardei",
+     "ort": "Alto Mantovano",
+     "strecken": [],
+     "asphalt": false,
+     "lage": [
+      [
+       45.2981,
+       10.475
+      ]
+     ],
+     "ungefaehr": true,
+     "status": "laut_quelle",
+     "hinweise": [
+      "Ohne Rennwertung."
+     ],
+     "url": "https://www.gonzagagravel.it/"
+    }
+   ],
+   "stand": "2026-12-27T18:02",
+   "fehler": null
+  },
+  "terredipisa": {
+   "name": "Terre di Pisa Bike Trail",
+   "termine": [
+    {
+     "titel": "Terre di Pisa Bike Trail",
+     "art": "Ausfahrt",
+     "start": "2027-04-18",
+     "ende": null,
+     "land": "IT",
+     "auch": [],
+     "region": "Toskana",
+     "ort": "Pisa",
+     "strecken": [],
+     "asphalt": false,
+     "lage": [
+      [
+       43.7167,
+       10.4
+      ]
+     ],
+     "ungefaehr": false,
+     "status": "laut_quelle",
+     "hinweise": [
+      "Asphalt, Schotter und Naturwege gemischt."
+     ],
+     "url": "https://www.terredipisabiketrail.it/evento-2027/"
+    }
+   ],
+   "stand": "2026-12-27T18:02",
+   "fehler": null
+  },
+  "arezzo": {
+   "name": "Arezzo Gravel",
+   "termine": [
+    {
+     "titel": "Arezzo Gravel",
+     "art": "Ausfahrt",
+     "start": "2027-04-24",
+     "ende": null,
+     "land": "IT",
+     "auch": [],
+     "region": "Toskana",
+     "ort": "Arezzo",
+     "strecken": [
+      {
+       "km": 120,
+       "hm": 2100
+      },
+      {
+       "km": 80,
+       "hm": 1300
+      },
+      {
+       "km": 65,
+       "hm": 850
+      },
+      {
+       "km": 50,
+       "hm": 530
+      }
+     ],
+     "asphalt": false,
+     "lage": [
+      [
+       43.4631,
+       11.8781
+      ]
+     ],
+     "ungefaehr": false,
+     "status": "laut_quelle",
+     "hinweise": [],
+     "url": "https://www.arezzogravel.com/"
+    }
+   ],
+   "stand": "2026-12-27T18:02",
+   "fehler": null
+  },
+  "salento": {
+   "name": "Salento Trail",
+   "termine": [
+    {
+     "titel": "Salento Trail",
+     "art": "Bikepacking",
+     "start": "2027-04-24",
+     "ende": null,
+     "land": "IT",
+     "auch": [],
+     "region": "Apulien",
+     "ort": "Salento",
+     "strecken": [
+      {
+       "km": 660,
+       "hm": null
+      },
+      {
+       "km": 400,
+       "hm": null
+      },
+      {
+       "km": 300,
+       "hm": null
+      },
+      {
+       "km": 140,
+       "hm": null
+      },
+      {
+       "km": 116,
+       "hm": null
+      },
+      {
+       "km": 109,
+       "hm": null
+      }
+     ],
+     "asphalt": false,
+     "lage": [
+      [
+       40.0902,
+       18.2999
+      ]
+     ],
+     "ungefaehr": true,
+     "status": "laut_quelle",
+     "hinweise": [],
+     "url": "https://www.salentotrail.it/"
+    }
+   ],
+   "stand": "2026-12-27T18:02",
+   "fehler": null
+  },
+  "shardana": {
+   "name": "SHARDANA Bikeventure",
+   "termine": [
+    {
+     "titel": "SHARDANA Bikeventure",
+     "art": "Bikepacking",
+     "start": "2027-04-25",
+     "ende": null,
+     "land": "IT",
+     "auch": [],
+     "region": "Sardinien",
+     "ort": "Olbia",
+     "strecken": [],
+     "asphalt": false,
+     "lage": [
+      [
+       40.9167,
+       9.5
+      ]
+     ],
+     "ungefaehr": false,
+     "status": "laut_quelle",
+     "hinweise": [
+      "Mehrtägig, die Seite nennt nur den Starttag."
+     ],
+     "url": "https://www.shardanabikeventure.com/"
+    }
+   ],
+   "stand": "2026-12-27T18:02",
+   "fehler": null
+  },
+  "novefossi": {
+   "name": "9 Fossi Gravel",
+   "termine": [
+    {
+     "titel": "9 Fossi Gravel",
+     "art": "Ausfahrt",
+     "start": "2027-04-25",
+     "ende": null,
+     "land": "IT",
+     "auch": [],
+     "region": "Marken",
+     "ort": "Cingoli",
+     "strecken": [],
+     "asphalt": false,
+     "lage": [],
+     "ungefaehr": false,
+     "status": "laut_quelle",
+     "hinweise": [
+      "Datum laut Kalender der Serie Gravel-MTB Tour."
+     ],
+     "url": "https://bike-advisor.it/pages/gravel-mtb-tour"
+    }
+   ],
+   "stand": "2026-12-27T18:02",
+   "fehler": null
+  },
+  "erbt": {
+   "name": "Emilia Romagna Bike Trail (ERBT)",
+   "termine": [
+    {
+     "titel": "Emilia Romagna Bike Trail (ERBT)",
+     "art": "Bikepacking",
+     "start": "2027-04-30",
+     "ende": "2027-05-03",
+     "land": "IT",
+     "auch": [],
+     "region": "Emilia-Romagna",
+     "ort": "Bologna",
+     "strecken": [
+      {
+       "km": 380,
+       "hm": 8000
+      },
+      {
+       "km": 280,
+       "hm": 4500
+      },
+      {
+       "km": 300,
+       "hm": 800
+      }
+     ],
+     "asphalt": false,
+     "lage": [
+      [
+       44.4939,
+       11.3428
+      ]
+     ],
+     "ungefaehr": false,
+     "status": "laut_quelle",
+     "hinweise": [],
+     "url": "https://www.emiliaromagnabiketrail.com/"
+    }
+   ],
+   "stand": "2026-12-27T18:02",
+   "fehler": null
+  },
+  "eroica-prosecco": {
+   "name": "Nova Eroica Prosecco Hills",
+   "termine": [
+    {
+     "titel": "Nova Eroica Prosecco Hills",
+     "art": "Marathon",
+     "start": "2027-05-02",
+     "ende": null,
+     "land": "IT",
+     "auch": [],
+     "region": "Venetien",
+     "ort": "Conegliano",
+     "strecken": [
+      {
+       "km": 119,
+       "hm": 2140
+      },
+      {
+       "km": 94,
+       "hm": 1560
+      },
+      {
+       "km": 55,
+       "hm": 910
+      }
+     ],
+     "asphalt": false,
+     "lage": [
+      [
+       45.8872,
+       12.2969
+      ]
+     ],
+     "ungefaehr": false,
+     "status": "laut_quelle",
+     "hinweise": [],
+     "url": "https://www.eroica.cc/en/events/nova-eroica-prosecco-hills/"
+    }
+   ],
+   "stand": "2026-12-27T18:02",
+   "fehler": null
+  },
+  "gardatrentino": {
+   "name": "Garda Trentino Gravel",
+   "termine": [
+    {
+     "titel": "Garda Trentino Gravel",
+     "art": "Rennen",
+     "start": "2027-05-02",
+     "ende": null,
+     "land": "IT",
+     "auch": [],
+     "region": "Trentino-Südtirol",
+     "ort": "Arco",
+     "strecken": [
+      {
+       "km": 120,
+       "hm": null
+      },
+      {
+       "km": 80,
+       "hm": null
+      }
+     ],
+     "asphalt": false,
+     "lage": [
+      [
+       45.9192,
+       10.8862
+      ]
+     ],
+     "ungefaehr": false,
+     "status": "laut_quelle",
+     "hinweise": [],
+     "url": "https://www.gardatrentinogravel.com/it"
+    }
+   ],
+   "stand": "2026-12-27T18:02",
+   "fehler": null
+  },
+  "venetogravel": {
+   "name": "Veneto Gravel",
+   "termine": [
+    {
+     "titel": "Veneto Gravel",
+     "art": "Bikepacking",
+     "start": "2027-05-07",
+     "ende": "2027-05-12",
+     "land": "IT",
+     "auch": [],
+     "region": "Venetien",
+     "ort": "Bassano del Grappa",
+     "strecken": [
+      {
+       "km": 720,
+       "hm": 4300
+      },
+      {
+       "km": 470,
+       "hm": 4600
+      },
+      {
+       "km": 400,
+       "hm": 2800
+      },
+      {
+       "km": 200,
+       "hm": 2800
+      }
+     ],
+     "asphalt": false,
+     "lage": [
+      [
+       45.7667,
+       11.7342
+      ]
+     ],
+     "ungefaehr": false,
+     "status": "laut_quelle",
+     "hinweise": [
+      "Der Start ist auf die ersten beiden Tage verteilt."
+     ],
+     "url": "https://venetogravel.it/edizione-2027/"
+    }
+   ],
+   "stand": "2026-12-27T18:02",
+   "fehler": null
+  },
+  "todi": {
+   "name": "Todi Bailey Gravel",
+   "termine": [
+    {
+     "titel": "Todi Bailey Gravel",
+     "art": "Ausfahrt",
+     "start": "2027-05-09",
+     "ende": null,
+     "land": "IT",
+     "auch": [],
+     "region": "Umbrien",
+     "ort": "Todi",
+     "strecken": [
+      {
+       "km": 110,
+       "hm": 2100
+      },
+      {
+       "km": 90,
+       "hm": 1800
+      },
+      {
+       "km": 60,
+       "hm": 1200
+      }
+     ],
+     "asphalt": false,
+     "lage": [
+      [
+       42.782,
+       12.4069
+      ]
+     ],
+     "ungefaehr": false,
+     "status": "laut_quelle",
+     "hinweise": [],
+     "url": "https://www.todibaileygravel.it/"
+    }
+   ],
+   "stand": "2026-12-27T18:02",
+   "fehler": null
+  },
+  "squali": {
+   "name": "Squali Gravel",
+   "termine": [
+    {
+     "titel": "Squali Gravel",
+     "art": "Ausfahrt",
+     "start": "2027-05-15",
+     "ende": null,
+     "land": "IT",
+     "auch": [],
+     "region": "Emilia-Romagna",
+     "ort": "Cattolica",
+     "strecken": [
+      {
+       "km": 80,
+       "hm": 1600
+      },
+      {
+       "km": 50,
+       "hm": 700
+      }
+     ],
+     "asphalt": false,
+     "lage": [],
+     "ungefaehr": false,
+     "status": "laut_quelle",
+     "hinweise": [
+      "Ohne Rennwertung."
+     ],
+     "url": "https://bike-advisor.it/pages/squali-gravel"
+    }
+   ],
+   "stand": "2026-12-27T18:02",
+   "fehler": null
+  },
+  "tuscanytrail": {
+   "name": "Tuscany Trail",
+   "termine": [
+    {
+     "titel": "Tuscany Trail",
+     "art": "Bikepacking",
+     "start": "2027-05-19",
+     "ende": "2027-05-25",
+     "land": "IT",
+     "auch": [],
+     "region": "Toskana",
+     "ort": "Campiglia Marittima",
+     "strecken": [
+      {
+       "km": 477,
+       "hm": 5900
+      },
+      {
+       "km": 161,
+       "hm": 1600
+      }
+     ],
+     "asphalt": false,
+     "lage": [
+      [
+       43.0667,
+       10.6167
+      ]
+     ],
+     "ungefaehr": false,
+     "status": "laut_quelle",
+     "hinweise": [],
+     "url": "https://tuscanytrail.it/"
+    }
+   ],
+   "stand": "2026-12-27T18:02",
+   "fehler": null
+  },
+  "vesuvio": {
+   "name": "Vesuvio Gravel",
+   "termine": [
+    {
+     "titel": "Vesuvio Gravel",
+     "art": "Bikepacking",
+     "start": "2027-05-21",
+     "ende": "2027-05-23",
+     "land": "IT",
+     "auch": [],
+     "region": "Kampanien",
+     "ort": "Pozzuoli",
+     "strecken": [
+      {
+       "km": 370,
+       "hm": 4500
+      }
+     ],
+     "asphalt": false,
+     "lage": [
+      [
+       40.8231,
+       14.1222
+      ]
+     ],
+     "ungefaehr": false,
+     "status": "laut_quelle",
+     "hinweise": [],
+     "url": "https://www.vesuviogravel.it/"
+    }
+   ],
+   "stand": "2026-12-27T18:02",
+   "fehler": null
+  },
+  "chianti": {
+   "name": "Chianti Down Country Gravel",
+   "termine": [
+    {
+     "titel": "Chianti Down Country Gravel",
+     "art": "Ausfahrt",
+     "start": "2027-05-22",
+     "ende": "2027-05-23",
+     "land": "IT",
+     "auch": [],
+     "region": "Toskana",
+     "ort": "Greve in Chianti",
+     "strecken": [
+      {
+       "km": 102,
+       "hm": null
+      },
+      {
+       "km": 60,
+       "hm": null
+      },
+      {
+       "km": 42,
+       "hm": null
+      }
+     ],
+     "asphalt": false,
+     "lage": [
+      [
+       43.5833,
+       11.3167
+      ]
+     ],
+     "ungefaehr": false,
+     "status": "laut_quelle",
+     "hinweise": [
+      "Gravel, MTB und E-Bike, die Strecken sind jene für Gravel."
+     ],
+     "url": "https://chiantidowncountry.com/"
+    }
+   ],
+   "stand": "2026-12-27T18:02",
+   "fehler": null
+  },
+  "novecolli": {
+   "name": "Nove Colli Gravel",
+   "termine": [
+    {
+     "titel": "Nove Colli Gravel",
+     "art": "Marathon",
+     "start": "2027-05-23",
+     "ende": null,
+     "land": "IT",
+     "auch": [],
+     "region": "Emilia-Romagna",
+     "ort": "Cesenatico",
+     "strecken": [
+      {
+       "km": 100,
+       "hm": 1596
+      }
+     ],
+     "asphalt": false,
+     "lage": [
+      [
+       44.2012,
+       12.4007
+      ]
+     ],
+     "ungefaehr": false,
+     "status": "laut_quelle",
+     "hinweise": [
+      "Gravel-Strecke der Granfondo Nove Colli."
+     ],
+     "url": "https://www.novecolli.it/index.php?lang=en"
+    }
+   ],
+   "stand": "2026-12-27T18:02",
+   "fehler": null
+  },
+  "italydivide": {
+   "name": "Italy Divide",
+   "termine": [
+    {
+     "titel": "Italy Divide",
+     "art": "Bikepacking",
+     "start": "2027-05-25",
+     "ende": "2027-05-27",
+     "land": "IT",
+     "auch": [],
+     "region": "Apulien",
+     "ort": "Bari, Pompei oder Rom",
+     "strecken": [
+      {
+       "km": 1700,
+       "hm": 27000
+      },
+      {
+       "km": 1200,
+       "hm": 20000
+      },
+      {
+       "km": 700,
+       "hm": 12000
+      }
+     ],
+     "asphalt": false,
+     "lage": [
+      [
+       41.1253,
+       16.8667
+      ],
+      [
+       40.7491,
+       14.5006
+      ],
+      [
+       41.8931,
+       12.4828
+      ]
+     ],
+     "ungefaehr": false,
+     "status": "laut_quelle",
+     "hinweise": [
+      "Drei Startorte (Bari, Pompei, Rom), Ziel ist Torbole am Gardasee. Das Datum meint die Starttage, die Fahrt dauert länger."
+     ],
+     "url": "https://www.italydivide.it/"
+    }
+   ],
+   "stand": "2026-12-27T18:02",
+   "fehler": null
+  },
+  "gigantebianco": {
+   "name": "Gravel del Gigante Bianco",
+   "termine": [
+    {
+     "titel": "Gravel del Gigante Bianco",
+     "art": "Ausfahrt",
+     "start": "2027-05-29",
+     "ende": null,
+     "land": "IT",
+     "auch": [],
+     "region": "Toskana",
+     "ort": "Bettolle",
+     "strecken": [],
+     "asphalt": false,
+     "lage": [
+      [
+       43.2,
+       11.8
+      ]
+     ],
+     "ungefaehr": false,
+     "status": "laut_quelle",
+     "hinweise": [
+      "Datum laut Kalender der Serie Gravel-MTB Tour."
+     ],
+     "url": "https://bike-advisor.it/pages/gravel-mtb-tour"
+    }
+   ],
+   "stand": "2026-12-27T18:02",
+   "fehler": null
+  },
+  "basilicata": {
+   "name": "Basilicata Bike Trail",
+   "termine": [
+    {
+     "titel": "Basilicata Bike Trail",
+     "art": "Bikepacking",
+     "start": "2027-05-29",
+     "ende": "2027-06-02",
+     "land": "IT",
+     "auch": [],
+     "region": "Basilikata",
+     "ort": "Potenza",
+     "strecken": [
+      {
+       "km": 460,
+       "hm": 9770
+      },
+      {
+       "km": 407,
+       "hm": 7930
+      },
+      {
+       "km": 296,
+       "hm": 6000
+      }
+     ],
+     "asphalt": true,
+     "lage": [],
+     "ungefaehr": false,
+     "status": "laut_quelle",
+     "hinweise": [
+      "Schotteranteil laut Veranstalter: 30 % auf 460 km, 20 % auf 296 km. Die Strecke mit 407 km ist reine Straße."
+     ],
+     "url": "https://www.basilicatabiketrail.it/en/"
+    }
+   ],
+   "stand": "2026-12-27T18:02",
+   "fehler": null
+  },
+  "latium": {
+   "name": "Latium Ultra Gravel",
+   "termine": [
+    {
+     "titel": "Latium Ultra Gravel",
+     "art": "Bikepacking",
+     "start": "2027-05-30",
+     "ende": "2027-06-06",
+     "land": "IT",
+     "auch": [],
+     "region": "Latium",
+     "ort": "Rom",
+     "strecken": [
+      {
+       "km": 840,
+       "hm": 12500
+      },
+      {
+       "km": 445,
+       "hm": 6000
+      },
+      {
+       "km": 415,
+       "hm": 6000
+      },
+      {
+       "km": 325,
+       "hm": 6500
+      },
+      {
+       "km": 230,
+       "hm": 2500
+      }
+     ],
+     "asphalt": false,
+     "lage": [
+      [
+       41.8931,
+       12.4828
+      ]
+     ],
+     "ungefaehr": false,
+     "status": "laut_quelle",
+     "hinweise": [
+      "Fünf Strecken mit Start in diesem Zeitraum, Zirka-Angaben."
+     ],
+     "url": "https://www.latiumultragravel.it/"
+    }
+   ],
+   "stand": "2026-12-27T18:02",
+   "fehler": null
+  },
+  "stelvio": {
+   "name": "La Stelvio Santini Gravel",
+   "termine": [
+    {
+     "titel": "La Stelvio Santini Gravel",
+     "art": "Marathon",
+     "start": "2027-06-05",
+     "ende": null,
+     "land": "IT",
+     "auch": [],
+     "region": "Lombardei",
+     "ort": "Bormio",
+     "strecken": [
+      {
+       "km": 70,
+       "hm": 2000
+      },
+      {
+       "km": 44,
+       "hm": 1400
+      }
+     ],
+     "asphalt": false,
+     "lage": [
+      [
+       46.4692,
+       10.3722
+      ]
+     ],
+     "ungefaehr": false,
+     "status": "laut_quelle",
+     "hinweise": [],
+     "url": "https://www.bormio.eu/en/eventi/experience/the-stelvio-santini-gravel"
+    }
+   ],
+   "stand": "2026-12-27T18:02",
+   "fehler": null
+  },
+  "eroica-gransasso": {
+   "name": "Nova Eroica Gran Sasso",
+   "termine": [
+    {
+     "titel": "Nova Eroica Gran Sasso",
+     "art": "Marathon",
+     "start": "2027-06-05",
+     "ende": null,
+     "land": "IT",
+     "auch": [],
+     "region": "Abruzzen",
+     "ort": "Castel del Monte",
+     "strecken": [
+      {
+       "km": 133,
+       "hm": 2880
+      },
+      {
+       "km": 102,
+       "hm": 2250
+      },
+      {
+       "km": 84,
+       "hm": 1620
+      },
+      {
+       "km": 40,
+       "hm": 1100
+      }
+     ],
+     "asphalt": false,
+     "lage": [
+      [
+       42.3654,
+       13.7259
+      ]
+     ],
+     "ungefaehr": false,
+     "status": "laut_quelle",
+     "hinweise": [],
+     "url": "https://www.eroica.cc/en/events/nova-eroica-gran-sasso/"
+    }
+   ],
+   "stand": "2026-12-27T18:02",
+   "fehler": null
+  },
+  "abruzzotrail": {
+   "name": "Abruzzo Trail",
+   "termine": [
+    {
+     "titel": "Abruzzo Trail",
+     "art": "Bikepacking",
+     "start": "2027-06-18",
+     "ende": null,
+     "land": "IT",
+     "auch": [],
+     "region": "Abruzzen",
+     "ort": "Roseto degli Abruzzi",
+     "strecken": [
+      {
+       "km": 480,
+       "hm": 7200
+      },
+      {
+       "km": 350,
+       "hm": 4700
+      },
+      {
+       "km": 200,
+       "hm": 3500
+      }
+     ],
+     "asphalt": false,
+     "lage": [
+      [
+       42.6833,
+       14.0167
+      ]
+     ],
+     "ungefaehr": false,
+     "status": "laut_quelle",
+     "hinweise": [
+      "Mehrtägig, die Seite nennt nur den Starttag."
+     ],
+     "url": "https://abruzzotrail.it/"
+    }
+   ],
+   "stand": "2026-12-27T18:02",
+   "fehler": null
+  },
+  "assietta": {
+   "name": "Assietta Legend, Gravel Race",
+   "termine": [
+    {
+     "titel": "Assietta Legend, Gravel Race",
+     "art": "Rennen",
+     "start": "2027-07-17",
+     "ende": null,
+     "land": "IT",
+     "auch": [],
+     "region": "Piemont",
+     "ort": "Sestriere",
+     "strecken": [],
+     "asphalt": false,
+     "lage": [
+      [
+       44.9582,
+       6.8788
+      ]
+     ],
+     "ungefaehr": false,
+     "status": "laut_quelle",
+     "hinweise": [],
+     "url": "https://www.assiettalegend.it/index.php/it/"
+    }
+   ],
+   "stand": "2026-12-27T18:02",
+   "fehler": null
+  },
+  "sneak-extended": {
+   "name": "Sneak Peaks, Extended Cut",
+   "termine": [
+    {
+     "titel": "Sneak Peaks, Extended Cut",
+     "art": "Bikepacking",
+     "start": "2027-08-25",
+     "ende": null,
+     "land": "IT",
+     "auch": [],
+     "region": "Trentino-Südtirol",
+     "ort": "Bozen",
+     "strecken": [
+      {
+       "km": 1000,
+       "hm": null
+      }
+     ],
+     "asphalt": false,
+     "lage": [
+      [
+       46.4981,
+       11.3548
+      ]
+     ],
+     "ungefaehr": false,
+     "status": "laut_quelle",
+     "hinweise": [
+      "Unsupported auf Schotter, Asphalt und alpinen Wegen. Mehrtägig, das Datum ist der Start."
+     ],
+     "url": "https://www.orbit360.cc/sneak-peaks"
+    }
+   ],
+   "stand": "2026-12-27T18:02",
+   "fehler": null
+  },
+  "sneak-directors": {
+   "name": "Sneak Peaks, Director’s Cut",
+   "termine": [
+    {
+     "titel": "Sneak Peaks, Director’s Cut",
+     "art": "Bikepacking",
+     "start": "2027-08-29",
+     "ende": null,
+     "land": "IT",
+     "auch": [],
+     "region": "Trentino-Südtirol",
+     "ort": "Bozen",
+     "strecken": [
+      {
+       "km": 500,
+       "hm": null
+      }
+     ],
+     "asphalt": false,
+     "lage": [
+      [
+       46.4981,
+       11.3548
+      ]
+     ],
+     "ungefaehr": false,
+     "status": "laut_quelle",
+     "hinweise": [
+      "Unsupported auf Schotter, Asphalt und alpinen Wegen. Mehrtägig, das Datum ist der Start."
+     ],
+     "url": "https://www.orbit360.cc/sneak-peaks"
+    }
+   ],
+   "stand": "2026-12-27T18:02",
+   "fehler": null
+  },
+  "spoletonorcia": {
+   "name": "La Spoletonorcia Gravel",
+   "termine": [
+    {
+     "titel": "La Spoletonorcia Gravel",
+     "art": "Ausfahrt",
+     "start": "2027-09-05",
+     "ende": null,
+     "land": "IT",
+     "auch": [],
+     "region": "Umbrien",
+     "ort": "Scheggino",
+     "strecken": [],
+     "asphalt": false,
+     "lage": [
+      [
+       42.7125,
+       12.8311
+      ]
+     ],
+     "ungefaehr": false,
+     "status": "laut_quelle",
+     "hinweise": [
+      "Datum laut Kalender der Serie Gravel-MTB Tour."
+     ],
+     "url": "https://bike-advisor.it/pages/gravel-mtb-tour"
+    }
+   ],
+   "stand": "2026-12-27T18:02",
+   "fehler": null
+  },
+  "eroica-ivrea": {
+   "name": "Nova Eroica Ivrea",
+   "termine": [
+    {
+     "titel": "Nova Eroica Ivrea",
+     "art": "Marathon",
+     "start": "2027-09-12",
+     "ende": null,
+     "land": "IT",
+     "auch": [],
+     "region": "Piemont",
+     "ort": "Ivrea",
+     "strecken": [
+      {
+       "km": 140,
+       "hm": 1500
+      },
+      {
+       "km": 97.4,
+       "hm": 980
+      },
+      {
+       "km": 50,
+       "hm": 450
+      }
+     ],
+     "asphalt": false,
+     "lage": [
+      [
+       45.4674,
+       7.8748
+      ]
+     ],
+     "ungefaehr": false,
+     "status": "laut_quelle",
+     "hinweise": [],
+     "url": "https://www.eroica.cc/en/events/nova-eroica-ivrea/"
+    }
+   ],
+   "stand": "2026-12-27T18:02",
+   "fehler": null
+  },
+  "istraland": {
+   "name": "Istra Land",
+   "termine": [
+    {
+     "titel": "Istra Land",
+     "art": "Bikepacking",
+     "start": "2027-09-17",
+     "ende": "2027-09-20",
+     "land": "IT",
+     "auch": [
+      "SI"
+     ],
+     "region": "Friaul-Julisch Venetien",
+     "ort": "Triest",
+     "strecken": [
+      {
+       "km": 400,
+       "hm": 5000
+      }
+     ],
+     "asphalt": false,
+     "lage": [
+      [
+       45.6333,
+       13.8
+      ]
+     ],
+     "ungefaehr": true,
+     "status": "laut_quelle",
+     "hinweise": [
+      "Die Strecke führt auch durch Istrien. Den genauen Startort bitte beim Veranstalter nachsehen."
+     ],
+     "url": "https://www.istraland.cc/"
+    }
+   ],
+   "stand": "2026-12-27T18:02",
+   "fehler": null
+  },
+  "trentinogravel": {
+   "name": "Trentino Gravel",
+   "termine": [
+    {
+     "titel": "Trentino Gravel",
+     "art": "Bikepacking",
+     "start": "2027-09-23",
+     "ende": "2027-09-29",
+     "land": "IT",
+     "auch": [],
+     "region": "Trentino-Südtirol",
+     "ort": "Rovereto",
+     "strecken": [
+      {
+       "km": 371,
+       "hm": 7400
+      },
+      {
+       "km": 353,
+       "hm": 6740
+      },
+      {
+       "km": 210,
+       "hm": 3000
+      }
+     ],
+     "asphalt": false,
+     "lage": [
+      [
+       45.8833,
+       11.0342
+      ]
+     ],
+     "ungefaehr": false,
+     "status": "laut_quelle",
+     "hinweise": [],
+     "url": "https://trentinogravel.com/"
+    }
+   ],
+   "stand": "2026-12-27T18:02",
+   "fehler": null
+  },
+  "whygravel": {
+   "name": "Why Gravel Alto Vicentino",
+   "termine": [
+    {
+     "titel": "Why Gravel Alto Vicentino",
+     "art": "Ausfahrt",
+     "start": "2027-09-26",
+     "ende": null,
+     "land": "IT",
+     "auch": [],
+     "region": "Venetien",
+     "ort": "Alto Vicentino",
+     "strecken": [],
+     "asphalt": false,
+     "lage": [
+      [
+       45.7139,
+       11.3573
+      ]
+     ],
+     "ungefaehr": true,
+     "status": "laut_quelle",
+     "hinweise": [
+      "Datum laut Kalender der Serie Gravel-MTB Tour."
+     ],
+     "url": "https://bike-advisor.it/pages/gravel-mtb-tour"
+    }
+   ],
+   "stand": "2026-12-27T18:02",
+   "fehler": null
+  },
+  "abruzzogravel": {
+   "name": "Abruzzo Gravel",
+   "termine": [
+    {
+     "titel": "Abruzzo Gravel",
+     "art": "Bikepacking",
+     "start": "2027-10-07",
+     "ende": "2027-10-10",
+     "land": "IT",
+     "auch": [],
+     "region": "Abruzzen",
+     "ort": "Popoli Terme",
+     "strecken": [
+      {
+       "km": 164,
+       "hm": 3160
+      },
+      {
+       "km": 157,
+       "hm": 2680
+      },
+      {
+       "km": 130,
+       "hm": 3310
+      }
+     ],
+     "asphalt": false,
+     "lage": [
+      [
+       42.1708,
+       13.8317
+      ]
+     ],
+     "ungefaehr": false,
+     "status": "laut_quelle",
+     "hinweise": [],
+     "url": "https://www.abruzzogravel.com/"
+    }
+   ],
+   "stand": "2026-12-27T18:02",
+   "fehler": null
+  },
+  "parenzana": {
+   "name": "Parenzana Gravel Race",
+   "termine": [
+    {
+     "titel": "Parenzana Gravel Race",
+     "art": "Rennen",
+     "start": "2027-02-14",
+     "ende": null,
+     "land": "SI",
+     "auch": [],
+     "region": "Primorska",
+     "ort": "Portorož",
+     "strecken": [
+      {
+       "km": 88,
+       "hm": null
+      },
+      {
+       "km": 50,
+       "hm": null
+      },
+      {
+       "km": 30,
+       "hm": null
+      }
+     ],
+     "asphalt": false,
+     "lage": [
+      [
+       45.5167,
+       13.58
+      ]
+     ],
+     "ungefaehr": false,
+     "status": "laut_quelle",
+     "hinweise": [
+      "Die Starts liegen in Kroatien, das Ziel ist Portorož."
+     ],
+     "url": "https://fatburn.si/5-parenzana-gravel-race-2027-prijava-2/"
+    }
+   ],
+   "stand": "2026-12-27T18:02",
+   "fehler": null
+  },
+  "greenborder": {
+   "name": "Green Border Gravel",
+   "termine": [
+    {
+     "titel": "Green Border Gravel",
+     "art": "Bikepacking",
+     "start": "2027-04-16",
+     "ende": "2027-04-18",
+     "land": "SI",
+     "auch": [],
+     "region": "Dolenjska",
+     "ort": "Novo mesto",
+     "strecken": [
+      {
+       "km": 400,
+       "hm": 7000
+      }
+     ],
+     "asphalt": false,
+     "lage": [
+      [
+       45.7981,
+       15.1628
+      ]
+     ],
+     "ungefaehr": false,
+     "status": "laut_quelle",
+     "hinweise": [],
+     "url": "https://www.greenbordergravel.cc/"
+    }
+   ],
+   "stand": "2026-12-27T18:02",
+   "fehler": null
+  },
+  "transbalkan": {
+   "name": "Trans Balkan Race",
+   "termine": [
+    {
+     "titel": "Trans Balkan Race",
+     "art": "Bikepacking",
+     "start": "2027-05-28",
+     "ende": "2027-06-06",
+     "land": "SI",
+     "auch": [],
+     "region": "",
+     "ort": "",
+     "strecken": [
+      {
+       "km": 1400,
+       "hm": 30000
+      }
+     ],
+     "asphalt": false,
+     "lage": [],
+     "ungefaehr": false,
+     "status": "laut_quelle",
+     "hinweise": [
+      "Von Slowenien durch Kroatien und Bosnien-Herzegowina nach Montenegro. Den Startort nennt die Startseite nicht."
+     ],
+     "url": "https://www.transbalkanrace.com/"
+    }
+   ],
+   "stand": "2026-12-27T18:02",
+   "fehler": null
+  },
+  "barjanka": {
+   "name": "Barjanka",
+   "termine": [
+    {
+     "titel": "Barjanka",
+     "art": "Ausfahrt",
+     "start": "2027-06-12",
+     "ende": null,
+     "land": "SI",
+     "auch": [],
+     "region": "Osrednja Slovenija",
+     "ort": "Ljubljana",
+     "strecken": [
+      {
+       "km": 77,
+       "hm": null
+      }
+     ],
+     "asphalt": false,
+     "lage": [
+      [
+       46.0514,
+       14.5061
+      ]
+     ],
+     "ungefaehr": false,
+     "status": "laut_quelle",
+     "hinweise": [
+      "Gemütliche Ausfahrt durch das Laibacher Moor mit Schotterabschnitten, ohne Zeitnehmung."
+     ],
+     "url": "https://franja.org/en/barjanka/"
+    }
+   ],
+   "stand": "2026-12-27T18:02",
+   "fehler": null
+  },
+  "uci": {
+   "name": "UCI Gravel World Series",
+   "termine": [
+    {
+     "titel": "Wörthersee Gravel Race",
+     "art": "Rennen",
+     "start": "2027-04-18",
+     "ende": null,
+     "land": "AT",
+     "auch": [],
+     "region": "",
+     "ort": "Velden am Worthersee",
+     "strecken": [],
+     "asphalt": false,
+     "lage": [],
+     "ungefaehr": false,
+     "status": "laut_quelle",
+     "hinweise": [
+      "Teil der UCI Gravel World Series."
+     ],
+     "url": "https://ucigravelworldseries.com/en/veldamworthersee/"
+    },
+    {
+     "titel": "Garda Trentino Gravel",
+     "art": "Rennen",
+     "start": "2027-05-02",
+     "ende": null,
+     "land": "IT",
+     "auch": [],
+     "region": "",
+     "ort": "Arco",
+     "strecken": [],
+     "asphalt": false,
+     "lage": [],
+     "ungefaehr": false,
+     "status": "laut_quelle",
+     "hinweise": [
+      "Teil der UCI Gravel World Series."
+     ],
+     "url": "https://ucigravelworldseries.com/en/arco/"
+    }
+   ],
+   "stand": "2026-12-27T18:02",
+   "fehler": null
+  },
+  "cyclingaustria": {
+   "name": "Cycling Austria, Rennkalender",
+   "termine": [],
+   "stand": "2026-12-27T18:02",
+   "fehler": null
+  },
+  "prijavim": {
+   "name": "prijavim.se, Anmeldeplattform Slowenien (iCal)",
+   "termine": [],
+   "stand": "2026-12-27T18:02",
+   "fehler": null
+  },
+  "ari": {
+   "name": "Audax Randonneur Italia, Gravel-Randonnées",
+   "termine": [
+    {
+     "titel": "La Rivoluzionaria di Palermo",
+     "art": "Brevet",
+     "start": "2027-01-17",
+     "ende": null,
+     "land": "IT",
+     "auch": [],
+     "region": "Sizilien",
+     "ort": "Palermo",
+     "strecken": [
+      {
+       "km": 100,
+       "hm": 2000
+      }
+     ],
+     "asphalt": false,
+     "lage": [],
+     "ungefaehr": false,
+     "status": "laut_quelle",
+     "hinweise": [
+      "Randonnée im Kalender der Audax Randonneur Italia (ARI), ohne Rennwertung."
+     ],
+     "url": "https://www.audaxitalia.it/index.php?pg=calendario_bor_ari&org=157&obid=4282"
+    },
+    {
+     "titel": "Gravel dei Saraceni",
+     "art": "Brevet",
+     "start": "2027-02-07",
+     "ende": null,
+     "land": "IT",
+     "auch": [],
+     "region": "Ligurien",
+     "ort": "Finale Ligure",
+     "strecken": [
+      {
+       "km": 70,
+       "hm": 980
+      }
+     ],
+     "asphalt": false,
+     "lage": [],
+     "ungefaehr": false,
+     "status": "laut_quelle",
+     "hinweise": [
+      "Randonnée im Kalender der Audax Randonneur Italia (ARI), ohne Rennwertung."
+     ],
+     "url": "https://www.audaxitalia.it/index.php?pg=calendario_bor_ari&org=209&obid=4218"
+    },
+    {
+     "titel": "Rando D'Inverno - Gravel",
+     "art": "Brevet",
+     "start": "2027-02-07",
+     "ende": null,
+     "land": "IT",
+     "auch": [],
+     "region": "Lombardei",
+     "ort": "Nerviano",
+     "strecken": [
+      {
+       "km": 75,
+       "hm": 600
+      }
+     ],
+     "asphalt": false,
+     "lage": [],
+     "ungefaehr": false,
+     "status": "laut_quelle",
+     "hinweise": [
+      "Randonnée im Kalender der Audax Randonneur Italia (ARI), ohne Rennwertung."
+     ],
+     "url": "https://www.audaxitalia.it/index.php?pg=calendario_bor_ari&org=105&obid=4164"
+    },
+    {
+     "titel": "RandoDerghen Offroad",
+     "art": "Brevet",
+     "start": "2027-02-21",
+     "ende": null,
+     "land": "IT",
+     "auch": [],
+     "region": "Lombardei",
+     "ort": "Milano",
+     "strecken": [
+      {
+       "km": 100,
+       "hm": 1000
+      }
+     ],
+     "asphalt": false,
+     "lage": [],
+     "ungefaehr": false,
+     "status": "laut_quelle",
+     "hinweise": [
+      "Randonnée im Kalender der Audax Randonneur Italia (ARI), ohne Rennwertung."
+     ],
+     "url": "https://www.audaxitalia.it/index.php?pg=calendario_bor_ari&org=244&obid=4318"
+    },
+    {
+     "titel": "Gravel Nel Parco del Ticino",
+     "art": "Brevet",
+     "start": "2027-03-07",
+     "ende": null,
+     "land": "IT",
+     "auch": [],
+     "region": "Lombardei",
+     "ort": "Nerviano",
+     "strecken": [
+      {
+       "km": 100,
+       "hm": 400
+      }
+     ],
+     "asphalt": false,
+     "lage": [],
+     "ungefaehr": false,
+     "status": "laut_quelle",
+     "hinweise": [
+      "Randonnée im Kalender der Audax Randonneur Italia (ARI), ohne Rennwertung."
+     ],
+     "url": "https://www.audaxitalia.it/index.php?pg=calendario_bor_ari&org=141&obid=4172"
+    },
+    {
+     "titel": "RandoGravel Federiciana",
+     "art": "Brevet",
+     "start": "2027-03-07",
+     "ende": null,
+     "land": "IT",
+     "auch": [],
+     "region": "Apulien",
+     "ort": "Foggia",
+     "strecken": [
+      {
+       "km": 120,
+       "hm": 120
+      }
+     ],
+     "asphalt": false,
+     "lage": [],
+     "ungefaehr": false,
+     "status": "laut_quelle",
+     "hinweise": [
+      "Randonnée im Kalender der Audax Randonneur Italia (ARI), ohne Rennwertung."
+     ],
+     "url": "https://www.audaxitalia.it/index.php?pg=calendario_bor_ari&org=421&obid=4420"
+    },
+    {
+     "titel": "Rando Napoli Gravel",
+     "art": "Brevet",
+     "start": "2027-03-14",
+     "ende": null,
+     "land": "IT",
+     "auch": [],
+     "region": "Kampanien",
+     "ort": "Torre del Greco",
+     "strecken": [
+      {
+       "km": 100,
+       "hm": 2000
+      }
+     ],
+     "asphalt": false,
+     "lage": [],
+     "ungefaehr": false,
+     "status": "laut_quelle",
+     "hinweise": [
+      "Randonnée im Kalender der Audax Randonneur Italia (ARI), ohne Rennwertung."
+     ],
+     "url": "https://www.audaxitalia.it/index.php?pg=calendario_bor_ari&org=239&obid=4327"
+    },
+    {
+     "titel": "GranMilan Oltrepò Gravel",
+     "art": "Brevet",
+     "start": "2027-03-21",
+     "ende": null,
+     "land": "IT",
+     "auch": [],
+     "region": "Lombardei",
+     "ort": "Lacchiarella",
+     "strecken": [
+      {
+       "km": 140,
+       "hm": 1200
+      },
+      {
+       "km": 90,
+       "hm": 250
+      }
+     ],
+     "asphalt": false,
+     "lage": [],
+     "ungefaehr": false,
+     "status": "laut_quelle",
+     "hinweise": [
+      "Randonnée im Kalender der Audax Randonneur Italia (ARI), ohne Rennwertung."
+     ],
+     "url": "https://www.audaxitalia.it/index.php?pg=calendario_bor_ari&org=258&obid=4231"
+    },
+    {
+     "titel": "Bufalus Ora Gravel...Lona",
+     "art": "Brevet",
+     "start": "2027-03-27",
+     "ende": null,
+     "land": "IT",
+     "auch": [],
+     "region": "Lombardei",
+     "ort": "Boffalora sopra Ticino",
+     "strecken": [
+      {
+       "km": 100,
+       "hm": 300
+      },
+      {
+       "km": 130,
+       "hm": 300
+      },
+      {
+       "km": 70,
+       "hm": 100
+      }
+     ],
+     "asphalt": false,
+     "lage": [],
+     "ungefaehr": false,
+     "status": "laut_quelle",
+     "hinweise": [
+      "Randonnée im Kalender der Audax Randonneur Italia (ARI), ohne Rennwertung."
+     ],
+     "url": "https://www.audaxitalia.it/index.php?pg=calendario_bor_ari&org=349&obid=4363"
+    },
+    {
+     "titel": "Passolentour Gravel",
+     "art": "Brevet",
+     "start": "2027-04-10",
+     "ende": null,
+     "land": "IT",
+     "auch": [],
+     "region": "Lombardei",
+     "ort": "Rovellasca",
+     "strecken": [
+      {
+       "km": 111,
+       "hm": 1024
+      },
+      {
+       "km": 70,
+       "hm": 345
+      }
+     ],
+     "asphalt": false,
+     "lage": [],
+     "ungefaehr": false,
+     "status": "laut_quelle",
+     "hinweise": [
+      "Randonnée im Kalender der Audax Randonneur Italia (ARI), ohne Rennwertung."
+     ],
+     "url": "https://www.audaxitalia.it/index.php?pg=calendario_bor_ari&org=116&obid=4238"
+    },
+    {
+     "titel": "Florence Gravel Due Paludi",
+     "art": "Brevet",
+     "start": "2027-04-17",
+     "ende": null,
+     "land": "IT",
+     "auch": [],
+     "region": "Toskana",
+     "ort": "Fucecchio",
+     "strecken": [
+      {
+       "km": 115,
+       "hm": 500
+      }
+     ],
+     "asphalt": false,
+     "lage": [],
+     "ungefaehr": false,
+     "status": "laut_quelle",
+     "hinweise": [
+      "Randonnée im Kalender der Audax Randonneur Italia (ARI), ohne Rennwertung."
+     ],
+     "url": "https://www.audaxitalia.it/index.php?pg=calendario_bor_ari&org=323&obid=4187"
+    },
+    {
+     "titel": "RandoGravel Gargano",
+     "art": "Brevet",
+     "start": "2027-04-18",
+     "ende": null,
+     "land": "IT",
+     "auch": [],
+     "region": "Apulien",
+     "ort": "Lesina",
+     "strecken": [
+      {
+       "km": 130,
+       "hm": 1100
+      }
+     ],
+     "asphalt": false,
+     "lage": [],
+     "ungefaehr": false,
+     "status": "laut_quelle",
+     "hinweise": [
+      "Randonnée im Kalender der Audax Randonneur Italia (ARI), ohne Rennwertung."
+     ],
+     "url": "https://www.audaxitalia.it/index.php?pg=calendario_bor_ari&org=302&obid=4351"
+    },
+    {
+     "titel": "Brigante Trail Experience",
+     "art": "Brevet",
+     "start": "2027-04-24",
+     "ende": null,
+     "land": "IT",
+     "auch": [],
+     "region": "Basilikata",
+     "ort": "Melfi",
+     "strecken": [
+      {
+       "km": 220,
+       "hm": 4500
+      }
+     ],
+     "asphalt": false,
+     "lage": [],
+     "ungefaehr": false,
+     "status": "laut_quelle",
+     "hinweise": [
+      "Randonnée im Kalender der Audax Randonneur Italia (ARI), ohne Rennwertung."
+     ],
+     "url": "https://www.audaxitalia.it/index.php?pg=calendario_bor_ari&org=219&obid=4433"
+    },
+    {
+     "titel": "Un Giorno da Brigante",
+     "art": "Brevet",
+     "start": "2027-04-25",
+     "ende": null,
+     "land": "IT",
+     "auch": [],
+     "region": "Basilikata",
+     "ort": "Melfi",
+     "strecken": [
+      {
+       "km": 90,
+       "hm": 1700
+      }
+     ],
+     "asphalt": false,
+     "lage": [],
+     "ungefaehr": false,
+     "status": "laut_quelle",
+     "hinweise": [
+      "Randonnée im Kalender der Audax Randonneur Italia (ARI), ohne Rennwertung."
+     ],
+     "url": "https://www.audaxitalia.it/index.php?pg=calendario_bor_ari&org=219&obid=4434"
+    },
+    {
+     "titel": "Classic Erbt",
+     "art": "Brevet",
+     "start": "2027-04-30",
+     "ende": null,
+     "land": "IT",
+     "auch": [],
+     "region": "Emilia-Romagna",
+     "ort": "Bologna",
+     "strecken": [
+      {
+       "km": 385,
+       "hm": 8200
+      },
+      {
+       "km": 280,
+       "hm": 4200
+      },
+      {
+       "km": 300,
+       "hm": 600
+      }
+     ],
+     "asphalt": false,
+     "lage": [],
+     "ungefaehr": false,
+     "status": "laut_quelle",
+     "hinweise": [
+      "Randonnée im Kalender der Audax Randonneur Italia (ARI), ohne Rennwertung."
+     ],
+     "url": "https://www.audaxitalia.it/index.php?pg=calendario_bor_ari&org=416&obid=4452"
+    },
+    {
+     "titel": "Dairando Gravel",
+     "art": "Brevet",
+     "start": "2027-05-01",
+     "ende": null,
+     "land": "IT",
+     "auch": [],
+     "region": "Lombardei",
+     "ort": "Dairago",
+     "strecken": [
+      {
+       "km": 85,
+       "hm": 400
+      }
+     ],
+     "asphalt": false,
+     "lage": [],
+     "ungefaehr": false,
+     "status": "laut_quelle",
+     "hinweise": [
+      "Randonnée im Kalender der Audax Randonneur Italia (ARI), ohne Rennwertung."
+     ],
+     "url": "https://www.audaxitalia.it/index.php?pg=calendario_bor_ari&org=378&obid=4268"
+    },
+    {
+     "titel": "Florence Elba Gravel",
+     "art": "Brevet",
+     "start": "2027-05-01",
+     "ende": null,
+     "land": "IT",
+     "auch": [],
+     "region": "Toskana",
+     "ort": "Capoliveri",
+     "strecken": [
+      {
+       "km": 87,
+       "hm": 1400
+      }
+     ],
+     "asphalt": false,
+     "lage": [],
+     "ungefaehr": false,
+     "status": "laut_quelle",
+     "hinweise": [
+      "Randonnée im Kalender der Audax Randonneur Italia (ARI), ohne Rennwertung."
+     ],
+     "url": "https://www.audaxitalia.it/index.php?pg=calendario_bor_ari&org=323&obid=4205"
+    },
+    {
+     "titel": "Randogravel dei Calanki II Edizione",
+     "art": "Brevet",
+     "start": "2027-05-02",
+     "ende": null,
+     "land": "IT",
+     "auch": [],
+     "region": "Basilikata",
+     "ort": "Montalbano Jonico",
+     "strecken": [
+      {
+       "km": 90,
+       "hm": 1000
+      }
+     ],
+     "asphalt": false,
+     "lage": [],
+     "ungefaehr": false,
+     "status": "laut_quelle",
+     "hinweise": [
+      "Randonnée im Kalender der Audax Randonneur Italia (ARI), ohne Rennwertung."
+     ],
+     "url": "https://www.audaxitalia.it/index.php?pg=calendario_bor_ari&org=425&obid=4454"
+    },
+    {
+     "titel": "Parasio Social Bike",
+     "art": "Brevet",
+     "start": "2027-05-09",
+     "ende": null,
+     "land": "IT",
+     "auch": [],
+     "region": "Ligurien",
+     "ort": "San Lorenzo al Mare",
+     "strecken": [
+      {
+       "km": 85,
+       "hm": 1300
+      }
+     ],
+     "asphalt": false,
+     "lage": [],
+     "ungefaehr": false,
+     "status": "laut_quelle",
+     "hinweise": [
+      "Randonnée im Kalender der Audax Randonneur Italia (ARI), ohne Rennwertung."
+     ],
+     "url": "https://www.audaxitalia.it/index.php?pg=calendario_bor_ari&org=255&obid=4484"
+    },
+    {
+     "titel": "Giropizza in Gravel",
+     "art": "Brevet",
+     "start": "2027-05-16",
+     "ende": null,
+     "land": "IT",
+     "auch": [],
+     "region": "Lombardei",
+     "ort": "Albuzzano",
+     "strecken": [
+      {
+       "km": 100,
+       "hm": 600
+      }
+     ],
+     "asphalt": false,
+     "lage": [],
+     "ungefaehr": false,
+     "status": "laut_quelle",
+     "hinweise": [
+      "Randonnée im Kalender der Audax Randonneur Italia (ARI), ohne Rennwertung."
+     ],
+     "url": "https://www.audaxitalia.it/index.php?pg=calendario_bor_ari&org=308&obid=4497"
+    },
+    {
+     "titel": "Seconda tappa Vesuvio Gravel",
+     "art": "Brevet",
+     "start": "2027-05-22",
+     "ende": null,
+     "land": "IT",
+     "auch": [],
+     "region": "Kampanien",
+     "ort": "San Martino Valle Caudina",
+     "strecken": [
+      {
+       "km": 100,
+       "hm": 1500
+      }
+     ],
+     "asphalt": false,
+     "lage": [],
+     "ungefaehr": false,
+     "status": "laut_quelle",
+     "hinweise": [
+      "Randonnée im Kalender der Audax Randonneur Italia (ARI), ohne Rennwertung."
+     ],
+     "url": "https://www.audaxitalia.it/index.php?pg=calendario_bor_ari&org=239&obid=4329"
+    },
+    {
+     "titel": "Terza tappa Vesuvio Gravel",
+     "art": "Brevet",
+     "start": "2027-05-23",
+     "ende": null,
+     "land": "IT",
+     "auch": [],
+     "region": "Kampanien",
+     "ort": "Pietravairano",
+     "strecken": [
+      {
+       "km": 100,
+       "hm": 1500
+      }
+     ],
+     "asphalt": false,
+     "lage": [],
+     "ungefaehr": false,
+     "status": "laut_quelle",
+     "hinweise": [
+      "Randonnée im Kalender der Audax Randonneur Italia (ARI), ohne Rennwertung."
+     ],
+     "url": "https://www.audaxitalia.it/index.php?pg=calendario_bor_ari&org=239&obid=4330"
+    },
+    {
+     "titel": "Gravel Reale Borbonica",
+     "art": "Brevet",
+     "start": "2027-05-30",
+     "ende": null,
+     "land": "IT",
+     "auch": [],
+     "region": "Kampanien",
+     "ort": "Piana di Monte Verna",
+     "strecken": [
+      {
+       "km": 100,
+       "hm": 1200
+      }
+     ],
+     "asphalt": false,
+     "lage": [],
+     "ungefaehr": false,
+     "status": "laut_quelle",
+     "hinweise": [
+      "Randonnée im Kalender der Audax Randonneur Italia (ARI), ohne Rennwertung."
+     ],
+     "url": "https://www.audaxitalia.it/index.php?pg=calendario_bor_ari&org=333&obid=4441"
+    },
+    {
+     "titel": "Cicloponente",
+     "art": "Brevet",
+     "start": "2027-06-06",
+     "ende": null,
+     "land": "IT",
+     "auch": [],
+     "region": "Ligurien",
+     "ort": "Orco Feglino",
+     "strecken": [
+      {
+       "km": 70,
+       "hm": 1300
+      }
+     ],
+     "asphalt": false,
+     "lage": [],
+     "ungefaehr": false,
+     "status": "laut_quelle",
+     "hinweise": [
+      "Randonnée im Kalender der Audax Randonneur Italia (ARI), ohne Rennwertung."
+     ],
+     "url": "https://www.audaxitalia.it/index.php?pg=calendario_bor_ari&org=209&obid=4492"
+    },
+    {
+     "titel": "GravelHombre",
+     "art": "Brevet",
+     "start": "2027-06-19",
+     "ende": null,
+     "land": "IT",
+     "auch": [],
+     "region": "Venetien",
+     "ort": "Ponte di Piave",
+     "strecken": [
+      {
+       "km": 200,
+       "hm": 1000
+      }
+     ],
+     "asphalt": false,
+     "lage": [],
+     "ungefaehr": false,
+     "status": "laut_quelle",
+     "hinweise": [
+      "Randonnée im Kalender der Audax Randonneur Italia (ARI), ohne Rennwertung."
+     ],
+     "url": "https://www.audaxitalia.it/index.php?pg=calendario_bor_ari&org=351&obid=4506"
+    },
+    {
+     "titel": "2^ Dorsale dei Nebrodi randonnèe",
+     "art": "Brevet",
+     "start": "2027-06-20",
+     "ende": null,
+     "land": "IT",
+     "auch": [],
+     "region": "Sizilien",
+     "ort": "Santo Stefano di Camastra",
+     "strecken": [
+      {
+       "km": 180,
+       "hm": 2920
+      }
+     ],
+     "asphalt": false,
+     "lage": [],
+     "ungefaehr": false,
+     "status": "laut_quelle",
+     "hinweise": [
+      "Randonnée im Kalender der Audax Randonneur Italia (ARI), ohne Rennwertung."
+     ],
+     "url": "https://www.audaxitalia.it/index.php?pg=calendario_bor_ari&org=157&obid=4505"
+    },
+    {
+     "titel": "Plodio in Gravel",
+     "art": "Brevet",
+     "start": "2027-06-20",
+     "ende": null,
+     "land": "IT",
+     "auch": [],
+     "region": "Ligurien",
+     "ort": "Plodio",
+     "strecken": [
+      {
+       "km": 69,
+       "hm": 1100
+      },
+      {
+       "km": 100,
+       "hm": 2350
+      },
+      {
+       "km": 80,
+       "hm": 1880
+      }
+     ],
+     "asphalt": false,
+     "lage": [],
+     "ungefaehr": false,
+     "status": "laut_quelle",
+     "hinweise": [
+      "Randonnée im Kalender der Audax Randonneur Italia (ARI), ohne Rennwertung."
+     ],
+     "url": "https://www.audaxitalia.it/index.php?pg=calendario_cpor_ari&org=438&obid=4462"
+    },
+    {
+     "titel": "Giro delle Terre Brigasche",
+     "art": "Brevet",
+     "start": "2027-07-10",
+     "ende": null,
+     "land": "IT",
+     "auch": [],
+     "region": "Ligurien",
+     "ort": "Pigna",
+     "strecken": [
+      {
+       "km": 106,
+       "hm": 3660
+      }
+     ],
+     "asphalt": false,
+     "lage": [],
+     "ungefaehr": false,
+     "status": "laut_quelle",
+     "hinweise": [
+      "Randonnée im Kalender der Audax Randonneur Italia (ARI), ohne Rennwertung."
+     ],
+     "url": "https://www.audaxitalia.it/index.php?pg=calendario_bor_ari&org=255&obid=4158"
+    },
+    {
+     "titel": "Randomario Gravel",
+     "art": "Brevet",
+     "start": "2027-09-04",
+     "ende": null,
+     "land": "IT",
+     "auch": [],
+     "region": "Piemont",
+     "ort": "Arquata Scrivia",
+     "strecken": [
+      {
+       "km": 80,
+       "hm": 1500
+      }
+     ],
+     "asphalt": false,
+     "lage": [],
+     "ungefaehr": false,
+     "status": "laut_quelle",
+     "hinweise": [
+      "Randonnée im Kalender der Audax Randonneur Italia (ARI), ohne Rennwertung."
+     ],
+     "url": "https://www.audaxitalia.it/index.php?pg=calendario_bor_ari&org=256&obid=4399"
+    },
+    {
+     "titel": "Brevetto dei Messapi",
+     "art": "Brevet",
+     "start": "2027-09-05",
+     "ende": null,
+     "land": "IT",
+     "auch": [],
+     "region": "Apulien",
+     "ort": "Oria",
+     "strecken": [
+      {
+       "km": 130,
+       "hm": 440
+      },
+      {
+       "km": 69,
+       "hm": 220
+      }
+     ],
+     "asphalt": false,
+     "lage": [],
+     "ungefaehr": false,
+     "status": "laut_quelle",
+     "hinweise": [
+      "Randonnée im Kalender der Audax Randonneur Italia (ARI), ohne Rennwertung."
+     ],
+     "url": "https://www.audaxitalia.it/index.php?pg=calendario_bor_ari&org=422&obid=4396"
+    },
+    {
+     "titel": "Graveldonnèe",
+     "art": "Brevet",
+     "start": "2027-09-05",
+     "ende": null,
+     "land": "IT",
+     "auch": [],
+     "region": "Sardinien",
+     "ort": "Villacidro",
+     "strecken": [
+      {
+       "km": 130,
+       "hm": 2000
+      },
+      {
+       "km": 215,
+       "hm": 3300
+      }
+     ],
+     "asphalt": false,
+     "lage": [],
+     "ungefaehr": false,
+     "status": "laut_quelle",
+     "hinweise": [
+      "Randonnée im Kalender der Audax Randonneur Italia (ARI), ohne Rennwertung."
+     ],
+     "url": "https://www.audaxitalia.it/index.php?pg=calendario_bor_ari&org=368&obid=4449"
+    },
+    {
+     "titel": "2°Rando Jato Gravel/MTB Sicily",
+     "art": "Brevet",
+     "start": "2027-09-11",
+     "ende": null,
+     "land": "IT",
+     "auch": [],
+     "region": "Sizilien",
+     "ort": "San Cipirello",
+     "strecken": [
+      {
+       "km": 90,
+       "hm": 1871
+      }
+     ],
+     "asphalt": false,
+     "lage": [],
+     "ungefaehr": false,
+     "status": "laut_quelle",
+     "hinweise": [
+      "Randonnée im Kalender der Audax Randonneur Italia (ARI), ohne Rennwertung."
+     ],
+     "url": "https://www.audaxitalia.it/index.php?pg=calendario_bor_ari&org=420&obid=4343"
+    },
+    {
+     "titel": "Gravel del Castello",
+     "art": "Brevet",
+     "start": "2027-09-12",
+     "ende": null,
+     "land": "IT",
+     "auch": [],
+     "region": "Lombardei",
+     "ort": "Somma Lombardo",
+     "strecken": [
+      {
+       "km": 70,
+       "hm": 500
+      }
+     ],
+     "asphalt": false,
+     "lage": [],
+     "ungefaehr": false,
+     "status": "laut_quelle",
+     "hinweise": [
+      "Randonnée im Kalender der Audax Randonneur Italia (ARI), ohne Rennwertung."
+     ],
+     "url": "https://www.audaxitalia.it/index.php?pg=calendario_bor_ari&org=354&obid=4394"
+    },
+    {
+     "titel": "Rando Gravel della Zampina",
+     "art": "Brevet",
+     "start": "2027-09-12",
+     "ende": null,
+     "land": "IT",
+     "auch": [],
+     "region": "Apulien",
+     "ort": "Sammichele di Bari",
+     "strecken": [
+      {
+       "km": 120,
+       "hm": 1100
+      }
+     ],
+     "asphalt": false,
+     "lage": [],
+     "ungefaehr": false,
+     "status": "laut_quelle",
+     "hinweise": [
+      "Randonnée im Kalender der Audax Randonneur Italia (ARI), ohne Rennwertung."
+     ],
+     "url": "https://www.audaxitalia.it/index.php?pg=calendario_bor_ari&org=423&obid=4486"
+    },
+    {
+     "titel": "Far Gravel",
+     "art": "Brevet",
+     "start": "2027-09-18",
+     "ende": null,
+     "land": "IT",
+     "auch": [],
+     "region": "Emilia-Romagna",
+     "ort": "Argenta",
+     "strecken": [
+      {
+       "km": 200,
+       "hm": 100
+      }
+     ],
+     "asphalt": false,
+     "lage": [],
+     "ungefaehr": false,
+     "status": "laut_quelle",
+     "hinweise": [
+      "Randonnée im Kalender der Audax Randonneur Italia (ARI), ohne Rennwertung."
+     ],
+     "url": "https://www.audaxitalia.it/index.php?pg=calendario_bor_ari&org=407&obid=4473"
+    },
+    {
+     "titel": "Orba Wild Trail - Owt",
+     "art": "Brevet",
+     "start": "2027-09-18",
+     "ende": null,
+     "land": "IT",
+     "auch": [],
+     "region": "Piemont",
+     "ort": "Rocca Grimalda",
+     "strecken": [
+      {
+       "km": 95,
+       "hm": 1700
+      },
+      {
+       "km": 145,
+       "hm": 2700
+      }
+     ],
+     "asphalt": false,
+     "lage": [],
+     "ungefaehr": false,
+     "status": "laut_quelle",
+     "hinweise": [
+      "Randonnée im Kalender der Audax Randonneur Italia (ARI), ohne Rennwertung."
+     ],
+     "url": "https://www.audaxitalia.it/index.php?pg=calendario_bor_ari&org=367&obid=4504"
+    },
+    {
+     "titel": "II Rando Gravel della valle d'Itria",
+     "art": "Brevet",
+     "start": "2027-09-19",
+     "ende": null,
+     "land": "IT",
+     "auch": [],
+     "region": "Apulien",
+     "ort": "Ostuni",
+     "strecken": [
+      {
+       "km": 90,
+       "hm": 1200
+      }
+     ],
+     "asphalt": false,
+     "lage": [],
+     "ungefaehr": false,
+     "status": "laut_quelle",
+     "hinweise": [
+      "Randonnée im Kalender der Audax Randonneur Italia (ARI), ohne Rennwertung."
+     ],
+     "url": "https://www.audaxitalia.it/index.php?pg=calendario_bor_ari&org=267&obid=4438"
+    },
+    {
+     "titel": "La Florence Gravel",
+     "art": "Brevet",
+     "start": "2027-09-25",
+     "ende": null,
+     "land": "IT",
+     "auch": [],
+     "region": "Toskana",
+     "ort": "Scandicci",
+     "strecken": [
+      {
+       "km": 95,
+       "hm": 1300
+      }
+     ],
+     "asphalt": false,
+     "lage": [],
+     "ungefaehr": false,
+     "status": "laut_quelle",
+     "hinweise": [
+      "Randonnée im Kalender der Audax Randonneur Italia (ARI), ohne Rennwertung."
+     ],
+     "url": "https://www.audaxitalia.it/index.php?pg=calendario_bor_ari&org=323&obid=4188"
+    },
+    {
+     "titel": "Granurra",
+     "art": "Brevet",
+     "start": "2027-10-02",
+     "ende": null,
+     "land": "IT",
+     "auch": [],
+     "region": "Sardinien",
+     "ort": "Sassari",
+     "strecken": [
+      {
+       "km": 140,
+       "hm": 1500
+      }
+     ],
+     "asphalt": false,
+     "lage": [],
+     "ungefaehr": false,
+     "status": "laut_quelle",
+     "hinweise": [
+      "Randonnée im Kalender der Audax Randonneur Italia (ARI), ohne Rennwertung."
+     ],
+     "url": "https://www.audaxitalia.it/index.php?pg=calendario_bor_ari&org=432&obid=4337"
+    },
+    {
+     "titel": "A spasso per i borghi",
+     "art": "Brevet",
+     "start": "2027-10-03",
+     "ende": null,
+     "land": "IT",
+     "auch": [],
+     "region": "Venetien",
+     "ort": "Portogruaro",
+     "strecken": [
+      {
+       "km": 69,
+       "hm": 40
+      }
+     ],
+     "asphalt": false,
+     "lage": [],
+     "ungefaehr": false,
+     "status": "laut_quelle",
+     "hinweise": [
+      "Randonnée im Kalender der Audax Randonneur Italia (ARI), ohne Rennwertung."
+     ],
+     "url": "https://www.audaxitalia.it/index.php?pg=calendario_cpor_ari&org=48&obid=4386"
+    },
+    {
+     "titel": "La ducale Gravel",
+     "art": "Brevet",
+     "start": "2027-10-03",
+     "ende": null,
+     "land": "IT",
+     "auch": [],
+     "region": "Apulien",
+     "ort": "Martina Franca",
+     "strecken": [
+      {
+       "km": 150,
+       "hm": 1500
+      },
+      {
+       "km": 70,
+       "hm": 700
+      }
+     ],
+     "asphalt": false,
+     "lage": [],
+     "ungefaehr": false,
+     "status": "laut_quelle",
+     "hinweise": [
+      "Randonnée im Kalender der Audax Randonneur Italia (ARI), ohne Rennwertung."
+     ],
+     "url": "https://www.audaxitalia.it/index.php?pg=calendario_bor_ari&org=418&obid=4300"
+    },
+    {
+     "titel": "Gravel Casellese",
+     "art": "Brevet",
+     "start": "2027-10-10",
+     "ende": null,
+     "land": "IT",
+     "auch": [],
+     "region": "Lombardei",
+     "ort": "Cornale e Bastida",
+     "strecken": [
+      {
+       "km": 100,
+       "hm": 500
+      },
+      {
+       "km": 70,
+       "hm": 700
+      }
+     ],
+     "asphalt": false,
+     "lage": [],
+     "ungefaehr": false,
+     "status": "laut_quelle",
+     "hinweise": [
+      "Randonnée im Kalender der Audax Randonneur Italia (ARI), ohne Rennwertung."
+     ],
+     "url": "https://www.audaxitalia.it/index.php?pg=calendario_bor_ari&org=393&obid=4253"
+    },
+    {
+     "titel": "Rando Costanza Gravel",
+     "art": "Brevet",
+     "start": "2027-10-10",
+     "ende": null,
+     "land": "IT",
+     "auch": [],
+     "region": "Sizilien",
+     "ort": "Palermo",
+     "strecken": [
+      {
+       "km": 100,
+       "hm": 1500
+      }
+     ],
+     "asphalt": false,
+     "lage": [],
+     "ungefaehr": false,
+     "status": "laut_quelle",
+     "hinweise": [
+      "Randonnée im Kalender der Audax Randonneur Italia (ARI), ohne Rennwertung."
+     ],
+     "url": "https://www.audaxitalia.it/index.php?pg=calendario_bor_ari&org=316&obid=4340"
+    },
+    {
+     "titel": "Appia Bike Tour",
+     "art": "Brevet",
+     "start": "2027-10-17",
+     "ende": null,
+     "land": "IT",
+     "auch": [],
+     "region": "Apulien",
+     "ort": "Laterza",
+     "strecken": [
+      {
+       "km": 110,
+       "hm": 1200
+      }
+     ],
+     "asphalt": false,
+     "lage": [],
+     "ungefaehr": false,
+     "status": "laut_quelle",
+     "hinweise": [
+      "Randonnée im Kalender der Audax Randonneur Italia (ARI), ohne Rennwertung."
+     ],
+     "url": "https://www.audaxitalia.it/index.php?pg=calendario_bor_ari&org=404&obid=4445"
+    },
+    {
+     "titel": "Into The Gravel",
+     "art": "Brevet",
+     "start": "2027-10-23",
+     "ende": null,
+     "land": "IT",
+     "auch": [],
+     "region": "Emilia-Romagna",
+     "ort": "Parma",
+     "strecken": [
+      {
+       "km": 140,
+       "hm": 300
+      }
+     ],
+     "asphalt": false,
+     "lage": [],
+     "ungefaehr": false,
+     "status": "laut_quelle",
+     "hinweise": [
+      "Randonnée im Kalender der Audax Randonneur Italia (ARI), ohne Rennwertung."
+     ],
+     "url": "https://www.audaxitalia.it/index.php?pg=calendario_bor_ari&org=90&obid=4471"
+    },
+    {
+     "titel": "Rando dei Sikani",
+     "art": "Brevet",
+     "start": "2027-10-24",
+     "ende": null,
+     "land": "IT",
+     "auch": [],
+     "region": "Sizilien",
+     "ort": "Sambuca di Sicilia",
+     "strecken": [
+      {
+       "km": 130,
+       "hm": 1500
+      }
+     ],
+     "asphalt": false,
+     "lage": [],
+     "ungefaehr": false,
+     "status": "laut_quelle",
+     "hinweise": [
+      "Randonnée im Kalender der Audax Randonneur Italia (ARI), ohne Rennwertung."
+     ],
+     "url": "https://www.audaxitalia.it/index.php?pg=calendario_bor_ari&org=442&obid=4495"
+    },
+    {
+     "titel": "Graves, Ghosts & Gravel",
+     "art": "Brevet",
+     "start": "2027-10-31",
+     "ende": null,
+     "land": "IT",
+     "auch": [],
+     "region": "Lombardei",
+     "ort": "Castano Primo",
+     "strecken": [
+      {
+       "km": 110,
+       "hm": 200
+      },
+      {
+       "km": 70,
+       "hm": 200
+      },
+      {
+       "km": 90,
+       "hm": 200
+      }
+     ],
+     "asphalt": false,
+     "lage": [],
+     "ungefaehr": false,
+     "status": "laut_quelle",
+     "hinweise": [
+      "Randonnée im Kalender der Audax Randonneur Italia (ARI), ohne Rennwertung."
+     ],
+     "url": "https://www.audaxitalia.it/index.php?pg=calendario_bor_ari&org=349&obid=4365"
+    }
+   ],
+   "stand": "2026-12-27T18:02",
+   "fehler": null
+  }
+ },
+ "beobachtet": {
+  "https://www.goodtimesgravel.at/": {
+   "name": "Good Times Gravel Derby (Österreich)",
+   "url": "https://www.goodtimesgravel.at/",
+   "summe": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+   "fehler": null
+  },
+  "https://www.humanfishgravel.com/": {
+   "name": "Human Fish Gravel (Slowenien)",
+   "url": "https://www.humanfishgravel.com/",
+   "summe": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+   "fehler": null
+  },
+  "https://www.traildeipapi.it/": {
+   "name": "Trail dei Papi (Latium)",
+   "url": "https://www.traildeipapi.it/",
+   "summe": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+   "fehler": null
+  },
+  "https://jeroboam.bike/": {
+   "name": "Jeroboam (Franciacorta)",
+   "url": "https://jeroboam.bike/",
+   "summe": "8b4f16f5b76df25e15efc87e19bc36c8d663360cf8978e230ac2d4007d4be4cc",
+   "fehler": null
+  },
+  "https://infinitoo.cc/en/marche-bikepacking/about/": {
+   "name": "INFINITOO Marche (Montefano)",
+   "url": "https://infinitoo.cc/en/marche-bikepacking/about/",
+   "summe": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+   "fehler": null
+  },
+  "https://www.sevenserpents.com/": {
+   "name": "Seven Serpents (Slowenien, Kroatien)",
+   "url": "https://www.sevenserpents.com/",
+   "summe": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+   "fehler": null
+  },
+  "https://www.audaxitalia.it/index.php?pg=eventi_bikepacking": {
+   "name": "ARI, Bikepacking-Termine (Italien)",
+   "url": "https://www.audaxitalia.it/index.php?pg=eventi_bikepacking",
+   "summe": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+   "fehler": null
+  }
+ },
+ "ari_details": {
+  "https://www.audaxitalia.it/index.php?pg=calendario_bor_ari&org=157&obid=4282": {
+   "km": 100.0,
+   "hm": 2000,
+   "stand": "2026-12-27"
+  },
+  "https://www.audaxitalia.it/index.php?pg=calendario_bor_ari&org=244&obid=4318": {
+   "km": 100.0,
+   "hm": 1000,
+   "stand": "2026-12-27"
+  },
+  "https://www.audaxitalia.it/index.php?pg=calendario_bor_ari&org=209&obid=4218": {
+   "km": 70.0,
+   "hm": 980,
+   "stand": "2026-12-27"
+  },
+  "https://www.audaxitalia.it/index.php?pg=calendario_bor_ari&org=105&obid=4164": {
+   "km": 75.0,
+   "hm": 600,
+   "stand": "2026-12-27"
+  },
+  "https://www.audaxitalia.it/index.php?pg=calendario_bor_ari&org=141&obid=4172": {
+   "km": 100.0,
+   "hm": 400,
+   "stand": "2026-12-27"
+  },
+  "https://www.audaxitalia.it/index.php?pg=calendario_bor_ari&org=421&obid=4420": {
+   "km": 120.0,
+   "hm": 120,
+   "stand": "2026-12-27"
+  },
+  "https://www.audaxitalia.it/index.php?pg=calendario_bor_ari&org=239&obid=4327": {
+   "km": 100.0,
+   "hm": 2000,
+   "stand": "2026-12-27"
+  },
+  "https://www.audaxitalia.it/index.php?pg=calendario_bor_ari&org=258&obid=4231": {
+   "km": 140.0,
+   "hm": 1200,
+   "stand": "2026-12-27"
+  },
+  "https://www.audaxitalia.it/index.php?pg=calendario_bor_ari&org=349&obid=4362": {
+   "km": 130.0,
+   "hm": 300,
+   "stand": "2026-12-27"
+  },
+  "https://www.audaxitalia.it/index.php?pg=calendario_bor_ari&org=258&obid=4232": {
+   "km": 90.0,
+   "hm": 250,
+   "stand": "2026-12-27"
+  },
+  "https://www.audaxitalia.it/index.php?pg=calendario_bor_ari&org=349&obid=4364": {
+   "km": 70.0,
+   "hm": 100,
+   "stand": "2026-12-27"
+  },
+  "https://www.audaxitalia.it/index.php?pg=calendario_bor_ari&org=349&obid=4363": {
+   "km": 100.0,
+   "hm": 300,
+   "stand": "2026-12-27"
+  },
+  "https://www.audaxitalia.it/index.php?pg=calendario_bor_ari&org=302&obid=4351": {
+   "km": 130.0,
+   "hm": 1100,
+   "stand": "2026-12-27"
+  },
+  "https://www.audaxitalia.it/index.php?pg=calendario_bor_ari&org=116&obid=4238": {
+   "km": 111.0,
+   "hm": 1024,
+   "stand": "2026-12-27"
+  },
+  "https://www.audaxitalia.it/index.php?pg=calendario_bor_ari&org=323&obid=4187": {
+   "km": 115.0,
+   "hm": 500,
+   "stand": "2026-12-27"
+  },
+  "https://www.audaxitalia.it/index.php?pg=calendario_bor_ari&org=116&obid=4239": {
+   "km": 70.0,
+   "hm": 345,
+   "stand": "2026-12-27"
+  },
+  "https://www.audaxitalia.it/index.php?pg=calendario_bor_ari&org=219&obid=4433": {
+   "km": 220.0,
+   "hm": 4500,
+   "stand": "2026-12-27"
+  },
+  "https://www.audaxitalia.it/index.php?pg=calendario_bor_ari&org=416&obid=4452": {
+   "km": 385.0,
+   "hm": 8200,
+   "stand": "2026-12-27"
+  },
+  "https://www.audaxitalia.it/index.php?pg=calendario_bor_ari&org=219&obid=4434": {
+   "km": 90.0,
+   "hm": 1700,
+   "stand": "2026-12-27"
+  },
+  "https://www.audaxitalia.it/index.php?pg=calendario_bor_ari&org=416&obid=4451": {
+   "km": 280.0,
+   "hm": 4200,
+   "stand": "2026-12-27"
+  },
+  "https://www.audaxitalia.it/index.php?pg=calendario_bor_ari&org=378&obid=4268": {
+   "km": 85.0,
+   "hm": 400,
+   "stand": "2026-12-27"
+  },
+  "https://www.audaxitalia.it/index.php?pg=calendario_bor_ari&org=425&obid=4454": {
+   "km": 90.0,
+   "hm": 1000,
+   "stand": "2026-12-27"
+  },
+  "https://www.audaxitalia.it/index.php?pg=calendario_bor_ari&org=416&obid=4450": {
+   "km": 300.0,
+   "hm": 600,
+   "stand": "2026-12-27"
+  },
+  "https://www.audaxitalia.it/index.php?pg=calendario_bor_ari&org=323&obid=4205": {
+   "km": 87.0,
+   "hm": 1400,
+   "stand": "2026-12-27"
+  },
+  "https://www.audaxitalia.it/index.php?pg=calendario_bor_ari&org=308&obid=4497": {
+   "km": 100.0,
+   "hm": 600,
+   "stand": "2026-12-27"
+  },
+  "https://www.audaxitalia.it/index.php?pg=calendario_bor_ari&org=239&obid=4330": {
+   "km": 100.0,
+   "hm": 1500,
+   "stand": "2026-12-27"
+  },
+  "https://www.audaxitalia.it/index.php?pg=calendario_bor_ari&org=239&obid=4329": {
+   "km": 100.0,
+   "hm": 1500,
+   "stand": "2026-12-27"
+  },
+  "https://www.audaxitalia.it/index.php?pg=calendario_bor_ari&org=255&obid=4484": {
+   "km": 85.0,
+   "hm": 1300,
+   "stand": "2026-12-27"
+  },
+  "https://www.audaxitalia.it/index.php?pg=calendario_bor_ari&org=351&obid=4506": {
+   "km": 200.0,
+   "hm": 1000,
+   "stand": "2026-12-27"
+  },
+  "https://www.audaxitalia.it/index.php?pg=calendario_bor_ari&org=157&obid=4505": {
+   "km": 180.0,
+   "hm": 2920,
+   "stand": "2026-12-27"
+  },
+  "https://www.audaxitalia.it/index.php?pg=calendario_bor_ari&org=333&obid=4441": {
+   "km": 100.0,
+   "hm": 1200,
+   "stand": "2026-12-27"
+  },
+  "https://www.audaxitalia.it/index.php?pg=calendario_bor_ari&org=209&obid=4492": {
+   "km": 70.0,
+   "hm": 1300,
+   "stand": "2026-12-27"
+  },
+  "https://www.audaxitalia.it/index.php?pg=calendario_cpor_ari&org=438&obid=4462": {
+   "km": 69.0,
+   "hm": 1100,
+   "stand": "2026-12-27"
+  },
+  "https://www.audaxitalia.it/index.php?pg=calendario_bor_ari&org=438&obid=4461": {
+   "km": 80.0,
+   "hm": 1880,
+   "stand": "2026-12-27"
+  },
+  "https://www.audaxitalia.it/index.php?pg=calendario_bor_ari&org=438&obid=4460": {
+   "km": 100.0,
+   "hm": 2350,
+   "stand": "2026-12-27"
+  },
+  "https://www.audaxitalia.it/index.php?pg=calendario_bor_ari&org=255&obid=4158": {
+   "km": 106.0,
+   "hm": 3660,
+   "stand": "2026-12-27"
+  },
+  "https://www.audaxitalia.it/index.php?pg=calendario_bor_ari&org=256&obid=4399": {
+   "km": 80.0,
+   "hm": 1500,
+   "stand": "2026-12-27"
+  },
+  "https://www.audaxitalia.it/index.php?pg=calendario_bor_ari&org=422&obid=4396": {
+   "km": 130.0,
+   "hm": 440,
+   "stand": "2026-12-27"
+  },
+  "https://www.audaxitalia.it/index.php?pg=calendario_cpor_ari&org=422&obid=4397": {
+   "km": 69.0,
+   "hm": 220,
+   "stand": "2026-12-27"
+  },
+  "https://www.audaxitalia.it/index.php?pg=calendario_bor_ari&org=368&obid=4449": {
+   "km": 130.0,
+   "hm": 2000,
+   "stand": "2026-12-27"
+  },
+  "https://www.audaxitalia.it/index.php?pg=calendario_bor_ari&org=368&obid=4448": {
+   "km": 215.0,
+   "hm": 3300,
+   "stand": "2026-12-27"
+  },
+  "https://www.audaxitalia.it/index.php?pg=calendario_bor_ari&org=354&obid=4394": {
+   "km": 70.0,
+   "hm": 500,
+   "stand": "2026-12-27"
+  },
+  "https://www.audaxitalia.it/index.php?pg=calendario_bor_ari&org=420&obid=4343": {
+   "km": 90.0,
+   "hm": 1871,
+   "stand": "2026-12-27"
+  },
+  "https://www.audaxitalia.it/index.php?pg=calendario_bor_ari&org=423&obid=4486": {
+   "km": 120.0,
+   "hm": 1100,
+   "stand": "2026-12-27"
+  },
+  "https://www.audaxitalia.it/index.php?pg=calendario_bor_ari&org=407&obid=4473": {
+   "km": 200.0,
+   "hm": 100,
+   "stand": "2026-12-27"
+  },
+  "https://www.audaxitalia.it/index.php?pg=calendario_bor_ari&org=367&obid=4504": {
+   "km": 95.0,
+   "hm": 1700,
+   "stand": "2026-12-27"
+  },
+  "https://www.audaxitalia.it/index.php?pg=calendario_bor_ari&org=367&obid=4503": {
+   "km": 145.0,
+   "hm": 2700,
+   "stand": "2026-12-27"
+  },
+  "https://www.audaxitalia.it/index.php?pg=calendario_bor_ari&org=267&obid=4438": {
+   "km": 90.0,
+   "hm": 1200,
+   "stand": "2026-12-27"
+  },
+  "https://www.audaxitalia.it/index.php?pg=calendario_bor_ari&org=323&obid=4188": {
+   "km": 95.0,
+   "hm": 1300,
+   "stand": "2026-12-27"
+  },
+  "https://www.audaxitalia.it/index.php?pg=calendario_bor_ari&org=432&obid=4337": {
+   "km": 140.0,
+   "hm": 1500,
+   "stand": "2026-12-27"
+  },
+  "https://www.audaxitalia.it/index.php?pg=calendario_cpor_ari&org=48&obid=4386": {
+   "km": 69.0,
+   "hm": 40,
+   "stand": "2026-12-27"
+  },
+  "https://www.audaxitalia.it/index.php?pg=calendario_bor_ari&org=418&obid=4300": {
+   "km": 150.0,
+   "hm": 1500,
+   "stand": "2026-12-27"
+  },
+  "https://www.audaxitalia.it/index.php?pg=calendario_bor_ari&org=418&obid=4301": {
+   "km": 70.0,
+   "hm": 700,
+   "stand": "2026-12-27"
+  },
+  "https://www.audaxitalia.it/index.php?pg=calendario_bor_ari&org=393&obid=4255": {
+   "km": 70.0,
+   "hm": 700,
+   "stand": "2026-12-27"
+  },
+  "https://www.audaxitalia.it/index.php?pg=calendario_bor_ari&org=393&obid=4253": {
+   "km": 100.0,
+   "hm": 500,
+   "stand": "2026-12-27"
+  },
+  "https://www.audaxitalia.it/index.php?pg=calendario_bor_ari&org=316&obid=4340": {
+   "km": 100.0,
+   "hm": 1500,
+   "stand": "2026-12-27"
+  },
+  "https://www.audaxitalia.it/index.php?pg=calendario_bor_ari&org=404&obid=4445": {
+   "km": 110.0,
+   "hm": 1200,
+   "stand": "2026-12-27"
+  },
+  "https://www.audaxitalia.it/index.php?pg=calendario_bor_ari&org=90&obid=4471": {
+   "km": 140.0,
+   "hm": 300,
+   "stand": "2026-12-27"
+  },
+  "https://www.audaxitalia.it/index.php?pg=calendario_bor_ari&org=442&obid=4495": {
+   "km": 130.0,
+   "hm": 1500,
+   "stand": "2026-12-27"
+  },
+  "https://www.audaxitalia.it/index.php?pg=calendario_bor_ari&org=349&obid=4365": {
+   "km": 110.0,
+   "hm": 200,
+   "stand": "2026-12-27"
+  },
+  "https://www.audaxitalia.it/index.php?pg=calendario_bor_ari&org=349&obid=4366": {
+   "km": 70.0,
+   "hm": 200,
+   "stand": "2026-12-27"
+  },
+  "https://www.audaxitalia.it/index.php?pg=calendario_bor_ari&org=349&obid=4387": {
+   "km": 90.0,
+   "hm": 200,
+   "stand": "2026-12-27"
+  }
+ }
+}

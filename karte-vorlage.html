@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="de-AT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="apple-mobile-web-app-title" content="Gravel">
+<link rel="icon" type="image/png" sizes="48x48" href="symbol-48.png">
+<link rel="icon" type="image/png" sizes="512x512" href="symbol-512.png">
+<link rel="apple-touch-icon" href="symbol-180.png">
+<link rel="manifest" href="manifest.webmanifest">
+<title>Gravel-Kalender Österreich, Italien und Slowenien</title>
+<style>/*STIL*/
+#karte { position: relative; height: min(72vh, 720px); min-height: 380px; overflow: hidden; border: 1px solid var(--linie); border-radius: 8px;
+  background: var(--linie); touch-action: none; cursor: grab; user-select: none; -webkit-user-select: none; }
+#karte.zieht { cursor: grabbing; }
+#kacheln { position: absolute; inset: 0; isolation: isolate; }
+#nadeln { position: absolute; left: 0; top: 0; }
+#zoom, #auswahl, #rechte { z-index: 5; }
+#zaehler { margin-top: 8px; }
+#kacheln img { position: absolute; left: 0; top: 0; width: 256px; height: 256px; transform-origin: 0 0; max-width: none; pointer-events: none; }
+@media (prefers-color-scheme: dark) { #kacheln { filter: invert(1) hue-rotate(180deg) brightness(.92) contrast(.88); } }
+.nadel { position: absolute; left: 0; top: 0; display: grid; place-items: center; width: 24px; height: 24px; margin: -12px 0 0 -12px; padding: 0; border-radius: 50%;
+  border: 2px solid var(--flaeche); background: var(--farbe); color: var(--auf-akzent); box-shadow: 0 1px 4px rgb(0 0 0 / .45); font-size: .85rem; font-weight: 600;
+  font-variant-numeric: tabular-nums; }
+.nadel::after { content: ""; position: absolute; inset: -9px; border-radius: 50%; }
+.nadel.gruppe { --farbe: var(--akzent); width: 34px; height: 34px; margin: -17px 0 0 -17px; }
+.nadel.gruppe::after { inset: -4px; }
+.nadel.ungefaehr { background: var(--flaeche); border: 3px dashed var(--farbe); }
+.nadel.gewaehlt { outline: 3px solid var(--tinte); outline-offset: 2px; z-index: 2; }
+.nadel:hover { z-index: 3; }
+#zoom { position: absolute; right: 10px; top: 10px; display: grid; gap: 6px; }
+#zoom .knopf { width: 42px; padding: 0; font-size: 1.25rem; line-height: 1; }
+#rechte { position: absolute; right: 0; bottom: 0; background: color-mix(in srgb, var(--flaeche) 88%, transparent); padding: 1px 8px; font-size: .78rem; border-radius: 6px 0 0 0; }
+#auswahl { position: absolute; left: 10px; top: 10px; width: min(370px, calc(100% - 76px)); max-height: calc(100% - 44px); overflow-y: auto; touch-action: pan-y; cursor: auto;
+  background: var(--flaeche); border: 1px solid var(--linie); border-radius: 8px; box-shadow: 0 4px 18px rgb(0 0 0 / .25); padding: 8px 4px; }
+#auswahl[hidden] { display: none; }
+#auswahl .kopf { margin: 0; padding: 0 8px; align-items: center; }
+#auswahl .kopf h2 { font-size: 1.05rem; }
+#auswahl .zeile { grid-template-columns: 1fr; }
+#auswahl .marke { white-space: normal; text-align: left; max-width: none; }
+#ohne { margin-top: 14px; --spalte: 13.5rem; }
+.rechts [aria-current] { background: var(--akzent); border-color: var(--akzent); color: var(--auf-akzent); }
+nav .knopf { justify-content: center; }
+#neu { margin-top: 14px; }
+#ohne > h2 { margin: 0 0 4px; }
+@media (max-width: 760px) {
+  main { display: flex; flex-direction: column; }
+  main > * { order: 2; }
+  main > .leiste, #karte, #zaehler { order: 0; }
+  main > .spaeter { order: 1; }
+  nav { order: -1; }
+  .leiste select { flex: 1 1 40%; min-width: 0; }
+  #karte { flex: none; height: 62vh; }
+  #auswahl { top: auto; bottom: 26px; left: 6px; width: calc(100% - 12px); max-height: 55%; }
+}
+</style>
+</head>
+<body>
+<header>
+  <h1>Gravel-Kalender Österreich, Italien und Slowenien</h1>
+  <p class="leise" id="stand"></p>
+  <div id="meldungen" role="status"></div>
+</header>
+<main>
+  <div class="leiste">
+    <select id="region" aria-label="Land oder Region"><option value="">Alle Länder</option></select>
+    <select id="monat" aria-label="Zeitraum"><option value="">Alle kommenden Termine</option></select>
+    <nav class="rechts" aria-label="Ansicht">
+      <a class="knopf" href="index.html" aria-current="page">Karte</a>
+      <a class="knopf wechsel" href="kalender.html#liste">Liste</a>
+      <a class="knopf wechsel" href="kalender.html#monat">Monat</a>
+      <a class="knopf wechsel" href="kalender.html#woche">Woche</a>
+    </nav>
+  </div>
+  <div class="leiste spaeter">
+    <input type="search" id="suche" placeholder="Name, Ort oder Region suchen" aria-label="Suche">
+    <label class="schalter"><input type="checkbox" id="unbestaetigt" checked> Unbestätigte zeigen</label>
+    <label class="schalter"><input type="checkbox" id="asphalt" checked> Viel Asphalt zeigen</label>
+  </div>
+  <div class="arten spaeter" id="arten" role="group" aria-label="Arten von Veranstaltungen"></div>
+  <div id="karte" role="region" aria-label="Karte der Startorte" tabindex="0">
+    <div id="kacheln" aria-hidden="true"></div>
+    <div id="nadeln"></div>
+    <div id="zoom">
+      <button class="knopf" id="naeher" aria-label="Vergrößern">+</button>
+      <button class="knopf" id="weiter" aria-label="Verkleinern">−</button>
+      <button class="knopf" id="alles" aria-label="Alle Termine zeigen" title="Alle Termine zeigen">⤢</button>
+    </div>
+    <div id="auswahl" hidden></div>
+    <div id="rechte">© <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap-Mitwirkende</a></div>
+  </div>
+  <p class="leise" id="zaehler" aria-live="polite"></p>
+  <p class="leise" id="legende">Ein Punkt ist ein Startort. Kreise mit Zahl fassen nahe Orte zusammen, ein Tippen vergrößert. Strichlierte Punkte sind nur ungefähr.</p>
+  <section id="neu" aria-label="Neu hinzugekommene Termine"></section>
+  <section id="ohne" hidden></section>
+  <p class="leise">Der Punkt zeigt den Startort, nicht den genauen Startplatz. Koordinaten der Orte: Wikipedia. Fehler in der Hintergrundkarte kannst du <a href="https://www.openstreetmap.org/fixthemap" target="_blank" rel="noopener">bei OpenStreetMap melden</a>.</p>
+  <p class="leise">Was die Arten bedeuten, die Quellen und weitere Kalender stehen <a class="wechsel" href="kalender.html#liste">unter der Liste</a>.</p>
+  <!--FUSS-->
+</main>
+
+<script>
+"use strict";
+const DATEN = /*DATEN*/null;
+/*FUNKTIONEN*/
+
+const zeigeTermin = t => { merkeFilter(); location.href = `kalender.html#t=${t.id}`; };
+
+/* ---- Karte: Weltkoordinaten in der Web-Mercator-Projektion, bei Stufe z ist die Welt 256 * 2^z Pixel breit. ---- */
+const feld = $("karte"), MIN = 4, MAX = 15;
+let mitte = [.5, .5], stufe = 6, gewaehlt = null;
+const welt = ([breite, laenge]) => {
+  const s = Math.sin(breite * Math.PI / 180);
+  return [laenge / 360 + .5, .5 - Math.log((1 + s) / (1 - s)) / (4 * Math.PI)];
+};
+const groesse = () => 256 * 2 ** stufe;
+const klemme = (x, a, b) => Math.min(b, Math.max(a, x));
+const bild = ([x, y]) => [(x - mitte[0]) * groesse() + feld.clientWidth / 2, (y - mitte[1]) * groesse() + feld.clientHeight / 2];
+
+function zoome(neu, px = feld.clientWidth / 2, py = feld.clientHeight / 2) {
+  neu = klemme(neu, MIN, MAX);
+  const dx = px - feld.clientWidth / 2, dy = py - feld.clientHeight / 2, alt = groesse();
+  stufe = neu;
+  mitte = [mitte[0] + dx / alt - dx / groesse(), mitte[1] + dy / alt - dy / groesse()];
+  zeichneKarte();
+}
+function schiebe(dx, dy) {
+  mitte = [klemme(mitte[0] - dx / groesse(), 0, 1), klemme(mitte[1] - dy / groesse(), 0, 1)];
+  zeichneKarte();
+}
+/* Ausschnitt so wählen, dass alle Punkte Platz haben. */
+function einpassen(punkte, hoechstens = 11) {
+  if (!punkte.length) return;
+  const xs = punkte.map(p => p[0]), ys = punkte.map(p => p[1]);
+  const a = [Math.min(...xs), Math.min(...ys)], b = [Math.max(...xs), Math.max(...ys)];
+  mitte = [(a[0] + b[0]) / 2, (a[1] + b[1]) / 2];
+  stufe = klemme(Math.min(Math.log2((feld.clientWidth - 70) / 256 / Math.max(b[0] - a[0], 1e-9)),
+    Math.log2((feld.clientHeight - 70) / 256 / Math.max(b[1] - a[1], 1e-9))), MIN, hoechstens);
+  zeichneKarte();
+}
+
+const bilder = new Map();
+let kachelFehler = 0;
+function zeichneKacheln() {
+  const z = Math.round(stufe), n = 2 ** z, s = groesse() / n, noetig = new Set();
+  const [x0, y0] = [mitte[0] * groesse() - feld.clientWidth / 2, mitte[1] * groesse() - feld.clientHeight / 2];
+  for (let y = Math.max(0, Math.floor(y0 / s)); y < n && y * s < y0 + feld.clientHeight; y++)
+    for (let x = Math.max(0, Math.floor(x0 / s)); x < n && x * s < x0 + feld.clientWidth; x++) {
+      const k = `${z}/${x}/${y}`;
+      noetig.add(k);
+      if (bilder.has(k)) continue;
+      const b = el("img", {alt: "", draggable: "false", decoding: "async"});
+      b.onload = () => { b.fertig = true; raeume(); };
+      b.onerror = () => { b.fertig = true; b.style.visibility = "hidden"; if (++kachelFehler === 4) $("legende").prepend("Die Hintergrundkarte ist gerade nicht erreichbar, die Punkte stimmen trotzdem. "); };
+      b.src = DATEN.kacheln.replace("{z}", z).replace("{x}", x).replace("{y}", y);
+      bilder.set(k, b);
+      z === Math.round(stufe) && $("kacheln").append(b);
+    }
+  zeichneKacheln.noetig = noetig;
+  for (const [k, b] of bilder) {
+    const [bz, bx, by] = k.split("/").map(Number), bs = groesse() / 2 ** bz;
+    b.style.transform = `translate(${bx * bs - x0}px, ${by * bs - y0}px) scale(${bs / 256 + .002})`;
+    b.style.zIndex = bz === z ? 1 : 0;
+  }
+  raeume();
+}
+/* Alte Bilder erst entfernen, wenn die neuen da sind: So bleibt beim Zoomen kein Loch. */
+function raeume() {
+  const noetig = zeichneKacheln.noetig;
+  if ([...noetig].some(k => !bilder.get(k)?.fertig) && bilder.size < 160) return;
+  for (const [k, b] of bilder) if (!noetig.has(k)) { b.remove(); bilder.delete(k); }
+}
+
+/* Ein Punkt je Startort; Italy Divide hat zum Beispiel drei. */
+let punkte = [];
+function gruppen() {
+  const aus = [];
+  for (const p of punkte) {
+    const [x, y] = bild(p.w);
+    const g = aus.find(g => Math.hypot(g.x - x, g.y - y) < 32);
+    if (g) { g.teile.push(p); g.x += (x - g.x) / g.teile.length; g.y += (y - g.y) / g.teile.length; } else aus.push({x, y, teile: [p]});
+  }
+  return aus;
+}
+function zeichneNadeln() {
+  const fokus = document.activeElement?.dataset?.k;
+  $("nadeln").replaceChildren(...gruppen().filter(g => g.x > -40 && g.y > -40 && g.x < feld.clientWidth + 40 && g.y < feld.clientHeight + 40).map(g => {
+    const termine = [...new Set(g.teile.map(p => p.t))], einer = termine.length === 1 ? termine[0] : null;
+    const k = g.teile.map(p => p.t.id).join();
+    const nadel = el("button", {class: "nadel" + (einer ? einer.ungefaehr ? " ungefaehr" : "" : " gruppe") + (termine.includes(gewaehlt) ? " gewaehlt" : ""),
+      "data-k": k, ...(einer ? {farbe: einer.art} : {}), title: einer ? einer.titel : `${termine.length} Termine`,
+      "aria-label": einer ? `${einer.titel}, ${zeitraum(einer, true)}` : `${termine.length} Termine, vergrößern oder anzeigen`,
+      onclick: () => tippe(g, termine)}, einer ? "" : String(termine.length));
+    nadel.style.transform = `translate(${g.x}px, ${g.y}px)`;
+    return nadel;
+  }));
+  if (fokus) [...$("nadeln").children].find(n => n.dataset.k === fokus)?.focus({preventScroll: true});
+}
+function tippe(g, termine) {
+  const ws = g.teile.map(p => p.w), breit = Math.max(...ws.map(w => Math.hypot(w[0] - ws[0][0], w[1] - ws[0][1])));
+  /* Liegen die Orte wirklich auseinander, wird vergrößert, sonst kommt gleich die Liste. */
+  if (termine.length > 1 && breit * 256 * 2 ** 12 > 40) { schliesse(); return einpassen(ws, 12); }
+  zeige(termine);
+}
+function zeige(termine) {
+  gewaehlt = termine.length === 1 ? termine[0] : null;
+  const orte = [...new Set(termine.map(t => t.ort))];
+  $("auswahl").replaceChildren(el("div", {class: "kopf"}, el("h2", {}, orte.length === 1 ? orte[0] : `${termine.length} Termine`),
+    el("button", {class: "knopf", "aria-label": "Schließen", onclick: () => { schliesse(); zeichneNadeln(); }}, "✕")), ...termine.map(t => zeile(t, true)));
+  $("auswahl").hidden = false; $("auswahl").scrollTop = 0;
+  zeichneNadeln();
+}
+function schliesse() { gewaehlt = null; $("auswahl").hidden = true; }
+
+let geplant = false;
+function zeichneKarte() {
+  if (geplant) return;
+  geplant = true;
+  requestAnimationFrame(() => { geplant = false; zeichneKacheln(); zeichneNadeln(); });
+}
+
+function zeichne() {
+  const m = $("monat").value;
+  const termine = gefiltert().filter(t => endeVon(t) >= HEUTE && (!m || (t.start.slice(0, 7) <= m && endeVon(t).slice(0, 7) >= m)));
+  punkte = termine.flatMap(t => t.lage.map(l => ({t, w: welt(l)})));
+  const ohne = termine.filter(t => !t.lage.length), da = termine.length - ohne.length;
+  $("zaehler").textContent = da ? `${da} ${da === 1 ? "Termin" : "Termine"} auf der Karte.` : "Für diese Auswahl gibt es keine Termine auf der Karte.";
+  $("ohne").hidden = !ohne.length;
+  $("ohne").replaceChildren(el("h2", {}, "Nicht auf der Karte"), el("p", {class: "leise"}, "Bei diesen Terminen ist der Startort nicht genau genug bekannt."),
+    el("div", {class: "liste"}, ...ohne.map(t => zeile(t, true))));
+  zeichneNeue();
+  schliesse();
+  einpassen(punkte.map(p => p.w));
+  zeichneKarte();
+}
+
+/* Maus, Finger und zwei Finger zum Vergrößern. Kurzes Tippen bleibt ein Klick auf die Nadel. */
+const finger = new Map();
+let bewegt = 0;
+feld.addEventListener("pointerdown", e => {
+  if (e.target.closest("#auswahl, #zoom, #rechte") || e.button) return;
+  if (!finger.size) bewegt = 0;
+  finger.set(e.pointerId, [e.clientX, e.clientY]);
+});
+window.addEventListener("pointermove", e => {
+  const alt = finger.get(e.pointerId);
+  if (!alt) return;
+  const neu = [e.clientX, e.clientY], andere = [...finger].find(([k]) => k !== e.pointerId)?.[1];
+  bewegt += Math.hypot(neu[0] - alt[0], neu[1] - alt[1]);
+  finger.set(e.pointerId, neu);
+  if (bewegt < 5) return;
+  feld.classList.add("zieht");
+  if (!andere) return schiebe(neu[0] - alt[0], neu[1] - alt[1]);
+  const r = feld.getBoundingClientRect(), weit = p => Math.max(20, Math.hypot(p[0] - andere[0], p[1] - andere[1]));
+  schiebe((neu[0] - alt[0]) / 2, (neu[1] - alt[1]) / 2);
+  zoome(stufe + Math.log2(weit(neu) / weit(alt)), (neu[0] + andere[0]) / 2 - r.left, (neu[1] + andere[1]) / 2 - r.top);
+});
+for (const art of ["pointerup", "pointercancel"]) window.addEventListener(art, e => { finger.delete(e.pointerId); if (!finger.size) feld.classList.remove("zieht"); });
+feld.addEventListener("click", e => { if (bewegt >= 5 && e.target.closest(".nadel")) { e.stopPropagation(); e.preventDefault(); } bewegt = 0; }, true);
+feld.addEventListener("dblclick", e => { if (e.target.closest("#auswahl, #zoom, .nadel")) return; const r = feld.getBoundingClientRect(); zoome(stufe + 1, e.clientX - r.left, e.clientY - r.top); });
+feld.addEventListener("wheel", e => {
+  if (e.target.closest("#auswahl")) return;
+  e.preventDefault();
+  const r = feld.getBoundingClientRect();
+  zoome(stufe - klemme(e.deltaY * (e.deltaMode ? 20 : 1), -120, 120) / 240, e.clientX - r.left, e.clientY - r.top);
+}, {passive: false});
+feld.addEventListener("keydown", e => {
+  const weg = {ArrowLeft: [80, 0], ArrowRight: [-80, 0], ArrowUp: [0, 80], ArrowDown: [0, -80]}[e.key];
+  if (weg && !e.target.closest("#auswahl")) { e.preventDefault(); schiebe(...weg); }
+  if (e.key === "+") zoome(stufe + 1);
+  if (e.key === "-") zoome(stufe - 1);
+  if (e.key === "Escape") { schliesse(); zeichneNadeln(); }
+});
+$("naeher").onclick = () => zoome(Math.round(stufe) + 1);
+$("weiter").onclick = () => zoome(Math.round(stufe) - 1);
+$("alles").onclick = () => { schliesse(); einpassen(punkte.map(p => p.w)); };
+new ResizeObserver(() => zeichneKarte()).observe(feld);
+
+for (const m of [...new Set(DATEN.termine.filter(t => endeVon(t) >= HEUTE).map(t => (t.start < HEUTE ? HEUTE : t.start).slice(0, 7)))].sort())
+  $("monat").append(el("option", {value: m}, `${MONATE[+m.slice(5) - 1]} ${m.slice(0, 4)}`));
+$("monat").onchange = () => zeichne();
+zeichneKopf();
+const vorwahl = holeFilter();
+$("monat").value = vorwahl.monat;
+if ($("monat").selectedIndex < 0) $("monat").value = "";
+filterAufbauen(vorwahl);
+zeichne();
+/* Bleibt die Seite lange offen, lädt sie beim nächsten Ansehen die neuen Daten. */
+const GELADEN = Date.now();
+document.addEventListener("visibilitychange", () => {
+  if (document.visibilityState !== "visible" || Date.now() - GELADEN < 36e5 || !navigator.onLine || !/^http/.test(location.protocol)) return;
+  merkeFilter();
+  location.reload();
+});
+/* "index.html#t=…" zeigt einen bestimmten Termin. */
+function ausAdresse() {
+  const t = DATEN.termine.find(t => location.hash === "#t=" + t.id);
+  if (!t || !t.lage.length) return;
+  if (!punkte.some(p => p.t === t)) punkte.push(...t.lage.map(l => ({t, w: welt(l)})));
+  einpassen(t.lage.map(welt), 10);
+  zeige([t]);
+}
+window.addEventListener("hashchange", ausAdresse);
+ausAdresse();
+</script>
+</body>
+</html>

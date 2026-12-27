@@ -1,0 +1,37 @@
+{
+ "_hinweis": "Termine zum Selbsteintragen. Vorlage unten kopieren, in die Liste \"termine\" einfügen und ausfüllen. Datum immer als JJJJ-MM-TT.",
+ "_vorlage": {
+  "titel": "Name der Veranstaltung",
+  "art": "Rennen, Marathon, Bikepacking, Brevet, Ausfahrt oder Festival",
+  "start": "2027-05-01",
+  "ende": "2027-05-02",
+  "land": "AT, IT oder SI",
+  "auch": [],
+  "region": "Steiermark",
+  "ort": "Graz",
+  "strecken": [[120, 2100], [60, 900]],
+  "url": "https://seite-des-veranstalters.at/",
+  "status": "laut_quelle, unbestaetigt oder abgesagt",
+  "hinweise": []
+ },
+ "termine": [
+  {
+   "titel": "Seven Serpents: Quick Bite!", "art": "Bikepacking", "start": "2027-05-16",
+   "land": "SI", "region": "Osrednja Slovenija", "ort": "Ljubljana", "url": "https://www.sevenserpents.com/",
+   "status": "unbestaetigt",
+   "hinweise": ["Das Datum steht bisher nur in Sammelkalendern, nicht auf der Seite des Veranstalters."]
+  },
+  {
+   "titel": "INFINITOO Marche Bikepacking", "art": "Bikepacking", "start": "2027-05-29", "ende": "2027-06-02",
+   "land": "IT", "region": "Marken", "ort": "Montefano", "url": "https://infinitoo.cc/en/marche-bikepacking/about/",
+   "status": "unbestaetigt",
+   "hinweise": ["Der Veranstalter nennt 29. Mai bis 2. Juni, aber keine Jahreszahl."]
+  },
+  {
+   "titel": "Seven Serpents", "art": "Bikepacking", "start": "2027-06-06",
+   "land": "SI", "auch": ["IT"], "region": "Osrednja Slovenija", "ort": "Ljubljana", "url": "https://www.sevenserpents.com/",
+   "status": "unbestaetigt",
+   "hinweise": ["Das Datum steht bisher nur in Sammelkalendern, nicht auf der Seite des Veranstalters.", "Ziel ist Triest."]
+  }
+ ]
+}
