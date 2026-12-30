@@ -652,12 +652,12 @@
   {
    "start": "2027-06-06",
    "ende": null,
-   "titel": "Cicloponente",
+   "titel": "Finalgravel",
    "land": "IT",
    "region": "Ligurien",
-   "ort": "Orco Feglino",
-   "kennung": "2027-06-06|Cicloponente|Orco Feglino",
-   "neu": null,
+   "ort": "Finale Ligure",
+   "kennung": "2027-06-06|Finalgravel|Finale Ligure",
+   "neu": "2026-12-30T18:44",
    "bisher": null
   },
   {
@@ -757,6 +757,17 @@
    "ort": "Wien",
    "kennung": "threepeaks|2027",
    "neu": null,
+   "bisher": null
+  },
+  {
+   "start": "2027-07-04",
+   "ende": null,
+   "titel": "V Randonnèe Valle del Belice",
+   "land": "IT",
+   "region": "Sizilien",
+   "ort": "Castelvetrano",
+   "kennung": "2027-07-04|V Randonnèe Valle del Belice|Castelvetrano",
+   "neu": "2026-12-30T18:44",
    "bisher": null
   },
   {
@@ -1198,6 +1209,28 @@
    "kennung": "2027-10-31|Graves, Ghosts & Gravel|Castano Primo",
    "neu": null,
    "bisher": null
+  },
+  {
+   "start": "2027-10-31",
+   "ende": null,
+   "titel": "VI Randonnée del Cannolo",
+   "land": "IT",
+   "region": "Sizilien",
+   "ort": "Castelvetrano",
+   "kennung": "2027-10-31|VI Randonnée del Cannolo|Castelvetrano",
+   "neu": "2026-12-30T18:44",
+   "bisher": null
+  },
+  {
+   "start": "2027-06-06",
+   "ende": null,
+   "titel": "Cicloponente",
+   "land": "IT",
+   "region": "Ligurien",
+   "ort": "Orco Feglino",
+   "kennung": "2027-06-06|Cicloponente|Orco Feglino",
+   "neu": null,
+   "bisher": null
   }
  ],
  "gesehen_bis": "2028-05-13",
@@ -1241,7 +1274,7 @@
      "url": "https://www.woerthersee-gravel.com/"
     }
    ],
-   "stand": "2026-12-30T06:52",
+   "stand": "2026-12-30T18:44",
    "fehler": null
   },
   "ringring": {
@@ -1285,7 +1318,7 @@
      "url": "https://www.ringringsemmering.com/"
     }
    ],
-   "stand": "2026-12-30T06:52",
+   "stand": "2026-12-30T18:44",
    "fehler": null
   },
   "groestl": {
@@ -1316,7 +1349,7 @@
      "url": "https://gravelngroestl.com/en/home/"
     }
    ],
-   "stand": "2026-12-30T06:52",
+   "stand": "2026-12-30T18:44",
    "fehler": null
   },
   "gravelei": {
@@ -1360,7 +1393,7 @@
      "url": "https://www.gravelei.com/event/"
     }
    ],
-   "stand": "2026-12-30T06:52",
+   "stand": "2026-12-30T18:44",
    "fehler": null
   },
   "pama": {
@@ -1398,7 +1431,7 @@
      "url": "https://www.pama-gravel.at/"
     }
    ],
-   "stand": "2026-12-30T06:52",
+   "stand": "2026-12-30T18:44",
    "fehler": null
   },
   "gradys": {
@@ -1429,7 +1462,7 @@
      "url": "https://gradysgravelqueens.com/"
     }
    ],
-   "stand": "2026-12-30T06:52",
+   "stand": "2026-12-30T18:44",
    "fehler": null
   },
   "intothewold": {
@@ -1471,7 +1504,7 @@
      "url": "https://www.intothewold.at/"
     }
    ],
-   "stand": "2026-12-30T06:52",
+   "stand": "2026-12-30T18:44",
    "fehler": null
   },
   "threepeaks": {
@@ -1502,7 +1535,7 @@
      "url": "https://www.adventurebikeracing.com/threepeaksbikerace/"
     }
    ],
-   "stand": "2026-12-30T06:52",
+   "stand": "2026-12-30T18:44",
    "fehler": null
   },
   "salzkammergut": {
@@ -1544,7 +1577,7 @@
      "url": "https://www.salzkammergut-trophy.at/gravel-marathon-pid2133"
     }
    ],
-   "stand": "2026-12-30T06:52",
+   "stand": "2026-12-30T18:44",
    "fehler": null
   },
   "alps2x": {
@@ -1586,7 +1619,7 @@
      "url": "https://alps2x.cc/"
     }
    ],
-   "stand": "2026-12-30T06:52",
+   "stand": "2026-12-30T18:44",
    "fehler": null
   },
   "gas": {
@@ -1626,7 +1659,7 @@
      "url": "https://www.gravelaroundsalzkammergut.at/"
     }
    ],
-   "stand": "2026-12-30T06:52",
+   "stand": "2026-12-30T18:44",
    "fehler": null
   },
   "aebr": {
@@ -1662,7 +1695,7 @@
      "url": "https://www.austrianextremebikerace.at/"
     }
    ],
-   "stand": "2026-12-30T06:52",
+   "stand": "2026-12-30T18:44",
    "fehler": null
   },
   "rosa200": {
@@ -1706,7 +1739,7 @@
      "url": "https://www.rosa200.at/gravel"
     }
    ],
-   "stand": "2026-12-30T06:52",
+   "stand": "2026-12-30T18:44",
    "fehler": null
   },
   "lakesnknoedel": {
@@ -1737,7 +1770,7 @@
      "url": "https://lakesnknoedel.com/"
     }
    ],
-   "stand": "2026-12-30T06:52",
+   "stand": "2026-12-30T18:44",
    "fehler": null
   },
   "backyardkaernten": {
@@ -1780,7 +1813,7 @@
      "url": "https://kaernten.backyardgravel.com/"
     }
    ],
-   "stand": "2026-12-30T06:52",
+   "stand": "2026-12-30T18:44",
    "fehler": null
   },
   "dropthealps": {
@@ -1822,7 +1855,7 @@
      "url": "https://dropthealps.com/"
     }
    ],
-   "stand": "2026-12-30T06:52",
+   "stand": "2026-12-30T18:44",
    "fehler": null
   },
   "saltandlake": {
@@ -1862,7 +1895,7 @@
      "url": "https://www.saltandlaketrail.at/"
     }
    ],
-   "stand": "2026-12-30T06:52",
+   "stand": "2026-12-30T18:44",
    "fehler": null
   },
   "grandescape-udine": {
@@ -1900,7 +1933,7 @@
      "url": "https://www.thegrandescape.cc/"
     }
    ],
-   "stand": "2026-12-30T06:52",
+   "stand": "2026-12-30T18:44",
    "fehler": null
   },
   "grandescape-innsbruck": {
@@ -1936,7 +1969,7 @@
      "url": "https://www.thegrandescape.cc/"
     }
    ],
-   "stand": "2026-12-30T06:52",
+   "stand": "2026-12-30T18:44",
    "fehler": null
   },
   "grandescape-toskana": {
@@ -1972,7 +2005,7 @@
      "url": "https://www.thegrandescape.cc/"
     }
    ],
-   "stand": "2026-12-30T06:52",
+   "stand": "2026-12-30T18:44",
    "fehler": null
   },
   "stradebianche": {
@@ -2012,7 +2045,7 @@
      "url": "https://gfstradebianche.it/"
     }
    ],
-   "stand": "2026-12-30T06:52",
+   "stand": "2026-12-30T18:44",
    "fehler": null
   },
   "aquila": {
@@ -2041,7 +2074,7 @@
      "url": "https://www.aquilagravel.com/"
     }
    ],
-   "stand": "2026-12-30T06:52",
+   "stand": "2026-12-30T18:44",
    "fehler": null
   },
   "turinhills": {
@@ -2079,7 +2112,7 @@
      "url": "https://www.bbpgravelfirenze.it/turin-hills/"
     }
    ],
-   "stand": "2026-12-30T06:52",
+   "stand": "2026-12-30T18:44",
    "fehler": null
   },
   "colnago": {
@@ -2119,7 +2152,7 @@
      "url": "https://www.lakegardacyclingfestival.com/en/colnago-gravel-2/"
     }
    ],
-   "stand": "2026-12-30T06:52",
+   "stand": "2026-12-30T18:44",
    "fehler": null
   },
   "eroica-buonconvento": {
@@ -2171,7 +2204,7 @@
      "url": "https://www.eroica.cc/en/events/nova-eroica-buonconvento/"
     }
    ],
-   "stand": "2026-12-30T06:52",
+   "stand": "2026-12-30T18:44",
    "fehler": null
   },
   "piemontgravel": {
@@ -2217,7 +2250,7 @@
      "url": "https://piemontgravel.it/"
     }
    ],
-   "stand": "2026-12-30T06:52",
+   "stand": "2026-12-30T18:44",
    "fehler": null
   },
   "gonzaga": {
@@ -2248,7 +2281,7 @@
      "url": "https://www.gonzagagravel.it/"
     }
    ],
-   "stand": "2026-12-30T06:52",
+   "stand": "2026-12-30T18:44",
    "fehler": null
   },
   "terredipisa": {
@@ -2279,7 +2312,7 @@
      "url": "https://www.terredipisabiketrail.it/evento-2027/"
     }
    ],
-   "stand": "2026-12-30T06:52",
+   "stand": "2026-12-30T18:44",
    "fehler": null
   },
   "arezzo": {
@@ -2325,7 +2358,7 @@
      "url": "https://www.arezzogravel.com/"
     }
    ],
-   "stand": "2026-12-30T06:52",
+   "stand": "2026-12-30T18:44",
    "fehler": null
   },
   "salento": {
@@ -2379,7 +2412,7 @@
      "url": "https://www.salentotrail.it/"
     }
    ],
-   "stand": "2026-12-30T06:52",
+   "stand": "2026-12-30T18:44",
    "fehler": null
   },
   "shardana": {
@@ -2410,7 +2443,7 @@
      "url": "https://www.shardanabikeventure.com/"
     }
    ],
-   "stand": "2026-12-30T06:52",
+   "stand": "2026-12-30T18:44",
    "fehler": null
   },
   "novefossi": {
@@ -2436,7 +2469,7 @@
      "url": "https://bike-advisor.it/pages/gravel-mtb-tour"
     }
    ],
-   "stand": "2026-12-30T06:52",
+   "stand": "2026-12-30T18:44",
    "fehler": null
   },
   "erbt": {
@@ -2478,7 +2511,7 @@
      "url": "https://www.emiliaromagnabiketrail.com/"
     }
    ],
-   "stand": "2026-12-30T06:52",
+   "stand": "2026-12-30T18:44",
    "fehler": null
   },
   "eroica-prosecco": {
@@ -2520,7 +2553,7 @@
      "url": "https://www.eroica.cc/en/events/nova-eroica-prosecco-hills/"
     }
    ],
-   "stand": "2026-12-30T06:52",
+   "stand": "2026-12-30T18:44",
    "fehler": null
   },
   "gardatrentino": {
@@ -2558,7 +2591,7 @@
      "url": "https://www.gardatrentinogravel.com/it"
     }
    ],
-   "stand": "2026-12-30T06:52",
+   "stand": "2026-12-30T18:44",
    "fehler": null
   },
   "venetogravel": {
@@ -2606,7 +2639,7 @@
      "url": "https://venetogravel.it/edizione-2027/"
     }
    ],
-   "stand": "2026-12-30T06:52",
+   "stand": "2026-12-30T18:44",
    "fehler": null
   },
   "todi": {
@@ -2648,7 +2681,7 @@
      "url": "https://www.todibaileygravel.it/"
     }
    ],
-   "stand": "2026-12-30T06:52",
+   "stand": "2026-12-30T18:44",
    "fehler": null
   },
   "squali": {
@@ -2683,7 +2716,7 @@
      "url": "https://bike-advisor.it/pages/squali-gravel"
     }
    ],
-   "stand": "2026-12-30T06:52",
+   "stand": "2026-12-30T18:44",
    "fehler": null
   },
   "tuscanytrail": {
@@ -2721,7 +2754,7 @@
      "url": "https://tuscanytrail.it/"
     }
    ],
-   "stand": "2026-12-30T06:52",
+   "stand": "2026-12-30T18:44",
    "fehler": null
   },
   "vesuvio": {
@@ -2755,7 +2788,7 @@
      "url": "https://www.vesuviogravel.it/"
     }
    ],
-   "stand": "2026-12-30T06:52",
+   "stand": "2026-12-30T18:44",
    "fehler": null
   },
   "chianti": {
@@ -2799,7 +2832,7 @@
      "url": "https://chiantidowncountry.com/"
     }
    ],
-   "stand": "2026-12-30T06:52",
+   "stand": "2026-12-30T18:44",
    "fehler": null
   },
   "novecolli": {
@@ -2835,7 +2868,7 @@
      "url": "https://www.novecolli.it/index.php?lang=en"
     }
    ],
-   "stand": "2026-12-30T06:52",
+   "stand": "2026-12-30T18:44",
    "fehler": null
   },
   "italydivide": {
@@ -2887,7 +2920,7 @@
      "url": "https://www.italydivide.it/"
     }
    ],
-   "stand": "2026-12-30T06:52",
+   "stand": "2026-12-30T18:44",
    "fehler": null
   },
   "gigantebianco": {
@@ -2918,7 +2951,7 @@
      "url": "https://bike-advisor.it/pages/gravel-mtb-tour"
     }
    ],
-   "stand": "2026-12-30T06:52",
+   "stand": "2026-12-30T18:44",
    "fehler": null
   },
   "basilicata": {
@@ -2957,7 +2990,7 @@
      "url": "https://www.basilicatabiketrail.it/en/"
     }
    ],
-   "stand": "2026-12-30T06:52",
+   "stand": "2026-12-30T18:44",
    "fehler": null
   },
   "latium": {
@@ -3009,7 +3042,7 @@
      "url": "https://www.latiumultragravel.it/"
     }
    ],
-   "stand": "2026-12-30T06:52",
+   "stand": "2026-12-30T18:44",
    "fehler": null
   },
   "stelvio": {
@@ -3047,7 +3080,7 @@
      "url": "https://www.bormio.eu/en/eventi/experience/the-stelvio-santini-gravel"
     }
    ],
-   "stand": "2026-12-30T06:52",
+   "stand": "2026-12-30T18:44",
    "fehler": null
   },
   "eroica-gransasso": {
@@ -3093,7 +3126,7 @@
      "url": "https://www.eroica.cc/en/events/nova-eroica-gran-sasso/"
     }
    ],
-   "stand": "2026-12-30T06:52",
+   "stand": "2026-12-30T18:44",
    "fehler": null
   },
   "abruzzotrail": {
@@ -3137,7 +3170,7 @@
      "url": "https://abruzzotrail.it/"
     }
    ],
-   "stand": "2026-12-30T06:52",
+   "stand": "2026-12-30T18:44",
    "fehler": null
   },
   "assietta": {
@@ -3166,7 +3199,7 @@
      "url": "https://www.assiettalegend.it/index.php/it/"
     }
    ],
-   "stand": "2026-12-30T06:52",
+   "stand": "2026-12-30T18:44",
    "fehler": null
   },
   "sneak-extended": {
@@ -3202,7 +3235,7 @@
      "url": "https://www.orbit360.cc/sneak-peaks"
     }
    ],
-   "stand": "2026-12-30T06:52",
+   "stand": "2026-12-30T18:44",
    "fehler": null
   },
   "sneak-directors": {
@@ -3238,7 +3271,7 @@
      "url": "https://www.orbit360.cc/sneak-peaks"
     }
    ],
-   "stand": "2026-12-30T06:52",
+   "stand": "2026-12-30T18:44",
    "fehler": null
   },
   "spoletonorcia": {
@@ -3269,7 +3302,7 @@
      "url": "https://bike-advisor.it/pages/gravel-mtb-tour"
     }
    ],
-   "stand": "2026-12-30T06:52",
+   "stand": "2026-12-30T18:44",
    "fehler": null
   },
   "eroica-ivrea": {
@@ -3311,7 +3344,7 @@
      "url": "https://www.eroica.cc/en/events/nova-eroica-ivrea/"
     }
    ],
-   "stand": "2026-12-30T06:52",
+   "stand": "2026-12-30T18:44",
    "fehler": null
   },
   "istraland": {
@@ -3349,7 +3382,7 @@
      "url": "https://www.istraland.cc/"
     }
    ],
-   "stand": "2026-12-30T06:52",
+   "stand": "2026-12-30T18:44",
    "fehler": null
   },
   "trentinogravel": {
@@ -3391,7 +3424,7 @@
      "url": "https://trentinogravel.com/"
     }
    ],
-   "stand": "2026-12-30T06:52",
+   "stand": "2026-12-30T18:44",
    "fehler": null
   },
   "whygravel": {
@@ -3422,7 +3455,7 @@
      "url": "https://bike-advisor.it/pages/gravel-mtb-tour"
     }
    ],
-   "stand": "2026-12-30T06:52",
+   "stand": "2026-12-30T18:44",
    "fehler": null
   },
   "abruzzogravel": {
@@ -3464,7 +3497,7 @@
      "url": "https://www.abruzzogravel.com/"
     }
    ],
-   "stand": "2026-12-30T06:52",
+   "stand": "2026-12-30T18:44",
    "fehler": null
   },
   "parenzana": {
@@ -3508,7 +3541,7 @@
      "url": "https://fatburn.si/5-parenzana-gravel-race-2027-prijava-2/"
     }
    ],
-   "stand": "2026-12-30T06:52",
+   "stand": "2026-12-30T18:44",
    "fehler": null
   },
   "greenborder": {
@@ -3542,7 +3575,7 @@
      "url": "https://www.greenbordergravel.cc/"
     }
    ],
-   "stand": "2026-12-30T06:52",
+   "stand": "2026-12-30T18:44",
    "fehler": null
   },
   "transbalkan": {
@@ -3573,7 +3606,7 @@
      "url": "https://www.transbalkanrace.com/"
     }
    ],
-   "stand": "2026-12-30T06:52",
+   "stand": "2026-12-30T18:44",
    "fehler": null
   },
   "barjanka": {
@@ -3609,7 +3642,7 @@
      "url": "https://franja.org/en/barjanka/"
     }
    ],
-   "stand": "2026-12-30T06:52",
+   "stand": "2026-12-30T18:44",
    "fehler": null
   },
   "uci": {
@@ -3654,19 +3687,19 @@
      "url": "https://ucigravelworldseries.com/en/arco/"
     }
    ],
-   "stand": "2026-12-30T06:52",
+   "stand": "2026-12-30T18:44",
    "fehler": null
   },
   "cyclingaustria": {
    "name": "Cycling Austria, Rennkalender",
    "termine": [],
-   "stand": "2026-12-30T06:52",
+   "stand": "2026-12-30T18:44",
    "fehler": null
   },
   "prijavim": {
    "name": "prijavim.se, Anmeldeplattform Slowenien (iCal)",
    "termine": [],
-   "stand": "2026-12-30T06:52",
+   "stand": "2026-12-30T18:44",
    "fehler": null
   },
   "ari": {
@@ -4249,17 +4282,17 @@
      "url": "https://www.audaxitalia.it/index.php?pg=calendario_bor_ari&org=333&obid=4441"
     },
     {
-     "titel": "Cicloponente",
+     "titel": "Finalgravel",
      "art": "Brevet",
      "start": "2027-06-06",
      "ende": null,
      "land": "IT",
      "auch": [],
      "region": "Ligurien",
-     "ort": "Orco Feglino",
+     "ort": "Finale Ligure",
      "strecken": [
       {
-       "km": 70,
+       "km": 100,
        "hm": 1300
       }
      ],
@@ -4351,6 +4384,30 @@
       "Randonnée im Kalender der Audax Randonneur Italia (ARI), ohne Rennwertung."
      ],
      "url": "https://www.audaxitalia.it/index.php?pg=calendario_cpor_ari&org=438&obid=4462"
+    },
+    {
+     "titel": "V Randonnèe Valle del Belice",
+     "art": "Brevet",
+     "start": "2027-07-04",
+     "ende": null,
+     "land": "IT",
+     "auch": [],
+     "region": "Sizilien",
+     "ort": "Castelvetrano",
+     "strecken": [
+      {
+       "km": 130,
+       "hm": 1536
+      }
+     ],
+     "asphalt": false,
+     "lage": [],
+     "ungefaehr": false,
+     "status": "laut_quelle",
+     "hinweise": [
+      "Randonnée im Kalender der Audax Randonneur Italia (ARI), ohne Rennwertung."
+     ],
+     "url": "https://www.audaxitalia.it/index.php?pg=calendario_bor_ari&org=272&obid=4512"
     },
     {
      "titel": "Giro delle Terre Brigasche",
@@ -4859,9 +4916,33 @@
       "Randonnée im Kalender der Audax Randonneur Italia (ARI), ohne Rennwertung."
      ],
      "url": "https://www.audaxitalia.it/index.php?pg=calendario_bor_ari&org=349&obid=4365"
+    },
+    {
+     "titel": "VI Randonnée del Cannolo",
+     "art": "Brevet",
+     "start": "2027-10-31",
+     "ende": null,
+     "land": "IT",
+     "auch": [],
+     "region": "Sizilien",
+     "ort": "Castelvetrano",
+     "strecken": [
+      {
+       "km": 200,
+       "hm": 3200
+      }
+     ],
+     "asphalt": false,
+     "lage": [],
+     "ungefaehr": false,
+     "status": "laut_quelle",
+     "hinweise": [
+      "Randonnée im Kalender der Audax Randonneur Italia (ARI), ohne Rennwertung."
+     ],
+     "url": "https://www.audaxitalia.it/index.php?pg=calendario_bor_ari&org=272&obid=4513"
     }
    ],
-   "stand": "2026-12-30T06:52",
+   "stand": "2026-12-30T18:44",
    "fehler": null
   }
  },
@@ -5219,6 +5300,16 @@
    "km": 90.0,
    "hm": 200,
    "stand": "2026-12-27"
+  },
+  "https://www.audaxitalia.it/index.php?pg=calendario_bor_ari&org=272&obid=4513": {
+   "km": 200.0,
+   "hm": 3200,
+   "stand": "2026-12-30"
+  },
+  "https://www.audaxitalia.it/index.php?pg=calendario_bor_ari&org=272&obid=4512": {
+   "km": 130.0,
+   "hm": 1536,
+   "stand": "2026-12-30"
   }
  }
 }
